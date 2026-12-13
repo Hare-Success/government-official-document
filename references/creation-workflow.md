@@ -63,7 +63,7 @@
 
 ## 六、成稿后自动审查
 
-交付前按 `references/review-rules.md` 的检查类别自查并直接修正，另外注意：
+交付前按 `references/review-content.md` 和 `references/review-structure-format.md` 的检查项自查并直接修正，不触发审查后的交叉提示，另外注意：
 
 - 清除不应保留的模板说明、历史数据和不适用栏目；用户允许待补充项时集中保留并列出。
 - 不因自动审查引入新事实、伪造签发信息或改变用户原意。

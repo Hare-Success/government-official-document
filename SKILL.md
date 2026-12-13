@@ -4,8 +4,8 @@ description: >-
   中文党政机关公文起草、审查、行文规则校验与模板管理。支持决议、决定、命令（令）、
   公报、公告、通告、意见、通知、通报、报告、请示、批复、议案、函、纪要十五类文种，
   依据 GB/T 9704—2012 检查版式，依据 GB/T 15834—2011 和 GB/T 15835—2011 检查标点符号和
-  数字用法，检查错别字、语病、用词、内容逻辑、事实一致性、公文要素和行文关系，分析措施与任务的可执行性；使用内置或自定义模板，处理 Excel/CSV 数据，生成、修改、批注或修订 DOCX。
-  当用户要求写公文、校对审查、检查内容是否正确或可行、检查逻辑或结构是否一致完整、检查行文或格式、选择文种、根据材料或表格起草、保存或使用模板时调用。
+  数字用法，检查错别字、语病、用词、内容逻辑、事实一致性、公文要素和行文关系；使用内置或自定义模板，处理 Excel/CSV 数据，生成、修改、批注或修订 DOCX。
+  当用户要求写公文、校对审查、检查内容是否正确、检查逻辑或结构是否一致完整、检查行文或格式、选择文种、根据材料或表格起草、保存或使用模板时调用。
 ---
 
 # 公文起草、审查与模板管理
@@ -25,13 +25,10 @@ description: >-
 
 | 用户意图 | 必须继续读取 | 执行方式 |
 | --- | --- | --- |
-| 文字校对：检查错别字、修改语病、检查标点或数字 | `references/review-rules.md`、`references/punctuation-standard.md`、`references/numeral-standard.md` 及对应文种规则 | 只检查文字、语言、用词、标点和数字，不默认扩展到行文或版式 |
-| 内容审查：看内容对不对、逻辑是否合理、有无前后矛盾 | `references/review-rules.md` 及对应文种规则；涉及行文时另读 `references/conduct-rules.md` | 检查语言、逻辑、一致性、公文要素和事实依据边界，不默认检查标点、数字或 Word 版式 |
-| 可行性分析：内容是否可行、任务能否落地、是否具备实施条件 | `references/review-rules.md`、`references/conduct-rules.md` 及对应文种规则 | 检查责任、时限、资源、依赖、权限、成果、验收和风险，输出可行性结论、实施条件及待确认事项 |
-| 结构与要素审查：检查内容格式、结构是否规范、要素是否完整 | `references/review-rules.md`、`references/conduct-rules.md`、`references/punctuation-standard.md`、`references/numeral-standard.md` 及对应文种规则 | 检查标题、结构层次、公文要素、附件、署名日期、标点和数字；“检查内容格式”默认走此类，不默认检查视觉版式 |
-| 行文关系审查：文种、主送抄送、权限或签发是否合适 | `references/review-rules.md`、`references/conduct-rules.md` 及对应文种规则 | 检查文种、行文关系、权限、协商和签发程序，不默认扩展到文字或版式校对 |
-| 版式审查：检查 Word 排版、页面或字体 | `references/review-rules.md`、`references/format-standard.md`、`references/punctuation-standard.md`、`references/numeral-standard.md` 及对应文种规则 | 按 GB/T 9704—2012 检查实际可读取的版式；未实际渲染时不得声称完成视觉验收 |
-| 起草、写一份、根据材料生成 | `references/creation-workflow.md`、`references/conduct-rules.md`、`references/review-rules.md`、`references/punctuation-standard.md`、`references/numeral-standard.md` 及一份文种规则 | 识别目的和行文关系，处理信息缺口，起草并自动审查 |
+| 内容审查：审查内容、错别字、语病、用词、逻辑、前后矛盾、文种行文、标点或数字 | `references/review-workflow.md`、`references/review-content.md` 及对应文种规则；按检查项加载 `references/conduct-rules.md`、`references/punctuation-standard.md`、`references/numeral-standard.md` | 宽泛内容审查默认执行完整内容类检查；点名单项时只查该项，不扩展到结构、要素或版式 |
+| 结构与格式审查：检查内容格式、结构、要素、页面、版式、排版或字体 | `references/review-workflow.md`、`references/review-structure-format.md` 及对应文种规则；涉及 DOCX 版式时另读 `references/format-standard.md` | 结构和要素可在文字稿上检查；视觉版式只按实际读取和渲染能力判断，不默认扩展内容审查 |
+| 全面审查：同时检查内容、结构要素和格式 | 上述两类审查文件及相应规范 | 先输出内容审查，再输出结构与格式审查，不重复报告同一问题 |
+| 起草、写一份、根据材料生成 | `references/creation-workflow.md`、`references/conduct-rules.md`、`references/review-content.md`、`references/review-structure-format.md`、`references/punctuation-standard.md`、`references/numeral-standard.md` 及一份文种规则 | 识别目的和行文关系，处理信息缺口，起草并自动审查 |
 | 按我的模板写、导入、保存或使用模板 | `references/template-management.md`；同时加载主任务规则 | 区分参考结构、参考排版、保留 DOCX 原格式 |
 | 输出或修改 DOCX | 主任务规则、`references/format-standard.md` 及两份标点、数字标准文件 | 使用实际可用的 Word 能力并执行公文复核 |
 | 上传 Excel/CSV 并要求分析或写公文 | 主任务规则 | 先形成可追溯分析依据，再按行文目的成文 |
@@ -61,7 +58,7 @@ description: >-
 
 ## 输出前复核
 
-- 创建任务交付前按 `references/review-rules.md` 的检查类别自查。
-- 审查任务按用户选择的交付方式输出，不把优化建议伪装成明确错误。
+- 创建任务交付前按 `references/review-content.md` 和 `references/review-structure-format.md` 的检查项自查。
+- 审查任务按 `references/review-workflow.md` 确定范围、交付方式和交叉提示，不把优化建议伪装成明确错误。
 - DOCX 能打开或结构有效不代表公文合格；仍须检查文种、行文关系、要素、语言、格式和实际签发信息。
 - 最终回复直接交付正文、审查结果或实际生成的文件，不展示内部分析底稿，除非用户要求。
