@@ -25,12 +25,12 @@ description: >-
 
 | 用户意图 | 必须继续读取 | 执行方式 |
 | --- | --- | --- |
-| 内容审查：审查内容、错别字、语病、用词、逻辑、前后矛盾、文种行文、标点或数字 | `references/review-workflow.md`、`references/review-content.md` 及对应文种规则；按检查项加载 `references/conduct-rules.md`、`references/punctuation-standard.md`、`references/numeral-standard.md` | 宽泛内容审查默认执行完整内容类检查；点名单项时只查该项，不扩展到结构、要素或版式 |
-| 结构与格式审查：检查内容格式、结构、要素、页面、版式、排版或字体 | `references/review-workflow.md`、`references/review-structure-format.md` 及对应文种规则；涉及 DOCX 版式时另读 `references/format-standard.md` | 结构和要素可在文字稿上检查；视觉版式只按实际读取和渲染能力判断，不默认扩展内容审查 |
-| 全面审查：同时检查内容、结构要素和格式 | 上述两类审查文件及相应规范 | 先输出内容审查，再输出结构与格式审查，不重复报告同一问题 |
+| 内容审查：审查内容、错别字、语病、用词、逻辑、前后矛盾、文种行文、标点或数字 | `references/review-workflow.md`、`references/review-content.md`、`references/review-output-examples.md` 及对应文种规则；宽泛内容审查或涉及文种、行文时加载 `references/conduct-rules.md`，涉及标点、数字时加载对应标准文件 | 宽泛内容审查默认执行完整内容类检查；点名单项时只查该项，不扩展到结构、要素或版式 |
+| 结构与格式审查：检查内容格式、结构、要素、页面、版式、排版或字体 | `references/review-workflow.md`、`references/review-structure-format.md`、`references/review-output-examples.md` 及对应文种规则；涉及 DOCX 版式时另读 `references/format-standard.md` | 结构和要素可在文字稿上检查；视觉版式只按实际读取和渲染能力判断，不默认扩展内容审查 |
+| 全面审查：同时检查内容、结构要素和格式 | 上述两类审查文件、`references/review-output-examples.md` 及相应规范 | 先输出内容审查，再输出结构与格式审查，不重复报告同一问题 |
 | 起草、写一份、根据材料生成 | `references/creation-workflow.md`、`references/conduct-rules.md`、`references/review-content.md`、`references/review-structure-format.md`、`references/punctuation-standard.md`、`references/numeral-standard.md` 及一份文种规则 | 识别目的和行文关系，处理信息缺口，起草并自动审查 |
 | 按我的模板写、导入、保存或使用模板 | `references/template-management.md`；同时加载主任务规则 | 区分参考结构、参考排版、保留 DOCX 原格式 |
-| 输出或修改 DOCX | 主任务规则、`references/format-standard.md` 及两份标点、数字标准文件 | 使用实际可用的 Word 能力并执行公文复核 |
+| 输出或修改 DOCX | 主任务规则、`references/format-standard.md` 及两份标点、数字标准文件；审查时另读 `references/review-workflow.md`、`references/review-output-examples.md` | 使用实际可用的 Word 能力并执行公文复核；审查任务按判定和输出格式交付 |
 | 上传 Excel/CSV 并要求分析或写公文 | 主任务规则 | 先形成可追溯分析依据，再按行文目的成文 |
 
 文种规则位于 `references/types/`。一次选择一份主文种规则；比较、拆分或审查多份文书时可按需增加。
@@ -59,6 +59,6 @@ description: >-
 ## 输出前复核
 
 - 创建任务交付前按 `references/review-content.md` 和 `references/review-structure-format.md` 的检查项自查。
-- 审查任务按 `references/review-workflow.md` 确定范围、交付方式和交叉提示，不把优化建议伪装成明确错误。
+- 审查任务按 `references/review-workflow.md` 确定范围、判定、阻断性标记、输出格式和交叉提示，不把优化建议伪装成明确错误；输出格式参照 `references/review-output-examples.md`。
 - DOCX 能打开或结构有效不代表公文合格；仍须检查文种、行文关系、要素、语言、格式和实际签发信息。
 - 最终回复直接交付正文、审查结果或实际生成的文件，不展示内部分析底稿，除非用户要求。

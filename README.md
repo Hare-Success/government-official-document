@@ -7,6 +7,7 @@
 - **公文起草**：根据用户材料选择适当文种，处理信息缺口，起草并自动复核。
 - **内容审查**：检查错别字、语言、用词、内容逻辑、文种与行文、事实一致性、标点符号和数字用法；点名单项时只查该项。
 - **结构与格式审查**：检查标题、结构层次、公文要素、附件、署名日期，以及实际可读取的 Word 页面、字体、段落、页码和版记。
+- **统一审查输出**：按固定结构输出审查范围、问题表、阻断性标记和汇总，区分明确错误、优化建议、待用户确认，样例见 `references/review-output-examples.md`。
 - **模板管理**：内置 15 个文种 DOCX 模板，支持使用用户模板并保留原文件。
 - **数据辅助分析**：读取 Excel／CSV，形成可追溯的写作依据，不虚构数据或结论。
 
@@ -22,9 +23,10 @@ government-official-document/
 ├── references/
 │   ├── common-standard.md                # 通用公文要求
 │   ├── document-types.md                 # 15 类文种索引
-│   ├── review-workflow.md                # 审查范围、分级、输出和交叉提示
+│   ├── review-workflow.md                # 审查范围、判定、阻断性标记、输出和交叉提示
 │   ├── review-content.md                 # 内容类检查清单
 │   ├── review-structure-format.md        # 结构、要素与版式检查清单
+│   ├── review-output-examples.md         # 审查输出格式示例
 │   ├── creation-workflow.md              # 起草流程
 │   ├── conduct-rules.md                  # 行文、协商和签发规则
 │   ├── format-standard.md                # 公文版式规则
