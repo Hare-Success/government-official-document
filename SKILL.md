@@ -12,22 +12,22 @@ description: >-
 
 ## 工作原则
 
-- 根据真实行文目的、隶属关系和职权范围选择文种，不只看标题，不要求用户记住内部规则文件名。
+- 根据真实行文目的、发文主体、受理对象、隶属关系和职权范围判断文种，不只看标题，不要求用户记住内部规则文件名。
 - 以用户原文和附件为事实依据。可以组织结构、提炼材料、计算有依据的指标和优化语言，不得虚构事实、数据、时间、单位、人名、政策依据、会议决定、工作成果或请示金额。
-- 起草前先判定真实行文目的；文种冲突或兼具报告、请示目的时，按创建流程处理，不直接生成混合文种。
-- 默认不覆盖用户原文件。只要求审查时不擅自全文重写，只要求读取或分析表格时不额外交付新工作簿。
+- 严格按用户要求的任务范围和交付方式执行，不擅自扩大检查范围、改写原文或生成额外交付物；起草、审查和表格分析的具体边界按对应流程执行。
+- 默认不覆盖用户原文件。编辑文档或使用模板时操作副本，不修改内置模板本身。
 - 普通公文不默认添加目录，除非用户明确要求；不得以通用正式文档样式替代 GB/T 9704—2012 及用户适用的单位规范。
 - 用户当次明确要求优先，其次为用户自定义模板、对应文种内置模板、通用默认结构；事实真实性、法定文种适用范围和必要审查不可被模板覆盖。
 
 ## 加载规则
 
-所有任务先读取 [通用要求](references/common-standard.md) 和 [文种索引](references/document-types.md)，再按主任务加载：
+起草和文种选择任务先读取 [通用要求](references/common-standard.md) 和 [文种索引](references/document-types.md)。审查任务按范围加载，不预读与检查项无关的规则；涉及文种、行文关系、结构、公文要素或全面审查时，读取这两个文件及对应文种规则。其他任务按主任务加载：
 
 | 用户意图 | 必须继续读取 | 执行方式 |
 | --- | --- | --- |
-| 内容审查：审查内容、错别字、语病、用词、逻辑、前后矛盾、文种行文、标点或数字 | `references/review-workflow.md`、`references/review-content.md` 及对应文种规则；按检查项加载 `references/conduct-rules.md`、`references/punctuation-standard.md`、`references/numeral-standard.md` | 宽泛内容审查默认执行完整内容类检查；点名单项时只查该项，不扩展到结构、要素或版式 |
-| 结构与格式审查：检查内容格式、结构、要素、页面、版式、排版或字体 | `references/review-workflow.md`、`references/review-structure-format.md` 及对应文种规则；涉及 DOCX 版式时另读 `references/format-standard.md` | 结构和要素可在文字稿上检查；视觉版式只按实际读取和渲染能力判断，不默认扩展内容审查 |
-| 全面审查：同时检查内容、结构要素和格式 | 上述两类审查文件及相应规范 | 先输出内容审查，再输出结构与格式审查，不重复报告同一问题 |
+| 内容审查：审查内容、错别字、语病、用词、逻辑、前后矛盾、文种行文、标点或数字 | `references/review-workflow.md`、`references/review-content.md`；按检查项加载 `references/conduct-rules.md`、`references/punctuation-standard.md`、`references/numeral-standard.md`；宽泛内容审查或涉及文种与行文、文种用语时，另读通用要求、文种索引及对应文种规则 | 宽泛内容审查默认执行完整内容类检查；点名单项时只查该项，不扩展到结构、要素或版式 |
+| 结构与格式审查：检查内容格式、结构、要素、页面、版式、排版或字体 | `references/review-workflow.md`、`references/review-structure-format.md`；结构与要素审查另读通用要求、文种索引及对应文种规则；涉及 DOCX 版式时另读 `references/format-standard.md` | 结构和要素可在文字稿上检查；视觉版式只按实际读取和渲染能力判断，不默认扩展内容审查 |
+| 全面审查：同时检查内容、结构要素和格式 | 上述两类审查文件、通用要求、文种索引、相应规范及对应文种规则 | 先输出内容审查，再输出结构与格式审查，不重复报告同一问题 |
 | 起草、写一份、根据材料生成 | `references/creation-workflow.md`、`references/conduct-rules.md`、`references/review-content.md`、`references/review-structure-format.md`、`references/punctuation-standard.md`、`references/numeral-standard.md` 及一份文种规则 | 识别目的和行文关系，处理信息缺口，起草并自动审查 |
 | 按我的模板写、导入、保存或使用模板 | `references/template-management.md`；同时加载主任务规则 | 区分参考结构、参考排版、保留 DOCX 原格式 |
 | 输出或修改 DOCX | 主任务规则、`references/format-standard.md` 及两份标点、数字标准文件 | 使用实际可用的 Word 能力并执行公文复核 |
