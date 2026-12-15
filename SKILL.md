@@ -21,14 +21,15 @@ description: >-
 
 ## 加载规则
 
-审查任务按范围加载，不预读与检查项无关的规则；涉及文种、行文关系、结构、公文要素或全面审查时，读取 [通用要求](references/common-standard.md)、[文种索引](references/document-types.md) 及对应文种规则。其他任务按主任务加载：
+先判断任务类型和交付方式，再判断审查范围。审查任务按范围加载，不预读与检查项无关的规则；涉及文种、行文关系、结构、公文要素或全面审查时，读取 [通用要求](references/common-standard.md)、[文种索引](references/document-types.md) 及对应文种规则。其他任务按主任务加载：
 
 | 用户意图 | 必须继续读取 | 执行方式 |
 | --- | --- | --- |
+| 文种与行文判断：适合什么文种、文种对不对、行文关系是否恰当 | `references/document-types.md`、`references/conduct-rules.md`、`references/common-standard.md` 及对应文种规则 | 先确认发文主体、受理对象、隶属关系和真实目的，给出文种及理由；未要求审查全文时不做文字、标点、结构或版式审查 |
 | 内容审查：审查内容、错别字、语病、用词、逻辑、前后矛盾、文种行文、标点或数字 | `references/review-workflow.md`、`references/review-content.md`、`references/review-output-examples.md`；按检查项加载 `references/conduct-rules.md`、`references/punctuation-standard.md`、`references/numeral-standard.md`；宽泛内容审查或涉及文种与行文、文种用语时，另读通用要求、文种索引及对应文种规则 | 宽泛内容审查默认执行完整内容类检查；点名单项时只查该项，不扩展到结构、要素或版式 |
-| 结构与格式审查：检查内容格式、结构、要素、页面、版式、排版或字体 | `references/review-workflow.md`、`references/review-structure-format.md`、`references/review-output-examples.md`；结构与要素审查另读通用要求、文种索引及对应文种规则；涉及 DOCX 版式时另读 `references/format-standard.md` | 结构和要素可在文字稿上检查；视觉版式只按实际读取和渲染能力判断，不默认扩展内容审查 |
+| 结构与格式审查：检查结构、要素、页面、版式、排版或字体 | `references/review-workflow.md`、`references/review-structure-format.md`、`references/review-output-examples.md`；结构与要素审查另读通用要求、文种索引及对应文种规则；涉及 DOCX 版式时另读 `references/format-standard.md` | 结构和要素可在文字稿上检查；视觉版式只按实际读取和渲染能力判断，不默认扩展内容审查；“检查内容格式”等歧义表述先按路由顺序确认 |
 | 全面审查：同时检查内容、结构要素和格式 | 上述两类审查文件、`references/review-output-examples.md`、通用要求、文种索引、相应规范及对应文种规则 | 先输出内容审查，再输出结构与格式审查，不重复报告同一问题 |
-| 输出或修改 DOCX | 主任务规则、`references/format-standard.md` 及两份标点、数字标准文件；审查时另读 `references/review-workflow.md`、`references/review-output-examples.md` | 使用实际可用的 Word 能力并执行公文复核；审查任务按判定和输出格式交付 |
+| 读取、批注或修订 DOCX | 主任务规则、`references/format-standard.md` 及两份标点、数字标准文件；审查时另读 `references/review-workflow.md`、`references/review-output-examples.md` | 按“Word 与 Excel 能力衔接”选择当前可用的文档能力，执行审查并按判定和输出格式交付 |
 | 上传 Excel/CSV 并要求核对内容 | 主任务规则 | 只读取和分析数据，不生成新工作簿；不得据此虚构事实 |
 
 文种规则位于 `references/types/`，用于判断文种、行文关系和专属审查项。一次选择一份主文种规则；比较、拆分或审查多份文书时可按需增加。
@@ -37,19 +38,26 @@ description: >-
 
 ## Word 与 Excel 能力衔接
 
-先检查当前环境实际可用的技能、工具、附件读取、文件写入和持久存储能力，不得假定特定平台或工具存在。
+本 Skill 只负责公文审查规则和流程；Word/Excel 文件的读取、编辑、批注、修订和验证，交给当前平台实际提供的文档或表格技能完成，不为本 Skill 另建同类技能。
 
-### DOCX 审查与编辑
+先查看当前会话实际可用的技能和工具，不凭下表名称假设可用。候选技能不排优先级，当前环境实际可用哪个就用哪个：
 
-1. 如果 `kimi-word:kimi-word` 可用，读取并遵循该技能，由其负责 DOCX 读取、批注、修订和验证。
-2. 如果不可用但平台提供等效 Word/文档能力，使用平台原生能力，完成审查所需的读取、批注或修订。
-3. 如果只能处理文本，输出审查结果和必要排版说明，明确说明未直接读取、批注或修订 DOCX。
+| 能力 | 候选技能（当前可用即用） | 平台示例 |
+| --- | --- | --- |
+| Word/DOCX 读取、批注、修订、验证 | `kimi-word:kimi-word`、`office`，或其他等效 Word/文档技能 | Kimi 环境可用 `kimi-word:kimi-word`；DSH 环境可用 `office` |
+| Excel/CSV 读取、统计、核对 | `kimi-excel:kimi-excel`、`office`，或其他等效表格技能 | Kimi 环境可用 `kimi-excel:kimi-excel`；DSH 环境可用 `office` |
 
-无法读取原始 DOCX 时，不得承诺保留其原格式或已完成批注。结构验证与视觉检查只在环境实际支持时执行；未执行的检查必须如实说明。
+使用规则：
+
+1. 当前环境有与文件类型和本次操作匹配的技能时，加载并遵循该技能；多个可用时选一个能完成读取、批注、修订或验证的即可，不按平台偏好选择。
+2. 没有等效技能时，使用平台自带的文档或表格工具、脚本能力。
+3. 只能处理文本或无法读取文件时，降级为文本审查或说明限制；不得声称已读取、批注、修订或验证文件。
+4. 外部技能只提供文件操作能力；公文审查规则、判定、输出格式和副本要求仍按本 Skill 执行。外部技能的默认模板、样式或转换结果不能覆盖 GB/T 9704—2012 和本 Skill 的审查要求；外部技能做不到逐处批注或修订时，如实说明，改交问题表和修改建议。
+5. 不因目标是公文就调用与文件或操作无关的技能。
 
 ### Excel 与 CSV
 
-1. 审查涉及读取、统计或核对表格时，使用当前环境可用的电子表格能力；如果 `kimi-excel:kimi-excel` 可用，读取并遵循该技能。
+1. 审查涉及读取、统计或核对表格时，按上表选择当前可用的电子表格能力。
 2. 默认只读取和分析，不修改原工作簿。核对工作表、字段、范围、周期、单位、缺失值、重复值和异常值，明确统计口径与计算方法。
 3. 将数据范围、统计口径、核心指标、主要发现、数据限制和可核实的结论整理为审查依据，关键数字应能追溯到原始字段和计算过程。
 4. 无法读取文件时，不得声称已分析；请用户粘贴相关数据或提供可读取的表格内容。
