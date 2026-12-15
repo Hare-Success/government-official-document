@@ -1,15 +1,15 @@
 # 政务公文 Skill
 
-面向中文党政机关公文起草、审查、行文规则校验与模板管理的开放 Skill 项目。支持 15 类法定文种，提供内容审查、结构与格式审查、DOCX 模板及 Excel／CSV 数据辅助分析能力。
+面向中文党政机关公文审查、行文规则校验与文种判断的开放 Skill 项目。支持 15 类法定文种，提供内容审查、结构与格式审查、DOCX 批注或修订及 Excel／CSV 数据辅助核对能力。
+
+当前阶段只保留审查能力。公文起草、模板管理和内置 DOCX 模板已暂时移出项目，待审查规则稳定后再恢复。
 
 ## 主要功能
 
-- **公文起草**：根据用户材料选择适当文种，处理信息缺口，起草并自动复核。
 - **内容审查**：检查错别字、语言、用词、内容逻辑、文种与行文、事实一致性、标点符号和数字用法；点名单项时只查该项。
 - **结构与格式审查**：检查标题、结构层次、公文要素、附件、署名日期，以及实际可读取的 Word 页面、字体、段落、页码和版记。
 - **统一审查输出**：按固定结构输出审查范围、问题表、阻断性标记和汇总，区分明确错误、优化建议、待用户确认，样例见 `references/review-output-examples.md`。
-- **模板管理**：内置 15 个文种 DOCX 模板，支持使用用户模板并保留原文件。
-- **数据辅助分析**：读取 Excel／CSV，形成可追溯的写作依据，不虚构数据或结论。
+- **数据辅助核对**：读取 Excel／CSV，形成可追溯的核对依据，不虚构数据或结论。
 
 ## 支持的文种
 
@@ -27,14 +27,11 @@ government-official-document/
 │   ├── review-content.md                 # 内容类检查清单
 │   ├── review-structure-format.md        # 结构、要素与版式检查清单
 │   ├── review-output-examples.md         # 审查输出格式示例
-│   ├── creation-workflow.md              # 起草流程
 │   ├── conduct-rules.md                  # 行文、协商和签发规则
 │   ├── format-standard.md                # 公文版式规则
 │   ├── punctuation-standard.md           # 标点符号检查规则
 │   ├── numeral-standard.md               # 数字用法检查规则
-│   ├── template-management.md            # 模板使用与管理
 │   └── types/                            # 各文种专属规则
-└── assets/                               # 15 个文种 DOCX 模板
 ```
 
 ## 安装
@@ -44,8 +41,7 @@ government-official-document/
 ```text
 <skills-root>/government-official-document/
 ├── SKILL.md
-├── references/
-└── assets/
+└── references/
 ```
 
 安装后重新开启会话或重新加载 Skill。实际安装位置以当前环境的 Skills 配置为准。
@@ -53,7 +49,6 @@ government-official-document/
 ## 使用示例
 
 ```text
-根据这份材料起草一份通知。
 看下这份公文的内容对不对，有没有语病或前后矛盾。
 只检查这篇公文的标点符号。
 检查内容格式和公文要素是否完整。
@@ -62,6 +57,8 @@ government-official-document/
 ```
 
 宽泛的内容审查默认执行完整内容类检查，点名单项时只查该项。单独完成一类审查后可提示是否继续另一类，但不自动扩展；用户明确限定只查某项或已经完成第二类检查时，不循环提示。
+
+起草公文、按模板写作或套用内置模板的请求，当前阶段不由本 Skill 承担。
 
 ## 规则依据
 
@@ -82,4 +79,4 @@ government-official-document/
 
 ## 开放共建
 
-欢迎通过 Issues 反馈公文场景、意图识别、规则冲突和模板使用问题，也欢迎通过 Pull Requests 提交改进。提交内容请勿包含未公开公文、个人敏感信息、内部会议材料或真实签发信息。
+欢迎通过 Issues 反馈公文场景、意图识别、规则冲突和审查输出问题，也欢迎通过 Pull Requests 提交改进。提交内容请勿包含未公开公文、个人敏感信息、内部会议材料或真实签发信息。
