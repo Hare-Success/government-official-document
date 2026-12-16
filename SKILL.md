@@ -23,12 +23,11 @@ description: >-
 
 ## 加载规则
 
-先判断任务类型和交付方式，再判断审查范围。审查任务按范围加载，不预读与检查项无关的规则；涉及文种、行文关系、结构、公文要素或全面审查时，读取 [通用要求](references/common-standard.md)、[文种索引](references/document-types.md) 及对应文种规则。其他任务按主任务加载：
+先判断交付方式和审查范围。审查任务按范围加载，不预读与检查项无关的规则；涉及文种、行文关系、结构、公文要素或全面审查时，读取 [通用要求](references/common-standard.md)、[文种索引](references/document-types.md) 及对应文种规则。其他任务按主任务加载：
 
 | 用户意图 | 必须继续读取 | 执行方式 |
 | --- | --- | --- |
-| 文种与行文判断：适合什么文种、文种对不对、行文关系是否恰当 | `references/document-types.md`、`references/conduct-rules.md`、`references/common-standard.md` 及对应文种规则 | 先确认发文主体、受理对象、隶属关系和真实目的，给出文种及理由；未要求审查全文时不做文字、标点、结构或版式审查 |
-| 内容审查：审查内容、错别字、语病、用词、逻辑、前后矛盾、文种行文、标点或数字 | `references/review-workflow.md`、`references/review-content.md`、`references/review-output-examples.md`；按检查项加载 `references/conduct-rules.md`、`references/punctuation-standard.md`、`references/numeral-standard.md`；宽泛内容审查或涉及文种与行文、文种用语时，另读通用要求、文种索引及对应文种规则 | 宽泛内容审查默认执行完整内容类检查；点名单项时只查该项，不扩展到结构、要素或版式 |
+| 内容审查：审查内容、错别字、语病、用词、逻辑、前后矛盾、文种行文、标点或数字 | `references/review-workflow.md`、`references/review-content.md`、`references/review-output-examples.md`；按检查项加载 `references/conduct-rules.md`、`references/punctuation-standard.md`、`references/numeral-standard.md`；宽泛内容审查或涉及文种与行文、文种用语时，另读通用要求、文种索引及对应文种规则 | 宽泛内容审查默认执行完整内容类检查；点名单项时只查该项，不扩展到结构、要素或版式；只问文种或行文关系时，仅执行内容审查中的文种行文项，输出判断结论及理由 |
 | 结构与格式审查：检查结构、要素、页面、版式、排版或字体 | `references/review-workflow.md`、`references/review-structure-format.md`、`references/review-output-examples.md`；结构与要素审查另读通用要求、文种索引及对应文种规则；涉及 DOCX 版式时另读 `references/format-standard.md` | 结构和要素可在文字稿上检查；视觉版式只按实际读取和渲染能力判断，不默认扩展内容审查；“检查内容格式”等歧义表述先按路由顺序确认 |
 | 全面审查：同时检查内容、结构要素和格式 | 上述两类审查文件、`references/review-output-examples.md`、通用要求、文种索引、相应规范及对应文种规则 | 先输出内容审查，再输出结构与格式审查，不重复报告同一问题 |
 | 读取、批注或修订 DOCX | 主任务规则、`references/format-standard.md` 及两份标点、数字标准文件；审查时另读 `references/review-workflow.md`、`references/review-output-examples.md` | 按“Word 与 Excel 能力衔接”选择当前可用的文档能力，执行审查并按判定和输出格式交付 |
