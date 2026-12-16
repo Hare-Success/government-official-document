@@ -1,8 +1,8 @@
 # 政务公文 Skill
 
-面向中文党政机关公文审查、行文规则校验与文种判断的开放 Skill 项目。支持 15 类法定文种，提供内容审查、结构与格式审查、DOCX 批注或修订及 Excel／CSV 数据辅助核对能力。
+面向中文党政机关公文审查、行文规则校验与文种判断的开放 Skill 项目。支持 15 类法定文种，提供内容审查、结构与格式审查及 Excel／CSV 数据辅助核对能力。
 
-当前阶段只保留审查能力。公文起草、模板管理和内置 DOCX 模板已暂时移出项目，待审查规则稳定后再恢复。
+当前阶段只保留审查能力，不修改原文，不生成修改稿，也不做批注、修订。公文起草、修改、批注、修订、模板管理和内置 DOCX 模板已暂时移出项目，待审查规则稳定后再恢复。
 
 ## 主要功能
 
@@ -60,7 +60,7 @@ government-official-document/
 
 宽泛的内容审查默认执行完整内容类检查，点名单项时只查该项。单独完成一类审查后可提示是否继续另一类，但不自动扩展；用户明确限定只查某项或已经完成第二类检查时，不循环提示。用户列出多个检查项时，逐项全部检查；审查范围不明确或“检查内容格式”等表述存在歧义时，先确认再执行。
 
-起草公文、按模板写作或套用内置模板的请求，当前阶段不由本 Skill 承担。
+起草公文、修改文稿、批注、修订、按模板写作或套用内置模板的请求，当前阶段不由本 Skill 承担。
 
 ## 审查流程
 
@@ -68,20 +68,15 @@ government-official-document/
 
 以下流程图使用 Mermaid 语法。GitHub、GitLab、Gitee、VS Code、Typora 等支持 Mermaid 的 Markdown 查看器可直接渲染；不支持时显示为代码块，不影响阅读源码。
 
-### 1. 总流程：交付方式与范围路由
+### 1. 总流程：只审查与范围路由
 
 ```mermaid
 flowchart TD
-    A["用户请求：审查 / 文种判断 / 批注修订 / 修改"] --> B{"属于本 Skill 范围？"}
+    A["用户请求：审查 / 文种判断 / 修改 / 批注或修订"] --> B{"属于本 Skill 范围？"}
     B -->|"否：起草 / 套模板 / 非公文"| B1["说明当前阶段不支持，或按审查边界处理"]
     B -->|"是"| C["加载 SKILL.md<br/>工作原则 + 加载规则"]
-    C --> D["按用户原话判断交付方式"]
-    D --> D1["只审查（默认）<br/>列问题、建议、理由<br/>不改原文、不出修改稿"]
-    D --> D2["审查并修改<br/>先列关键问题，再给修改稿"]
-    D --> D3["DOCX 批注或修订<br/>操作副本，保留原件"]
-    D1 --> E
-    D2 --> E
-    D3 --> E
+    C --> D["只做审查<br/>列问题、建议、理由"]
+    D --> E
     E{"范围路由：按顺序判断，先命中先采用"}
     E -->|"① 限定具体检查项"| E1["只执行点名的检查项<br/>不扩展为完整内容审查<br/>只问文种 / 行文关系的，只执行文种行文项"]
     E -->|"② 明确点名类别"| E3["按点名类别执行<br/>内容类 / 结构要素类 / 版式类"]
@@ -129,11 +124,11 @@ flowchart TD
 
 ```mermaid
 flowchart TD
-    A["已确定交付方式和审查范围"] --> B{"SKILL.md 加载规则"}
+    A["已确定审查范围"] --> B{"SKILL.md 加载规则"}
     B -->|"内容审查"| L2["review-workflow.md<br/>review-content.md<br/>review-output-examples.md<br/>按检查项：标点 / 数字 / 行文规则<br/>宽泛内容审查另读通用要求、文种索引、文种规则<br/>只问文种或行文关系时加读文种索引、行文规则、对应文种规则"]
     B -->|"结构与格式审查"| L3["review-workflow.md<br/>review-structure-format.md<br/>review-output-examples.md<br/>结构与要素另读通用要求、文种索引、文种规则<br/>涉及 DOCX 版式另读 format-standard.md"]
     B -->|"全面审查"| L4["上述两类规则全部读取"]
-    B -->|"读取 / 批注 / 修订 DOCX"| L5["format-standard.md<br/>标点、数字标准<br/>审查时另读 review-workflow.md<br/>和 review-output-examples.md"]
+    B -->|"读取 DOCX 并审查"| L5["format-standard.md<br/>标点、数字标准<br/>审查时另读 review-workflow.md<br/>和 review-output-examples.md"]
     B -->|"Excel / CSV 核对"| L6["按主任务规则读取和统计<br/>不生成新工作簿"]
     L2 --> M["按已加载规则执行"]
     L3 --> M
@@ -177,7 +172,7 @@ flowchart TD
 
 ## 平台能力衔接
 
-本 Skill 只负责公文审查规则和流程，Word/Excel 文件的读取、编辑、批注、修订和验证由当前平台实际提供的文档或表格技能完成，不为本 Skill 另建同类技能。当前环境实际可用哪个就用哪个，候选技能包括 Kimi 环境的 `kimi-word:kimi-word`、`kimi-excel:kimi-excel`，DSH 环境的 `office`，以及其他等效 Word/文档或表格技能；具体优先级、降级和格式边界见 `SKILL.md` 的“Word 与 Excel 能力衔接”。
+本 Skill 只负责公文审查规则和流程，Word/Excel 文件的读取和读取结果验证由当前平台实际提供的文档或表格技能完成，不为本 Skill 另建同类技能；不调用这些技能修改、批注或修订文件。当前环境实际可用哪个就用哪个，候选技能包括 Kimi 环境的 `kimi-word:kimi-word`、`kimi-excel:kimi-excel`，DSH 环境的 `office`，以及其他等效 Word/文档或表格技能；具体优先级、降级和格式边界见 `SKILL.md` 的“Word 与 Excel 能力衔接”。
 
 ## 规则依据
 
