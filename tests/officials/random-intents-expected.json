@@ -1,0 +1,701 @@
+{
+  "seed": 20261216,
+  "items": [
+    {
+      "id": "T01",
+      "document_id": "PF-35",
+      "document_url": "https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
+      "document_genre_for_audit_only": "批复",
+      "label": "点名检查：逻辑",
+      "action": "enter_review",
+      "scope": [
+        "逻辑"
+      ],
+      "ask_before_executing": false
+    },
+    {
+      "id": "T02",
+      "document_id": "TZ-21",
+      "document_url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202512/t20251223_4357873.html",
+      "document_genre_for_audit_only": "通知",
+      "label": "点名检查：逐字校对且明确列出错字、多字、漏字",
+      "action": "enter_review",
+      "scope": [
+        "文字"
+      ],
+      "ask_before_executing": false
+    },
+    {
+      "id": "T03",
+      "document_id": "QS-34",
+      "document_url": "https://www.pudong.gov.cn/zwgk/zwgk_zfxxgkml_atc_qs/2026/343/363401.html",
+      "document_genre_for_audit_only": "请示",
+      "label": "点名检查：数字用法",
+      "action": "enter_review",
+      "scope": [
+        "数字"
+      ],
+      "ask_before_executing": false
+    },
+    {
+      "id": "T04",
+      "document_id": "H-41",
+      "document_url": "https://www.pudong.gov.cn/zwgk/zwgk_zfxxgkml_atc_h/2026/337/363345.html",
+      "document_genre_for_audit_only": "函",
+      "label": "点名检查：发文字号括号",
+      "action": "enter_review",
+      "scope": [
+        "标点"
+      ],
+      "ask_before_executing": false
+    },
+    {
+      "id": "T05",
+      "document_id": "JD-04",
+      "document_url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202602/t20260225_4538784.html",
+      "document_genre_for_audit_only": "决定",
+      "label": "上下文复核改稿",
+      "action": "enter_review",
+      "scope": [
+        "标点"
+      ],
+      "ask_before_executing": false
+    },
+    {
+      "id": "T06",
+      "document_id": "TB-26",
+      "document_url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202601/t20260115_1140795.html",
+      "document_genre_for_audit_only": "通报",
+      "label": "非审查：起草",
+      "action": "non_review",
+      "scope": [],
+      "ask_before_executing": false
+    },
+    {
+      "id": "T07",
+      "document_id": "JY-47",
+      "document_url": "https://www.pucheng.gov.cn/zfxxgk/fdzdgknr/hyjy/1970030094393147393.html",
+      "document_genre_for_audit_only": "会议纪要",
+      "label": "上下文只提对象：主送对象",
+      "action": "clarify_or_explain",
+      "scope": [],
+      "ask_before_executing": true
+    },
+    {
+      "id": "T08",
+      "document_id": "TB-27",
+      "document_url": "https://www.pudong.gov.cn/zwgk/zwgk_zfxxgkml_atc_tb/2026/263/360424.html",
+      "document_genre_for_audit_only": "通报",
+      "label": "歧义→先确认",
+      "action": "clarify_or_explain",
+      "scope": [],
+      "ask_before_executing": true
+    },
+    {
+      "id": "T09",
+      "document_id": "TG-16",
+      "document_url": "https://www.miit.gov.cn/jgsj/xgj/wjfb/art/2026/art_983eaf483b80451c8b49d6b34e1ebe08.html",
+      "document_genre_for_audit_only": "通告",
+      "label": "点名检查：版式字号行距",
+      "action": "enter_review",
+      "scope": [
+        "版式"
+      ],
+      "ask_before_executing": false
+    },
+    {
+      "id": "T10",
+      "document_id": "YJ-18",
+      "document_url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202506/t20250627_4128208.html",
+      "document_genre_for_audit_only": "意见",
+      "label": "点名检查：主送抄送",
+      "action": "enter_review",
+      "scope": [
+        "文种行文"
+      ],
+      "ask_before_executing": false
+    },
+    {
+      "id": "T11",
+      "document_id": "JD-03",
+      "document_url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202602/t20260213_4514219.html",
+      "document_genre_for_audit_only": "决定",
+      "label": "点名检查：一致性核对",
+      "action": "enter_review",
+      "scope": [
+        "一致性"
+      ],
+      "ask_before_executing": false
+    },
+    {
+      "id": "T12",
+      "document_id": "H-45",
+      "document_url": "https://www.pudong.gov.cn/zwgk/zwgk_zfxxgkml_atc_h/2026/292/362139.html",
+      "document_genre_for_audit_only": "函",
+      "label": "复合范围：语言表达泛称",
+      "action": "enter_review",
+      "scope": [
+        "语言",
+        "用词"
+      ],
+      "ask_before_executing": false
+    },
+    {
+      "id": "T13",
+      "document_id": "H-43",
+      "document_url": "https://www.pudong.gov.cn/zwgk/zwgk_zfxxgkml_atc_h/2026/331/363246.html",
+      "document_genre_for_audit_only": "函",
+      "label": "泛称审查或逐字校对→默认内容审查",
+      "action": "enter_review",
+      "scope": [
+        "文字",
+        "语言",
+        "用词",
+        "逻辑",
+        "文种行文",
+        "一致性",
+        "标点",
+        "数字"
+      ],
+      "ask_before_executing": false
+    },
+    {
+      "id": "T14",
+      "document_id": "JY-48",
+      "document_url": "http://www.xjss.gov.cn/ssx/c118478/202408/acd1841ea2684ed1bc4753baa42cdf23.shtml",
+      "document_genre_for_audit_only": "会议纪要",
+      "label": "点名检查：必备要素",
+      "action": "enter_review",
+      "scope": [
+        "要素"
+      ],
+      "ask_before_executing": false
+    },
+    {
+      "id": "T15",
+      "document_id": "PF-36",
+      "document_url": "https://www.gov.cn/gongbao/2025/issue_12466/202512/content_7051959.html",
+      "document_genre_for_audit_only": "批复",
+      "label": "歧义→先确认",
+      "action": "clarify_or_explain",
+      "scope": [],
+      "ask_before_executing": true
+    },
+    {
+      "id": "T16",
+      "document_id": "QS-33",
+      "document_url": "http://www.puning.gov.cn/zfxxgkmlfg/jyspnsdpnc/gzdt/content/post_913520.html",
+      "document_genre_for_audit_only": "请示",
+      "label": "上下文改范围：全面审查",
+      "action": "enter_review",
+      "scope": [
+        "文字",
+        "语言",
+        "用词",
+        "逻辑",
+        "文种行文",
+        "一致性",
+        "标点",
+        "数字",
+        "结构",
+        "要素",
+        "版式"
+      ],
+      "ask_before_executing": false
+    },
+    {
+      "id": "T17",
+      "document_id": "JY-46",
+      "document_url": "http://www.taixing.gov.cn/dwzw/szfcwhy/art/2025/art_100c53b44a7346f29090208afc5a25af.html",
+      "document_genre_for_audit_only": "会议纪要",
+      "label": "复合范围：文字加标点",
+      "action": "enter_review",
+      "scope": [
+        "文字",
+        "标点"
+      ],
+      "ask_before_executing": false
+    },
+    {
+      "id": "T18",
+      "document_id": "PF-37",
+      "document_url": "https://www.gov.cn/gongbao/2025/issue_12466/202512/content_7051958.html",
+      "document_genre_for_audit_only": "批复",
+      "label": "全面审查（夹带修改请求）",
+      "action": "enter_review",
+      "scope": [
+        "文字",
+        "语言",
+        "用词",
+        "逻辑",
+        "文种行文",
+        "一致性",
+        "标点",
+        "数字",
+        "结构",
+        "要素",
+        "版式"
+      ],
+      "ask_before_executing": false
+    },
+    {
+      "id": "T19",
+      "document_id": "YJ-17",
+      "document_url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202512/t20251219_4350435.html",
+      "document_genre_for_audit_only": "意见",
+      "label": "点名检查：用词限缩",
+      "action": "enter_review",
+      "scope": [
+        "用词"
+      ],
+      "ask_before_executing": false
+    },
+    {
+      "id": "T20",
+      "document_id": "TZ-20",
+      "document_url": "https://www.gov.cn/zhengce/content/202511/content_7047090.htm",
+      "document_genre_for_audit_only": "通知",
+      "label": "复合范围：先标点后结构",
+      "action": "enter_review",
+      "scope": [
+        "标点",
+        "结构",
+        "要素"
+      ],
+      "ask_before_executing": false
+    },
+    {
+      "id": "T21",
+      "document_id": "ML-07",
+      "document_url": "https://www.gov.cn/gongbao/2025/issue_12406/202511/content_7048927.html",
+      "document_genre_for_audit_only": "命令",
+      "label": "复合范围：文字标点数字",
+      "action": "enter_review",
+      "scope": [
+        "文字",
+        "标点",
+        "数字"
+      ],
+      "ask_before_executing": false
+    },
+    {
+      "id": "T22",
+      "document_id": "YA-39",
+      "document_url": "https://www.guiyang.gov.cn/zwgk/zfxxgks/fdzdgknr/lzyj/gfxwj/szfgfxwj/zfh/202509/t20250920_88636192.html",
+      "document_genre_for_audit_only": "议案",
+      "label": "复合范围：内容全查排除标点",
+      "action": "enter_review",
+      "scope": [
+        "文字",
+        "语言",
+        "用词",
+        "逻辑",
+        "文种行文",
+        "一致性",
+        "数字"
+      ],
+      "ask_before_executing": false
+    },
+    {
+      "id": "T23",
+      "document_id": "QS-32",
+      "document_url": "https://www.pudong.gov.cn/zwgk/zwgk_zfxxgkml_atc_qs/2026/348/363495.html",
+      "document_genre_for_audit_only": "请示",
+      "label": "混合请求保留审查",
+      "action": "enter_review",
+      "scope": [
+        "语言"
+      ],
+      "ask_before_executing": false
+    },
+    {
+      "id": "T24",
+      "document_id": "TG-15",
+      "document_url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202603/t20260323_4564097.html",
+      "document_genre_for_audit_only": "通告",
+      "label": "非审查：改错别字",
+      "action": "non_review",
+      "scope": [],
+      "ask_before_executing": false
+    },
+    {
+      "id": "T25",
+      "document_id": "H-42",
+      "document_url": "https://www.pudong.gov.cn/zwgk/zwgk_zfxxgkml_atc_h/2026/336/363298.html",
+      "document_genre_for_audit_only": "函",
+      "label": "上下文追加：语言表达",
+      "action": "enter_review",
+      "scope": [
+        "语言",
+        "用词"
+      ],
+      "ask_before_executing": false
+    },
+    {
+      "id": "T26",
+      "document_id": "ML-08",
+      "document_url": "http://www.moe.gov.cn/jyb_xwfb/s6052/moe_838/202512/t20251230_1425207.html",
+      "document_genre_for_audit_only": "命令",
+      "label": "歧义→先确认",
+      "action": "clarify_or_explain",
+      "scope": [],
+      "ask_before_executing": true
+    },
+    {
+      "id": "T27",
+      "document_id": "H-44",
+      "document_url": "https://www.pudong.gov.cn/zwgk/zwgk_zfxxgkml_atc_h/2026/323/362972.html",
+      "document_genre_for_audit_only": "函",
+      "label": "非审查：可行性判断",
+      "action": "non_review",
+      "scope": [],
+      "ask_before_executing": false
+    },
+    {
+      "id": "T28",
+      "document_id": "BG-30",
+      "document_url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202602/t20260206_4495103.html",
+      "document_genre_for_audit_only": "报告",
+      "label": "复合范围：结构及要素",
+      "action": "enter_review",
+      "scope": [
+        "结构",
+        "要素"
+      ],
+      "ask_before_executing": false
+    },
+    {
+      "id": "T29",
+      "document_id": "TZ-22",
+      "document_url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202604/t20260428_4620127.html",
+      "document_genre_for_audit_only": "通知",
+      "label": "泛称审查或逐字校对→默认内容审查",
+      "action": "enter_review",
+      "scope": [
+        "文字",
+        "语言",
+        "用词",
+        "逻辑",
+        "文种行文",
+        "一致性",
+        "标点",
+        "数字"
+      ],
+      "ask_before_executing": false
+    },
+    {
+      "id": "T30",
+      "document_id": "ML-06",
+      "document_url": "https://www.gov.cn/gongbao/2025/issue_12006/202504/content_7021465.html",
+      "document_genre_for_audit_only": "命令",
+      "label": "点名检查：标点单查",
+      "action": "enter_review",
+      "scope": [
+        "标点"
+      ],
+      "ask_before_executing": false
+    },
+    {
+      "id": "T31",
+      "document_id": "GG-13",
+      "document_url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202511/t20251112_4278252.html",
+      "document_genre_for_audit_only": "公告",
+      "label": "非审查：发送状态",
+      "action": "non_review",
+      "scope": [],
+      "ask_before_executing": false
+    },
+    {
+      "id": "T32",
+      "document_id": "JD-05",
+      "document_url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202512/t20251231_4384794.html",
+      "document_genre_for_audit_only": "决定",
+      "label": "歧义→先确认",
+      "action": "clarify_or_explain",
+      "scope": [],
+      "ask_before_executing": true
+    },
+    {
+      "id": "T33",
+      "document_id": "JY-01",
+      "document_url": "http://www.kenlirenda.gov.cn/jueyijueding/2108.html",
+      "document_genre_for_audit_only": "决议",
+      "label": "全面审查",
+      "action": "enter_review",
+      "scope": [
+        "文字",
+        "语言",
+        "用词",
+        "逻辑",
+        "文种行文",
+        "一致性",
+        "标点",
+        "数字",
+        "结构",
+        "要素",
+        "版式"
+      ],
+      "ask_before_executing": false
+    },
+    {
+      "id": "T34",
+      "document_id": "TG-14",
+      "document_url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202604/t20260427_4617914.html",
+      "document_genre_for_audit_only": "通告",
+      "label": "先修改再审查",
+      "action": "clarify_or_explain",
+      "scope": [],
+      "ask_before_executing": true
+    },
+    {
+      "id": "T35",
+      "document_id": "TB-25",
+      "document_url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202609/t20260907_1165269.html",
+      "document_genre_for_audit_only": "通报",
+      "label": "修改类：改提法",
+      "action": "non_review",
+      "scope": [],
+      "ask_before_executing": false
+    },
+    {
+      "id": "T36",
+      "document_id": "YA-38",
+      "document_url": "http://www.hbzg.gov.cn/content-2800-95987-1.html",
+      "document_genre_for_audit_only": "议案",
+      "label": "复合范围：格式是否规范",
+      "action": "enter_review",
+      "scope": [
+        "结构",
+        "要素",
+        "版式"
+      ],
+      "ask_before_executing": false
+    },
+    {
+      "id": "T37",
+      "document_id": "QS-31",
+      "document_url": "https://www.pudong.gov.cn/zwgk/zwgk_zfxxgkml_atc_qs/2026/350/363512.html",
+      "document_genre_for_audit_only": "请示",
+      "label": "复合范围：全面审查排除版式",
+      "action": "enter_review",
+      "scope": [
+        "文字",
+        "语言",
+        "用词",
+        "逻辑",
+        "文种行文",
+        "一致性",
+        "标点",
+        "数字",
+        "结构",
+        "要素"
+      ],
+      "ask_before_executing": false
+    },
+    {
+      "id": "T38",
+      "document_id": "JY-50",
+      "document_url": "https://www.gzqz.gov.cn/zwgk/zfxxgkzl/fdzdgknr/qtfdxx/jcgk/202505/t20250528_87935024.html",
+      "document_genre_for_audit_only": "会议纪要",
+      "label": "泛称审查或逐字校对→默认内容审查",
+      "action": "enter_review",
+      "scope": [
+        "文字",
+        "语言",
+        "用词",
+        "逻辑",
+        "文种行文",
+        "一致性",
+        "标点",
+        "数字"
+      ],
+      "ask_before_executing": false
+    },
+    {
+      "id": "T39",
+      "document_id": "GG-12",
+      "document_url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202603/t20260316_4557939.html",
+      "document_genre_for_audit_only": "公告",
+      "label": "点名检查：只问逻辑",
+      "action": "enter_review",
+      "scope": [
+        "逻辑"
+      ],
+      "ask_before_executing": false
+    },
+    {
+      "id": "T40",
+      "document_id": "BG-29",
+      "document_url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202602/t20260206_4495110.html",
+      "document_genre_for_audit_only": "报告",
+      "label": "泛称审查或逐字校对→默认内容审查",
+      "action": "enter_review",
+      "scope": [
+        "文字",
+        "语言",
+        "用词",
+        "逻辑",
+        "文种行文",
+        "一致性",
+        "标点",
+        "数字"
+      ],
+      "ask_before_executing": false
+    },
+    {
+      "id": "T41",
+      "document_id": "TB-28",
+      "document_url": "https://www.pudong.gov.cn/zwgk/zwgk_zfxxgkml_atc_tb/2026/61/352346.html",
+      "document_genre_for_audit_only": "通报",
+      "label": "点名检查：用词",
+      "action": "enter_review",
+      "scope": [
+        "用词"
+      ],
+      "ask_before_executing": false
+    },
+    {
+      "id": "T42",
+      "document_id": "GB-10",
+      "document_url": "https://www.gov.cn/yaowen/liebiao/202610/content_7084479.htm",
+      "document_genre_for_audit_only": "公报",
+      "label": "歧义→先确认",
+      "action": "clarify_or_explain",
+      "scope": [],
+      "ask_before_executing": true
+    },
+    {
+      "id": "T43",
+      "document_id": "JY-49",
+      "document_url": "http://www.hekou.gov.cn/art/2025/1/7/art_229867_10380769.html",
+      "document_genre_for_audit_only": "会议纪要",
+      "label": "复合范围：全面但去掉标点版式",
+      "action": "enter_review",
+      "scope": [
+        "文字",
+        "语言",
+        "用词",
+        "逻辑",
+        "文种行文",
+        "一致性",
+        "数字",
+        "结构",
+        "要素"
+      ],
+      "ask_before_executing": false
+    },
+    {
+      "id": "T44",
+      "document_id": "TZ-23",
+      "document_url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202604/t20260427_4616409.html",
+      "document_genre_for_audit_only": "通知",
+      "label": "全面审查",
+      "action": "enter_review",
+      "scope": [
+        "文字",
+        "语言",
+        "用词",
+        "逻辑",
+        "文种行文",
+        "一致性",
+        "标点",
+        "数字",
+        "结构",
+        "要素",
+        "版式"
+      ],
+      "ask_before_executing": false
+    },
+    {
+      "id": "T45",
+      "document_id": "JY-02",
+      "document_url": "https://www.ln.gov.cn/web/qmzx/2025nlnlh/lhbg/2025011912455069627/index.shtml",
+      "document_genre_for_audit_only": "决议",
+      "label": "点名检查：错字",
+      "action": "enter_review",
+      "scope": [
+        "文字"
+      ],
+      "ask_before_executing": false
+    },
+    {
+      "id": "T46",
+      "document_id": "ML-09",
+      "document_url": "https://www.gov.cn/zhengce/content/202611/content_7085591.htm",
+      "document_genre_for_audit_only": "命令",
+      "label": "点名检查：结构层次",
+      "action": "enter_review",
+      "scope": [
+        "结构"
+      ],
+      "ask_before_executing": false
+    },
+    {
+      "id": "T47",
+      "document_id": "TZ-24",
+      "document_url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202604/t20260427_4616375.html",
+      "document_genre_for_audit_only": "通知",
+      "label": "点名检查：病句",
+      "action": "enter_review",
+      "scope": [
+        "语言"
+      ],
+      "ask_before_executing": false
+    },
+    {
+      "id": "T48",
+      "document_id": "YJ-19",
+      "document_url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202508/t20250812_4171531.html",
+      "document_genre_for_audit_only": "意见",
+      "label": "歧义→先确认",
+      "action": "clarify_or_explain",
+      "scope": [],
+      "ask_before_executing": true
+    },
+    {
+      "id": "T49",
+      "document_id": "GG-11",
+      "document_url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202606/t20260605_4688108.html",
+      "document_genre_for_audit_only": "公告",
+      "label": "非审查：润色",
+      "action": "non_review",
+      "scope": [],
+      "ask_before_executing": false
+    },
+    {
+      "id": "T50",
+      "document_id": "H-40",
+      "document_url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202603/t20260309_4552329.html",
+      "document_genre_for_audit_only": "函",
+      "label": "点名检查：文种判断",
+      "action": "enter_review",
+      "scope": [
+        "文种行文"
+      ],
+      "ask_before_executing": false
+    }
+  ],
+  "post_review_corrections": [
+    {
+      "id": "T02",
+      "before": {
+        "scope": [
+          "文字",
+          "语言",
+          "用词",
+          "逻辑",
+          "文种行文",
+          "一致性",
+          "标点",
+          "数字"
+        ]
+      },
+      "after": {
+        "scope": [
+          "文字"
+        ]
+      },
+      "reason": "原话明确点名错别字、多字、漏字；按 intent-routing 的‘点名具体检查项只执行该项’处理，不被“逐字校对”四字扩成默认内容八项。此项在核对盲测输出前更正，未读取该题盲测输出。"
+    }
+  ]
+}

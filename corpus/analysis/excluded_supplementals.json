@@ -1,0 +1,6 @@
+{
+  "reason": "部委令页面仅刊规章正文和括注公布说明，无完整令头/签署/现予公布；不计入命令（令）证据",
+  "excluded": "gazette_orders_selected.json 8条原始页(含1条国务院令与7条部委令)；该国务院令852号已由完整原件替代计入",
+  "orders_full_2026": 25,
+  "orders_signed_2025": 5
+}

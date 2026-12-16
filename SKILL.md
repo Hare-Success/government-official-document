@@ -5,7 +5,7 @@ description: >-
   公报、公告、通告、意见、通知、通报、报告、请示、批复、议案、函、纪要十五类文种，
   依据 GB/T 9704—2012 检查版式，依据 GB/T 15834—2011 和 GB/T 15835—2011 检查标点符号和
   数字用法，检查错别字、语病、用词、内容逻辑、事实一致性、公文要素和行文关系；可读取 DOCX 审查，并处理 Excel/CSV 数据辅助核对。当前阶段只支持审查，不承担起草、修改、批注、修订或模板制作。
-  当用户要求校对审查、检查内容是否正确、检查逻辑或结构是否一致完整、检查行文或格式、核对文种或行文关系时调用；不因写公文、起草材料、修改文稿、批注修订或套用模板而调用。
+  当用户提交或提到公文并要求审核、校对、复查、把关，询问有没有错误、漏项、是否符合公文规范，询问文种或行文关系，或要求检查错别字、语病、逻辑、事实一致性、标点、数字、结构、公文要素、版式、排版时调用；用户没有说“审查”但点名要检查这些内容时也应调用。不因写公文、起草材料、修改文稿、润色、批注修订、模板制作或套用、转换格式或单纯解读材料而调用。
 ---
 
 # 公文审查与行文规则校验
@@ -23,14 +23,14 @@ description: >-
 
 ## 加载规则
 
-先判断审查范围。审查任务按范围加载，不预读与检查项无关的规则；涉及文种、行文关系、结构、公文要素或全面审查时，读取 [通用要求](references/common-standard.md)、[文种索引](references/document-types.md) 及对应文种规则。其他任务按主任务加载：
+确认属于审查任务后，先按 [审查意图识别与范围归一](references/intent-routing.md) 从用户原话和上下文提取审查动作、对象、检查项和范围限定，确定是否需先确认，再判断审查范围。下表的“用户意图”包括同义说法；按表读取审查流程、类别清单和输出规则，但点名单项时只执行对应项，不把整类清单作为执行范围，标点、数字、行文等专门标准按命中项加载，不预读未命中项。范围不明确或存在明显歧义时先确认，不提前执行候选检查。审查任务按范围加载，不预读与检查项无关的规则；涉及文种、行文关系、结构、公文要素或全面审查时，读取 [通用要求](references/common-standard.md)、[文种索引](references/document-types.md) 及对应文种规则。其他任务按主任务加载：
 
 | 用户意图 | 必须继续读取 | 执行方式 |
 | --- | --- | --- |
 | 内容审查：审查内容、错别字、语病、用词、逻辑、前后矛盾、文种行文、标点或数字 | `references/review-workflow.md`、`references/review-content.md`、`references/review-output-examples.md`；按检查项加载 `references/conduct-rules.md`、`references/punctuation-standard.md`、`references/numeral-standard.md`；宽泛内容审查或涉及文种与行文、文种用语时，另读通用要求、文种索引及对应文种规则 | 宽泛内容审查默认执行完整内容类检查；点名单项时只查该项，不扩展到结构、要素或版式；只问文种或行文关系时，仅执行内容审查中的文种行文项，输出判断结论及理由 |
 | 结构与格式审查：检查结构、要素、页面、版式、排版或字体 | `references/review-workflow.md`、`references/review-structure-format.md`、`references/review-output-examples.md`；结构与要素审查另读通用要求、文种索引及对应文种规则；涉及 DOCX 版式时另读 `references/format-standard.md` | 结构和要素可在文字稿上检查；视觉版式只按实际读取和渲染能力判断，不默认扩展内容审查；“检查内容格式”等歧义表述先按路由顺序确认 |
 | 全面审查：同时检查内容、结构要素和格式 | 上述两类审查文件、`references/review-output-examples.md`、通用要求、文种索引、相应规范及对应文种规则 | 先输出内容审查，再输出结构与格式审查，不重复报告同一问题 |
-| 读取 DOCX 并审查 | 主任务规则、`references/format-standard.md` 及两份标点、数字标准文件；审查时另读 `references/review-workflow.md`、`references/review-output-examples.md` | 按“Word 与 Excel 能力衔接”选择当前可用的文档读取能力，执行审查并按判定和输出格式交付 |
+| 读取 DOCX 并审查 | 已确定的主任务规则；涉及 DOCX 版式时读 `references/format-standard.md`；标点、数字只在点中对应检查项时另读标准文件；审查时另读 `references/review-workflow.md`、`references/review-output-examples.md` | 先按意图归一确定范围；按“Word 与 Excel 能力衔接”选择当前可用的文档读取能力，不因文件是 DOCX 就加载无关检查项的规则或扩大检查范围 |
 | 上传 Excel/CSV 并要求核对内容 | 主任务规则 | 只读取和分析数据，不生成新工作簿；不得据此虚构事实 |
 
 文种规则位于 `references/types/`，用于判断文种、行文关系和专属审查项。一次选择一份主文种规则；比较、拆分或审查多份文书时可按需增加。

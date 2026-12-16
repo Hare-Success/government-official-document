@@ -1,0 +1,3139 @@
+{
+  "method": "确定性词面线索首轮标注；计数单位是文档数，统计仅描述这批公开材料，不是正确率或标准要求",
+  "corpus_size": 667,
+  "formula_patterns": {
+    "通知执行要求": {
+      "doc_type": "通知",
+      "document_count": 182,
+      "occurrences_in_sentences": 182,
+      "doc_ids": [
+        "DOC0001",
+        "DOC0002",
+        "DOC0006",
+        "DOC0007",
+        "DOC0008",
+        "DOC0009",
+        "DOC0012",
+        "DOC0013",
+        "DOC0018",
+        "DOC0019",
+        "DOC0020",
+        "DOC0021",
+        "DOC0023",
+        "DOC0029",
+        "DOC0031",
+        "DOC0033",
+        "DOC0035",
+        "DOC0037",
+        "DOC0044",
+        "DOC0047",
+        "DOC0051",
+        "DOC0053",
+        "DOC0054",
+        "DOC0057",
+        "DOC0059",
+        "DOC0061",
+        "DOC0070",
+        "DOC0074",
+        "DOC0077",
+        "DOC0079",
+        "DOC0080",
+        "DOC0084",
+        "DOC0085",
+        "DOC0088",
+        "DOC0090",
+        "DOC0091",
+        "DOC0101",
+        "DOC0103",
+        "DOC0104",
+        "DOC0105",
+        "DOC0106",
+        "DOC0107",
+        "DOC0109",
+        "DOC0113",
+        "DOC0115",
+        "DOC0119",
+        "DOC0120",
+        "DOC0126",
+        "DOC0129",
+        "DOC0133",
+        "DOC0138",
+        "DOC0140",
+        "DOC0141",
+        "DOC0142",
+        "DOC0143",
+        "DOC0150",
+        "DOC0153",
+        "DOC0154",
+        "DOC0155",
+        "DOC0168",
+        "DOC0174",
+        "DOC0185",
+        "DOC0199",
+        "DOC0203",
+        "DOC0209",
+        "DOC0211",
+        "DOC0213",
+        "DOC0216",
+        "DOC0217",
+        "DOC0219",
+        "DOC0220",
+        "DOC0221",
+        "DOC0222",
+        "DOC0223",
+        "DOC0224",
+        "DOC0227",
+        "DOC0228",
+        "DOC0230",
+        "DOC0231",
+        "DOC0234",
+        "DOC0235",
+        "DOC0237",
+        "DOC0238",
+        "DOC0239",
+        "DOC0242",
+        "DOC0245",
+        "DOC0250",
+        "DOC0251",
+        "DOC0252",
+        "DOC0257",
+        "DOC0258",
+        "DOC0261",
+        "DOC0263",
+        "DOC0268",
+        "DOC0269",
+        "DOC0271",
+        "DOC0272",
+        "DOC0273",
+        "DOC0277",
+        "DOC0280",
+        "DOC0284",
+        "DOC0285",
+        "DOC0291",
+        "DOC0293",
+        "DOC0296",
+        "DOC0297",
+        "DOC0298",
+        "DOC0300",
+        "DOC0301",
+        "DOC0304",
+        "DOC0306",
+        "DOC0308",
+        "DOC0312",
+        "DOC0313",
+        "DOC0324",
+        "DOC0325",
+        "DOC0326",
+        "DOC0330",
+        "DOC0336",
+        "DOC0339",
+        "DOC0341",
+        "DOC0342",
+        "DOC0344",
+        "DOC0345",
+        "DOC0347",
+        "DOC0355",
+        "DOC0357",
+        "DOC0358",
+        "DOC0359",
+        "DOC0365",
+        "DOC0371",
+        "DOC0372",
+        "DOC0373",
+        "DOC0377",
+        "DOC0378",
+        "DOC0381",
+        "DOC0382",
+        "DOC0390",
+        "DOC0400",
+        "DOC0404",
+        "DOC0405",
+        "DOC0406",
+        "DOC0407",
+        "DOC0409",
+        "DOC0410",
+        "DOC0411",
+        "DOC0412",
+        "DOC0413",
+        "DOC0419",
+        "DOC0421",
+        "DOC0424",
+        "DOC0425",
+        "DOC0430",
+        "DOC0438",
+        "DOC0439",
+        "DOC0441",
+        "DOC0442",
+        "DOC0446",
+        "DOC0448",
+        "DOC0457",
+        "DOC0458",
+        "DOC0459",
+        "DOC0462",
+        "DOC0464",
+        "DOC0475",
+        "DOC0481",
+        "DOC0482",
+        "DOC0486",
+        "DOC0488",
+        "DOC0489",
+        "DOC0498",
+        "DOC0499",
+        "DOC0502",
+        "DOC0503",
+        "DOC0511",
+        "DOC0521",
+        "DOC0538",
+        "DOC0540",
+        "DOC0544",
+        "DOC0561",
+        "DOC0562",
+        "DOC0591"
+      ],
+      "examples": [
+        {
+          "doc_id": "DOC0001",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202601/t20260105_4400940.html",
+          "sentence": "为深入实施北京城市总体规划，充分发挥国土空间规划对乡村建设的规划引领和要素保障作用，进一步提高乡村地区规划管理效能，北京市规划和自然资源委员会制定了《关于提升乡村地区规划实施效能 打通项目落地“最后一公里”的指导意见》，已经2025年第22次委主任办公会议审议通过，现予印发，请遵照执行。"
+        },
+        {
+          "doc_id": "DOC0002",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202601/t20260104_4398012.html",
+          "sentence": "为深入贯彻落实本市关于进一步优化完善推动科技创新和产业融合发展机制要求，提升本市中试服务能力，优化中试发展生态，形成专业化综合性中试服务体系，北京市发展和改革委员会，北京市经济和信息化局，北京市科学技术委员会、中关村科技园区管理委员会联合制定了《关于进一步提升本市中试服务能力促进科技创新和产业创新融合发展的若干措施》，经市政府审定同意，现印发给你们，请认真贯彻落实。"
+        },
+        {
+          "doc_id": "DOC0006",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202601/t20260119_4444919.html",
+          "sentence": "现将《北京市关于加快培育“超现场”产业生态的若干措施》印发给你们，请结合实际认真贯彻落实。"
+        },
+        {
+          "doc_id": "DOC0007",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202601/t20260126_4466396.html",
+          "sentence": "为全面贯彻党的二十大和二十届历次全会精神，深入贯彻习近平生态文明思想和习近平总书记对北京重要讲话精神，按照党中央、国务院关于推进美丽中国建设的决策部署和市委、市政府相关工作要求，加快经济社会发展全面绿色转型，深入推进美丽北京建设，经市政府同意，现将《美丽北京建设2026年行动计划》印发给你们，请结合实际认真抓好落实。"
+        }
+      ]
+    },
+    "特此通知": {
+      "doc_type": "通知",
+      "document_count": 166,
+      "occurrences_in_sentences": 166,
+      "doc_ids": [
+        "DOC0001",
+        "DOC0002",
+        "DOC0009",
+        "DOC0017",
+        "DOC0018",
+        "DOC0021",
+        "DOC0035",
+        "DOC0036",
+        "DOC0048",
+        "DOC0052",
+        "DOC0058",
+        "DOC0064",
+        "DOC0065",
+        "DOC0067",
+        "DOC0069",
+        "DOC0074",
+        "DOC0082",
+        "DOC0085",
+        "DOC0088",
+        "DOC0094",
+        "DOC0098",
+        "DOC0100",
+        "DOC0102",
+        "DOC0119",
+        "DOC0120",
+        "DOC0124",
+        "DOC0126",
+        "DOC0140",
+        "DOC0141",
+        "DOC0145",
+        "DOC0148",
+        "DOC0150",
+        "DOC0154",
+        "DOC0156",
+        "DOC0159",
+        "DOC0161",
+        "DOC0167",
+        "DOC0170",
+        "DOC0171",
+        "DOC0174",
+        "DOC0175",
+        "DOC0181",
+        "DOC0185",
+        "DOC0191",
+        "DOC0192",
+        "DOC0193",
+        "DOC0195",
+        "DOC0197",
+        "DOC0200",
+        "DOC0201",
+        "DOC0202",
+        "DOC0210",
+        "DOC0213",
+        "DOC0223",
+        "DOC0230",
+        "DOC0233",
+        "DOC0234",
+        "DOC0236",
+        "DOC0237",
+        "DOC0246",
+        "DOC0248",
+        "DOC0249",
+        "DOC0254",
+        "DOC0263",
+        "DOC0268",
+        "DOC0269",
+        "DOC0272",
+        "DOC0273",
+        "DOC0275",
+        "DOC0279",
+        "DOC0280",
+        "DOC0282",
+        "DOC0283",
+        "DOC0287",
+        "DOC0290",
+        "DOC0292",
+        "DOC0296",
+        "DOC0297",
+        "DOC0298",
+        "DOC0300",
+        "DOC0304",
+        "DOC0306",
+        "DOC0307",
+        "DOC0309",
+        "DOC0313",
+        "DOC0314",
+        "DOC0315",
+        "DOC0317",
+        "DOC0321",
+        "DOC0323",
+        "DOC0324",
+        "DOC0325",
+        "DOC0326",
+        "DOC0329",
+        "DOC0330",
+        "DOC0335",
+        "DOC0337",
+        "DOC0339",
+        "DOC0342",
+        "DOC0344",
+        "DOC0356",
+        "DOC0361",
+        "DOC0362",
+        "DOC0363",
+        "DOC0366",
+        "DOC0375",
+        "DOC0379",
+        "DOC0381",
+        "DOC0382",
+        "DOC0388",
+        "DOC0389",
+        "DOC0391",
+        "DOC0398",
+        "DOC0400",
+        "DOC0401",
+        "DOC0402",
+        "DOC0403",
+        "DOC0404",
+        "DOC0424",
+        "DOC0426",
+        "DOC0428",
+        "DOC0434",
+        "DOC0436",
+        "DOC0442",
+        "DOC0447",
+        "DOC0452",
+        "DOC0454",
+        "DOC0455",
+        "DOC0461",
+        "DOC0463",
+        "DOC0464",
+        "DOC0465",
+        "DOC0466",
+        "DOC0467",
+        "DOC0469",
+        "DOC0470",
+        "DOC0471",
+        "DOC0475",
+        "DOC0477",
+        "DOC0478",
+        "DOC0479",
+        "DOC0481",
+        "DOC0486",
+        "DOC0487",
+        "DOC0497",
+        "DOC0503",
+        "DOC0510",
+        "DOC0513",
+        "DOC0515",
+        "DOC0519",
+        "DOC0520",
+        "DOC0521",
+        "DOC0522",
+        "DOC0526",
+        "DOC0527",
+        "DOC0541",
+        "DOC0544",
+        "DOC0548",
+        "DOC0558",
+        "DOC0563",
+        "DOC0572",
+        "DOC0582",
+        "DOC0584",
+        "DOC0586",
+        "DOC0592",
+        "DOC0599"
+      ],
+      "examples": [
+        {
+          "doc_id": "DOC0001",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202601/t20260105_4400940.html",
+          "sentence": "特此通知。"
+        },
+        {
+          "doc_id": "DOC0002",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202601/t20260104_4398012.html",
+          "sentence": "特此通知。"
+        },
+        {
+          "doc_id": "DOC0009",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202607/t20260708_4751733.html",
+          "sentence": "特此通知。"
+        },
+        {
+          "doc_id": "DOC0017",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202602/t20260205_4493677.html",
+          "sentence": "特此通知。"
+        }
+      ]
+    },
+    "通知缘由目的开头": {
+      "doc_type": "通知",
+      "document_count": 369,
+      "occurrences_in_sentences": 437,
+      "doc_ids": [
+        "DOC0001",
+        "DOC0002",
+        "DOC0004",
+        "DOC0005",
+        "DOC0006",
+        "DOC0007",
+        "DOC0008",
+        "DOC0009",
+        "DOC0012",
+        "DOC0013",
+        "DOC0018",
+        "DOC0019",
+        "DOC0020",
+        "DOC0021",
+        "DOC0023",
+        "DOC0024",
+        "DOC0025",
+        "DOC0026",
+        "DOC0027",
+        "DOC0028",
+        "DOC0030",
+        "DOC0031",
+        "DOC0036",
+        "DOC0037",
+        "DOC0038",
+        "DOC0039",
+        "DOC0040",
+        "DOC0041",
+        "DOC0044",
+        "DOC0048",
+        "DOC0049",
+        "DOC0050",
+        "DOC0051",
+        "DOC0052",
+        "DOC0053",
+        "DOC0054",
+        "DOC0055",
+        "DOC0059",
+        "DOC0061",
+        "DOC0063",
+        "DOC0064",
+        "DOC0065",
+        "DOC0066",
+        "DOC0070",
+        "DOC0074",
+        "DOC0075",
+        "DOC0079",
+        "DOC0080",
+        "DOC0082",
+        "DOC0083",
+        "DOC0085",
+        "DOC0086",
+        "DOC0088",
+        "DOC0090",
+        "DOC0091",
+        "DOC0092",
+        "DOC0093",
+        "DOC0094",
+        "DOC0096",
+        "DOC0097",
+        "DOC0099",
+        "DOC0100",
+        "DOC0101",
+        "DOC0104",
+        "DOC0105",
+        "DOC0106",
+        "DOC0107",
+        "DOC0110",
+        "DOC0111",
+        "DOC0112",
+        "DOC0113",
+        "DOC0115",
+        "DOC0117",
+        "DOC0118",
+        "DOC0119",
+        "DOC0120",
+        "DOC0121",
+        "DOC0123",
+        "DOC0125",
+        "DOC0126",
+        "DOC0129",
+        "DOC0132",
+        "DOC0138",
+        "DOC0139",
+        "DOC0140",
+        "DOC0142",
+        "DOC0143",
+        "DOC0147",
+        "DOC0149",
+        "DOC0151",
+        "DOC0152",
+        "DOC0154",
+        "DOC0156",
+        "DOC0160",
+        "DOC0161",
+        "DOC0167",
+        "DOC0170",
+        "DOC0171",
+        "DOC0172",
+        "DOC0173",
+        "DOC0174",
+        "DOC0175",
+        "DOC0176",
+        "DOC0178",
+        "DOC0179",
+        "DOC0180",
+        "DOC0181",
+        "DOC0182",
+        "DOC0184",
+        "DOC0185",
+        "DOC0188",
+        "DOC0191",
+        "DOC0192",
+        "DOC0195",
+        "DOC0196",
+        "DOC0197",
+        "DOC0199",
+        "DOC0200",
+        "DOC0201",
+        "DOC0202",
+        "DOC0203",
+        "DOC0204",
+        "DOC0205",
+        "DOC0206",
+        "DOC0208",
+        "DOC0209",
+        "DOC0210",
+        "DOC0211",
+        "DOC0212",
+        "DOC0214",
+        "DOC0215",
+        "DOC0216",
+        "DOC0217",
+        "DOC0218",
+        "DOC0219",
+        "DOC0220",
+        "DOC0221",
+        "DOC0223",
+        "DOC0224",
+        "DOC0225",
+        "DOC0227",
+        "DOC0228",
+        "DOC0229",
+        "DOC0231",
+        "DOC0232",
+        "DOC0233",
+        "DOC0234",
+        "DOC0235",
+        "DOC0237",
+        "DOC0238",
+        "DOC0242",
+        "DOC0243",
+        "DOC0244",
+        "DOC0245",
+        "DOC0246",
+        "DOC0248",
+        "DOC0249",
+        "DOC0250",
+        "DOC0251",
+        "DOC0253",
+        "DOC0254",
+        "DOC0256",
+        "DOC0257",
+        "DOC0258",
+        "DOC0259",
+        "DOC0260",
+        "DOC0261",
+        "DOC0263",
+        "DOC0266",
+        "DOC0267",
+        "DOC0268",
+        "DOC0269",
+        "DOC0270",
+        "DOC0272",
+        "DOC0273",
+        "DOC0276",
+        "DOC0277",
+        "DOC0278",
+        "DOC0279",
+        "DOC0280",
+        "DOC0281",
+        "DOC0282",
+        "DOC0283",
+        "DOC0284",
+        "DOC0286",
+        "DOC0287",
+        "DOC0288",
+        "DOC0289",
+        "DOC0290",
+        "DOC0292",
+        "DOC0293",
+        "DOC0295",
+        "DOC0296",
+        "DOC0297",
+        "DOC0300",
+        "DOC0302",
+        "DOC0303",
+        "DOC0304",
+        "DOC0305",
+        "DOC0306",
+        "DOC0312",
+        "DOC0313",
+        "DOC0314",
+        "DOC0317",
+        "DOC0319",
+        "DOC0320",
+        "DOC0322",
+        "DOC0323",
+        "DOC0325",
+        "DOC0330",
+        "DOC0331",
+        "DOC0332",
+        "DOC0334",
+        "DOC0335",
+        "DOC0336",
+        "DOC0339",
+        "DOC0340",
+        "DOC0341",
+        "DOC0343",
+        "DOC0344",
+        "DOC0345",
+        "DOC0346",
+        "DOC0347",
+        "DOC0353",
+        "DOC0354",
+        "DOC0356",
+        "DOC0358",
+        "DOC0361",
+        "DOC0364",
+        "DOC0365",
+        "DOC0369",
+        "DOC0370",
+        "DOC0371",
+        "DOC0373",
+        "DOC0377",
+        "DOC0378",
+        "DOC0379",
+        "DOC0381",
+        "DOC0382",
+        "DOC0385",
+        "DOC0389",
+        "DOC0390",
+        "DOC0393",
+        "DOC0394",
+        "DOC0395",
+        "DOC0396",
+        "DOC0398",
+        "DOC0399",
+        "DOC0400",
+        "DOC0403",
+        "DOC0404",
+        "DOC0406",
+        "DOC0407",
+        "DOC0408",
+        "DOC0409",
+        "DOC0410",
+        "DOC0411",
+        "DOC0412",
+        "DOC0414",
+        "DOC0415",
+        "DOC0416",
+        "DOC0417",
+        "DOC0418",
+        "DOC0419",
+        "DOC0420",
+        "DOC0421",
+        "DOC0422",
+        "DOC0426",
+        "DOC0427",
+        "DOC0429",
+        "DOC0430",
+        "DOC0431",
+        "DOC0432",
+        "DOC0433",
+        "DOC0434",
+        "DOC0435",
+        "DOC0437",
+        "DOC0438",
+        "DOC0439",
+        "DOC0441",
+        "DOC0442",
+        "DOC0443",
+        "DOC0444",
+        "DOC0445",
+        "DOC0446",
+        "DOC0448",
+        "DOC0450",
+        "DOC0452",
+        "DOC0453",
+        "DOC0454",
+        "DOC0457",
+        "DOC0458",
+        "DOC0459",
+        "DOC0460",
+        "DOC0461",
+        "DOC0462",
+        "DOC0464",
+        "DOC0465",
+        "DOC0466",
+        "DOC0467",
+        "DOC0468",
+        "DOC0469",
+        "DOC0472",
+        "DOC0474",
+        "DOC0480",
+        "DOC0481",
+        "DOC0482",
+        "DOC0484",
+        "DOC0485",
+        "DOC0487",
+        "DOC0490",
+        "DOC0491",
+        "DOC0495",
+        "DOC0496",
+        "DOC0500",
+        "DOC0501",
+        "DOC0502",
+        "DOC0503",
+        "DOC0505",
+        "DOC0507",
+        "DOC0511",
+        "DOC0512",
+        "DOC0513",
+        "DOC0514",
+        "DOC0517",
+        "DOC0518",
+        "DOC0520",
+        "DOC0521",
+        "DOC0523",
+        "DOC0524",
+        "DOC0525",
+        "DOC0526",
+        "DOC0527",
+        "DOC0528",
+        "DOC0530",
+        "DOC0532",
+        "DOC0535",
+        "DOC0536",
+        "DOC0537",
+        "DOC0540",
+        "DOC0541",
+        "DOC0543",
+        "DOC0544",
+        "DOC0546",
+        "DOC0547",
+        "DOC0553",
+        "DOC0555",
+        "DOC0556",
+        "DOC0557",
+        "DOC0558",
+        "DOC0560",
+        "DOC0561",
+        "DOC0562",
+        "DOC0564",
+        "DOC0565",
+        "DOC0566",
+        "DOC0567",
+        "DOC0568",
+        "DOC0569",
+        "DOC0570",
+        "DOC0575",
+        "DOC0576",
+        "DOC0577",
+        "DOC0581",
+        "DOC0586",
+        "DOC0588",
+        "DOC0589",
+        "DOC0599",
+        "DOC0600"
+      ],
+      "examples": [
+        {
+          "doc_id": "DOC0001",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202601/t20260105_4400940.html",
+          "sentence": "为深入实施北京城市总体规划，充分发挥国土空间规划对乡村建设的规划引领和要素保障作用，进一步提高乡村地区规划管理效能，北京市规划和自然资源委员会制定了《关于提升乡村地区规划实施效能 打通项目落地“最后一公里”的指导意见》，已经2025年第22次委主任办公会议审议通过，现予印发，请遵照执行。"
+        },
+        {
+          "doc_id": "DOC0002",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202601/t20260104_4398012.html",
+          "sentence": "为深入贯彻落实本市关于进一步优化完善推动科技创新和产业融合发展机制要求，提升本市中试服务能力，优化中试发展生态，形成专业化综合性中试服务体系，力争到2030年，在京落地10家国家级制造业中试平台，支持建设50家市级中试平台，初步形成能够满足首都现代化产业体系建设要求的中试体系，培育发展新质生产力，特制定本措施。"
+        },
+        {
+          "doc_id": "DOC0004",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202605/t20260520_4659046.html",
+          "sentence": "为切实保障困境儿童基本生活，促进困境儿童更好成长，根据《北京市民政局 北京市财政局关于进一步加强困境儿童生活费保障和管理工作的通知》（京民儿福发〔2022〕245号）等文件要求，现就调整我市困境儿童生活费标准有关事宜通知如下："
+        },
+        {
+          "doc_id": "DOC0005",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202601/t20260116_4437148.html",
+          "sentence": "为深入贯彻党中央、国务院决策部署，按照国家发改委、财政部《关于2026年实施大规模设备更新和消费品以旧换新政策的通知》（发改环资〔2025〕1745号）要求，2026年，北京市将实施家电以旧换新补贴、数码和智能产品购新补贴等消费品以旧换新政策。"
+        }
+      ]
+    },
+    "通知经审定印发": {
+      "doc_type": "通知",
+      "document_count": 33,
+      "occurrences_in_sentences": 33,
+      "doc_ids": [
+        "DOC0001",
+        "DOC0007",
+        "DOC0008",
+        "DOC0009",
+        "DOC0019",
+        "DOC0020",
+        "DOC0051",
+        "DOC0061",
+        "DOC0070",
+        "DOC0083",
+        "DOC0090",
+        "DOC0105",
+        "DOC0109",
+        "DOC0146",
+        "DOC0150",
+        "DOC0155",
+        "DOC0168",
+        "DOC0239",
+        "DOC0271",
+        "DOC0308",
+        "DOC0312",
+        "DOC0313",
+        "DOC0330",
+        "DOC0359",
+        "DOC0382",
+        "DOC0400",
+        "DOC0404",
+        "DOC0436",
+        "DOC0438",
+        "DOC0448",
+        "DOC0475",
+        "DOC0488",
+        "DOC0528"
+      ],
+      "examples": [
+        {
+          "doc_id": "DOC0001",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202601/t20260105_4400940.html",
+          "sentence": "为深入实施北京城市总体规划，充分发挥国土空间规划对乡村建设的规划引领和要素保障作用，进一步提高乡村地区规划管理效能，北京市规划和自然资源委员会制定了《关于提升乡村地区规划实施效能 打通项目落地“最后一公里”的指导意见》，已经2025年第22次委主任办公会议审议通过，现予印发，请遵照执行。"
+        },
+        {
+          "doc_id": "DOC0007",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202601/t20260126_4466396.html",
+          "sentence": "为全面贯彻党的二十大和二十届历次全会精神，深入贯彻习近平生态文明思想和习近平总书记对北京重要讲话精神，按照党中央、国务院关于推进美丽中国建设的决策部署和市委、市政府相关工作要求，加快经济社会发展全面绿色转型，深入推进美丽北京建设，经市政府同意，现将《美丽北京建设2026年行动计划》印发给你们，请结合实际认真抓好落实。"
+        },
+        {
+          "doc_id": "DOC0008",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202601/t20260127_4468503.html",
+          "sentence": "经市政府同意，现将《北京市全面深化“一网通办”推进政务服务数智化发展行动计划（2026—2027年）》印发给你们，请认真贯彻执行。"
+        },
+        {
+          "doc_id": "DOC0009",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202607/t20260708_4751733.html",
+          "sentence": "为落实市规划自然资源委、市发展改革委、市农业农村局、市园林绿化局《关于印发〈关于学习运用“千万工程”经验深入开展全域土地综合整治工作的实施意见（试行）〉的通知》（京规自发〔2025〕243号）要求，规范开展全域土地综合整治工作，市规划和自然资源委员会制定了《北京市全域土地综合整治工作规范（试行）》，已经2026年第1次委主任办公会议审议通过，现予印发，请认真抓好落实。"
+        }
+      ]
+    },
+    "现将事项通知如下": {
+      "doc_type": "通知",
+      "document_count": 52,
+      "occurrences_in_sentences": 52,
+      "doc_ids": [
+        "DOC0003",
+        "DOC0017",
+        "DOC0050",
+        "DOC0052",
+        "DOC0082",
+        "DOC0102",
+        "DOC0148",
+        "DOC0160",
+        "DOC0167",
+        "DOC0171",
+        "DOC0172",
+        "DOC0181",
+        "DOC0182",
+        "DOC0197",
+        "DOC0215",
+        "DOC0276",
+        "DOC0288",
+        "DOC0292",
+        "DOC0295",
+        "DOC0305",
+        "DOC0309",
+        "DOC0331",
+        "DOC0338",
+        "DOC0361",
+        "DOC0366",
+        "DOC0389",
+        "DOC0393",
+        "DOC0395",
+        "DOC0414",
+        "DOC0415",
+        "DOC0417",
+        "DOC0418",
+        "DOC0431",
+        "DOC0432",
+        "DOC0450",
+        "DOC0451",
+        "DOC0466",
+        "DOC0492",
+        "DOC0495",
+        "DOC0501",
+        "DOC0504",
+        "DOC0507",
+        "DOC0519",
+        "DOC0520",
+        "DOC0548",
+        "DOC0558",
+        "DOC0560",
+        "DOC0569",
+        "DOC0570",
+        "DOC0577",
+        "DOC0589",
+        "DOC0600"
+      ],
+      "examples": [
+        {
+          "doc_id": "DOC0003",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202601/t20260130_4477704.html",
+          "sentence": "根据《北京高等学校哲学社会科学创新中心建设运行与经费管理办法》（京教研〔2025〕21号）的有关规定，请组织你单位牵头承担建设的北京高等学校哲学社会科学创新中心填写《北京高等学校哲学社会科学创新中心任务书》（以下简称“任务书”），现将有关事项通知如下："
+        },
+        {
+          "doc_id": "DOC0017",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202602/t20260205_4493677.html",
+          "sentence": "现将《北京市2026年重点工程计划》印发给你们，并就有关事项通知如下："
+        },
+        {
+          "doc_id": "DOC0050",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202602/t20260212_4510493.html",
+          "sentence": "为贯彻落实《财政部 商务部关于开展消费新业态新模式新场景试点工作的通知》（财建〔2025〕341号）精神，现将申报北京市消费新业态新模式新场景试点建设资金项目的有关事宜通知如下："
+        },
+        {
+          "doc_id": "DOC0052",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202605/t20260520_4659026.html",
+          "sentence": "为加强和规范学生宿舍收费管理，促进学生住宿条件改善，根据国家和本市有关规定，现将本市公办普通高等学校、中等职业学校学生住宿收费标准等有关事宜通知如下："
+        }
+      ]
+    },
+    "通知依据开头": {
+      "doc_type": "通知",
+      "document_count": 208,
+      "occurrences_in_sentences": 623,
+      "doc_ids": [
+        "DOC0003",
+        "DOC0005",
+        "DOC0009",
+        "DOC0023",
+        "DOC0037",
+        "DOC0038",
+        "DOC0039",
+        "DOC0053",
+        "DOC0054",
+        "DOC0055",
+        "DOC0058",
+        "DOC0060",
+        "DOC0065",
+        "DOC0067",
+        "DOC0068",
+        "DOC0069",
+        "DOC0073",
+        "DOC0082",
+        "DOC0090",
+        "DOC0091",
+        "DOC0092",
+        "DOC0098",
+        "DOC0100",
+        "DOC0104",
+        "DOC0105",
+        "DOC0110",
+        "DOC0112",
+        "DOC0113",
+        "DOC0117",
+        "DOC0119",
+        "DOC0124",
+        "DOC0125",
+        "DOC0126",
+        "DOC0133",
+        "DOC0141",
+        "DOC0142",
+        "DOC0143",
+        "DOC0144",
+        "DOC0148",
+        "DOC0153",
+        "DOC0157",
+        "DOC0159",
+        "DOC0160",
+        "DOC0161",
+        "DOC0169",
+        "DOC0180",
+        "DOC0182",
+        "DOC0186",
+        "DOC0189",
+        "DOC0197",
+        "DOC0200",
+        "DOC0203",
+        "DOC0204",
+        "DOC0206",
+        "DOC0208",
+        "DOC0211",
+        "DOC0223",
+        "DOC0225",
+        "DOC0230",
+        "DOC0232",
+        "DOC0235",
+        "DOC0236",
+        "DOC0237",
+        "DOC0239",
+        "DOC0241",
+        "DOC0243",
+        "DOC0244",
+        "DOC0246",
+        "DOC0252",
+        "DOC0253",
+        "DOC0257",
+        "DOC0259",
+        "DOC0260",
+        "DOC0262",
+        "DOC0265",
+        "DOC0266",
+        "DOC0271",
+        "DOC0273",
+        "DOC0275",
+        "DOC0276",
+        "DOC0280",
+        "DOC0291",
+        "DOC0294",
+        "DOC0295",
+        "DOC0296",
+        "DOC0297",
+        "DOC0298",
+        "DOC0307",
+        "DOC0309",
+        "DOC0313",
+        "DOC0314",
+        "DOC0315",
+        "DOC0316",
+        "DOC0317",
+        "DOC0318",
+        "DOC0319",
+        "DOC0320",
+        "DOC0322",
+        "DOC0324",
+        "DOC0326",
+        "DOC0329",
+        "DOC0330",
+        "DOC0338",
+        "DOC0341",
+        "DOC0342",
+        "DOC0344",
+        "DOC0345",
+        "DOC0350",
+        "DOC0357",
+        "DOC0362",
+        "DOC0363",
+        "DOC0366",
+        "DOC0368",
+        "DOC0373",
+        "DOC0374",
+        "DOC0375",
+        "DOC0378",
+        "DOC0379",
+        "DOC0380",
+        "DOC0382",
+        "DOC0384",
+        "DOC0385",
+        "DOC0386",
+        "DOC0387",
+        "DOC0388",
+        "DOC0391",
+        "DOC0392",
+        "DOC0396",
+        "DOC0397",
+        "DOC0398",
+        "DOC0399",
+        "DOC0401",
+        "DOC0402",
+        "DOC0404",
+        "DOC0405",
+        "DOC0417",
+        "DOC0418",
+        "DOC0422",
+        "DOC0423",
+        "DOC0424",
+        "DOC0425",
+        "DOC0428",
+        "DOC0430",
+        "DOC0431",
+        "DOC0432",
+        "DOC0439",
+        "DOC0442",
+        "DOC0447",
+        "DOC0448",
+        "DOC0450",
+        "DOC0451",
+        "DOC0455",
+        "DOC0456",
+        "DOC0461",
+        "DOC0462",
+        "DOC0463",
+        "DOC0467",
+        "DOC0468",
+        "DOC0470",
+        "DOC0471",
+        "DOC0475",
+        "DOC0476",
+        "DOC0477",
+        "DOC0478",
+        "DOC0479",
+        "DOC0482",
+        "DOC0483",
+        "DOC0492",
+        "DOC0493",
+        "DOC0494",
+        "DOC0497",
+        "DOC0498",
+        "DOC0510",
+        "DOC0515",
+        "DOC0516",
+        "DOC0517",
+        "DOC0519",
+        "DOC0528",
+        "DOC0529",
+        "DOC0533",
+        "DOC0534",
+        "DOC0538",
+        "DOC0539",
+        "DOC0541",
+        "DOC0545",
+        "DOC0548",
+        "DOC0549",
+        "DOC0559",
+        "DOC0561",
+        "DOC0563",
+        "DOC0571",
+        "DOC0572",
+        "DOC0573",
+        "DOC0578",
+        "DOC0579",
+        "DOC0580",
+        "DOC0582",
+        "DOC0583",
+        "DOC0584",
+        "DOC0585",
+        "DOC0590",
+        "DOC0592",
+        "DOC0593",
+        "DOC0594",
+        "DOC0595",
+        "DOC0596",
+        "DOC0597",
+        "DOC0598"
+      ],
+      "examples": [
+        {
+          "doc_id": "DOC0003",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202601/t20260130_4477704.html",
+          "sentence": "根据《北京高等学校哲学社会科学创新中心建设运行与经费管理办法》（京教研〔2025〕21号）的有关规定，请组织你单位牵头承担建设的北京高等学校哲学社会科学创新中心填写《北京高等学校哲学社会科学创新中心任务书》（以下简称“任务书”），现将有关事项通知如下："
+        },
+        {
+          "doc_id": "DOC0005",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202601/t20260116_4437148.html",
+          "sentence": "根据工作实际开展情况，对提交申请材料并且符合条件的企业，及时按程序进行增补。"
+        },
+        {
+          "doc_id": "DOC0009",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202607/t20260708_4751733.html",
+          "sentence": "按照“谁立项、谁验收，成熟一个、验收一个”的原则，由项目主管部门组织开展子项目验收，市规划自然资源委组织开展项目整体复核验收。"
+        },
+        {
+          "doc_id": "DOC0023",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202605/t20260520_4659200.html",
+          "sentence": "依据有关规定办理了工伤保险关系转移手续的除外。"
+        }
+      ]
+    },
+    "现就事项通知如下": {
+      "doc_type": "通知",
+      "document_count": 41,
+      "occurrences_in_sentences": 41,
+      "doc_ids": [
+        "DOC0004",
+        "DOC0024",
+        "DOC0073",
+        "DOC0098",
+        "DOC0110",
+        "DOC0169",
+        "DOC0170",
+        "DOC0189",
+        "DOC0191",
+        "DOC0206",
+        "DOC0210",
+        "DOC0212",
+        "DOC0236",
+        "DOC0248",
+        "DOC0289",
+        "DOC0290",
+        "DOC0302",
+        "DOC0307",
+        "DOC0316",
+        "DOC0319",
+        "DOC0320",
+        "DOC0328",
+        "DOC0334",
+        "DOC0337",
+        "DOC0340",
+        "DOC0380",
+        "DOC0385",
+        "DOC0426",
+        "DOC0427",
+        "DOC0429",
+        "DOC0433",
+        "DOC0456",
+        "DOC0465",
+        "DOC0469",
+        "DOC0471",
+        "DOC0485",
+        "DOC0487",
+        "DOC0493",
+        "DOC0494",
+        "DOC0526",
+        "DOC0590"
+      ],
+      "examples": [
+        {
+          "doc_id": "DOC0004",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202605/t20260520_4659046.html",
+          "sentence": "为切实保障困境儿童基本生活，促进困境儿童更好成长，根据《北京市民政局 北京市财政局关于进一步加强困境儿童生活费保障和管理工作的通知》（京民儿福发〔2022〕245号）等文件要求，现就调整我市困境儿童生活费标准有关事宜通知如下："
+        },
+        {
+          "doc_id": "DOC0024",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202602/t20260205_4493712.html",
+          "sentence": "为深入落实人力资源社会保障部、财政部《关于实施“技能照亮前程”培训行动的通知》（人社部发〔2025〕10号），进一步加强本市高技能人才队伍建设，推动职业技能培训工作高质量发展，按照《北京市高技能人才研修培训工作管理办法》（京人社能发〔2022〕6号）要求，现就开展本市2026年高技能人才研修培训工作有关事项通知如下："
+        },
+        {
+          "doc_id": "DOC0073",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202603/t20260313_4556548.html",
+          "sentence": "根据市人才局《关于推荐2026年青年北京学者候选人的通知》和《青年北京学者计划实施办法》，现就从全市工业和信息化系统推荐2026年青年北京学者候选人有关事项通知如下："
+        },
+        {
+          "doc_id": "DOC0098",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202604/t20260402_4572998.html",
+          "sentence": "清明将至，为充分发挥博物馆在传承文明、教育引领、服务群众上的重要作用，现就组织全市博物馆举办清明节主题展览活动有关事项通知如下："
+        }
+      ]
+    },
+    "通知印发模板": {
+      "doc_type": "通知",
+      "document_count": 105,
+      "occurrences_in_sentences": 105,
+      "doc_ids": [
+        "DOC0006",
+        "DOC0007",
+        "DOC0008",
+        "DOC0012",
+        "DOC0013",
+        "DOC0017",
+        "DOC0019",
+        "DOC0020",
+        "DOC0025",
+        "DOC0029",
+        "DOC0031",
+        "DOC0037",
+        "DOC0044",
+        "DOC0047",
+        "DOC0051",
+        "DOC0054",
+        "DOC0059",
+        "DOC0061",
+        "DOC0065",
+        "DOC0070",
+        "DOC0071",
+        "DOC0077",
+        "DOC0079",
+        "DOC0080",
+        "DOC0084",
+        "DOC0091",
+        "DOC0101",
+        "DOC0104",
+        "DOC0105",
+        "DOC0107",
+        "DOC0109",
+        "DOC0113",
+        "DOC0138",
+        "DOC0141",
+        "DOC0143",
+        "DOC0145",
+        "DOC0146",
+        "DOC0152",
+        "DOC0156",
+        "DOC0158",
+        "DOC0162",
+        "DOC0163",
+        "DOC0168",
+        "DOC0175",
+        "DOC0177",
+        "DOC0185",
+        "DOC0193",
+        "DOC0199",
+        "DOC0203",
+        "DOC0209",
+        "DOC0216",
+        "DOC0219",
+        "DOC0220",
+        "DOC0222",
+        "DOC0225",
+        "DOC0226",
+        "DOC0227",
+        "DOC0230",
+        "DOC0231",
+        "DOC0235",
+        "DOC0238",
+        "DOC0239",
+        "DOC0241",
+        "DOC0242",
+        "DOC0244",
+        "DOC0247",
+        "DOC0257",
+        "DOC0259",
+        "DOC0260",
+        "DOC0269",
+        "DOC0273",
+        "DOC0278",
+        "DOC0285",
+        "DOC0286",
+        "DOC0287",
+        "DOC0301",
+        "DOC0306",
+        "DOC0308",
+        "DOC0312",
+        "DOC0336",
+        "DOC0342",
+        "DOC0343",
+        "DOC0347",
+        "DOC0355",
+        "DOC0357",
+        "DOC0358",
+        "DOC0359",
+        "DOC0365",
+        "DOC0430",
+        "DOC0438",
+        "DOC0441",
+        "DOC0462",
+        "DOC0468",
+        "DOC0482",
+        "DOC0486",
+        "DOC0489",
+        "DOC0498",
+        "DOC0499",
+        "DOC0511",
+        "DOC0521",
+        "DOC0528",
+        "DOC0540",
+        "DOC0543",
+        "DOC0561",
+        "DOC0591"
+      ],
+      "examples": [
+        {
+          "doc_id": "DOC0006",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202601/t20260119_4444919.html",
+          "sentence": "现将《北京市关于加快培育“超现场”产业生态的若干措施》印发给你们，请结合实际认真贯彻落实。"
+        },
+        {
+          "doc_id": "DOC0007",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202601/t20260126_4466396.html",
+          "sentence": "为全面贯彻党的二十大和二十届历次全会精神，深入贯彻习近平生态文明思想和习近平总书记对北京重要讲话精神，按照党中央、国务院关于推进美丽中国建设的决策部署和市委、市政府相关工作要求，加快经济社会发展全面绿色转型，深入推进美丽北京建设，经市政府同意，现将《美丽北京建设2026年行动计划》印发给你们，请结合实际认真抓好落实。"
+        },
+        {
+          "doc_id": "DOC0008",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202601/t20260127_4468503.html",
+          "sentence": "经市政府同意，现将《北京市全面深化“一网通办”推进政务服务数智化发展行动计划（2026—2027年）》印发给你们，请认真贯彻执行。"
+        },
+        {
+          "doc_id": "DOC0012",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202602/t20260203_4488172.html",
+          "sentence": "现将《北京市原子级制造创新发展行动计划（2026—2028年）》印发给你们，请认真贯彻落实。"
+        }
+      ]
+    },
+    "批复收文语": {
+      "doc_type": "批复",
+      "document_count": 1,
+      "occurrences_in_sentences": 1,
+      "doc_ids": [
+        "DOC0010"
+      ],
+      "examples": [
+        {
+          "doc_id": "DOC0010",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202602/t20260203_4487105.html",
+          "sentence": "你们报请审批《现代化首都都市圈空间协同规划（2023－2035年）》（以下简称《规划》）的请示收悉。"
+        }
+      ]
+    },
+    "批复答复语": {
+      "doc_type": "批复",
+      "document_count": 1,
+      "occurrences_in_sentences": 1,
+      "doc_ids": [
+        "DOC0010"
+      ],
+      "examples": [
+        {
+          "doc_id": "DOC0010",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202602/t20260203_4487105.html",
+          "sentence": "现批复如下："
+        }
+      ]
+    },
+    "批复同意语": {
+      "doc_type": "批复",
+      "document_count": 1,
+      "occurrences_in_sentences": 1,
+      "doc_ids": [
+        "DOC0010"
+      ],
+      "examples": [
+        {
+          "doc_id": "DOC0010",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202602/t20260203_4487105.html",
+          "sentence": "一、同意《规划》。"
+        }
+      ]
+    },
+    "意见的总体要求": {
+      "doc_type": "意见",
+      "document_count": 2,
+      "occurrences_in_sentences": 2,
+      "doc_ids": [
+        "DOC0011",
+        "DOC0348"
+      ],
+      "examples": [
+        {
+          "doc_id": "DOC0011",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202605/t20260528_4669598.html",
+          "sentence": "一、总体要求"
+        },
+        {
+          "doc_id": "DOC0348",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202610/t20261016_4905603.html",
+          "sentence": "二、切实领会确权确利的基本原则"
+        }
+      ]
+    },
+    "意见的措施标题": {
+      "doc_type": "意见",
+      "document_count": 11,
+      "occurrences_in_sentences": 11,
+      "doc_ids": [
+        "DOC0011",
+        "DOC0089",
+        "DOC0116",
+        "DOC0131",
+        "DOC0134",
+        "DOC0135",
+        "DOC0136",
+        "DOC0137",
+        "DOC0240",
+        "DOC0348",
+        "DOC0554"
+      ],
+      "examples": [
+        {
+          "doc_id": "DOC0011",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202605/t20260528_4669598.html",
+          "sentence": "十、实施保障"
+        },
+        {
+          "doc_id": "DOC0089",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202603/t20260330_4569138.html",
+          "sentence": "二、招生计划编制和招生政策"
+        },
+        {
+          "doc_id": "DOC0116",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202604/t20260417_4589381.html",
+          "sentence": "二、工作要求"
+        },
+        {
+          "doc_id": "DOC0131",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202604/t20260430_4627838.html",
+          "sentence": "二、工作要求"
+        }
+      ]
+    },
+    "特此通告": {
+      "doc_type": "通告",
+      "document_count": 21,
+      "occurrences_in_sentences": 21,
+      "doc_ids": [
+        "DOC0022",
+        "DOC0032",
+        "DOC0043",
+        "DOC0076",
+        "DOC0081",
+        "DOC0114",
+        "DOC0122",
+        "DOC0130",
+        "DOC0190",
+        "DOC0194",
+        "DOC0255",
+        "DOC0299",
+        "DOC0310",
+        "DOC0327",
+        "DOC0333",
+        "DOC0349",
+        "DOC0351",
+        "DOC0352",
+        "DOC0367",
+        "DOC0376",
+        "DOC0574"
+      ],
+      "examples": [
+        {
+          "doc_id": "DOC0022",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202605/t20260520_4659188.html",
+          "sentence": "特此通告。"
+        },
+        {
+          "doc_id": "DOC0032",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202602/t20260205_4493693.html",
+          "sentence": "特此通告。"
+        },
+        {
+          "doc_id": "DOC0043",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202605/t20260525_4665539.html",
+          "sentence": "特此通告。"
+        },
+        {
+          "doc_id": "DOC0076",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202603/t20260313_4556928.html",
+          "sentence": "特此通告。"
+        }
+      ]
+    },
+    "通告引出事项": {
+      "doc_type": "通告",
+      "document_count": 14,
+      "occurrences_in_sentences": 14,
+      "doc_ids": [
+        "DOC0032",
+        "DOC0076",
+        "DOC0081",
+        "DOC0114",
+        "DOC0127",
+        "DOC0128",
+        "DOC0187",
+        "DOC0190",
+        "DOC0194",
+        "DOC0310",
+        "DOC0311",
+        "DOC0333",
+        "DOC0352",
+        "DOC0473"
+      ],
+      "examples": [
+        {
+          "doc_id": "DOC0032",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202602/t20260205_4493693.html",
+          "sentence": "为贯彻落实《生态环境监测条例》（国务院令第820号）和《北京市生态环境监测技术服务机构备案管理办法（试行）》（京环发〔2026〕4号）要求，加强生态环境监测监督管理，促进生态环境监测行业健康发展，现就本市生态环境监测技术服务机构备案有关事项通告如下："
+        },
+        {
+          "doc_id": "DOC0076",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202603/t20260313_4556928.html",
+          "sentence": "为确保工程建设征地和移民安置工作顺利开展，根据《大中型水利水电工程建设征地补偿和移民安置条例》等有关规定，现就有关事项通告如下："
+        },
+        {
+          "doc_id": "DOC0081",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202603/t20260323_4564097.html",
+          "sentence": "现就有关事项通告如下："
+        },
+        {
+          "doc_id": "DOC0114",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202604/t20260415_4582384.html",
+          "sentence": "根据《北京市积分落户管理办法》(京政办发〔2020〕9号)和《北京市积分落户操作管理细则》（京人社开发发〔2020〕8号）规定，现就2026年北京市积分落户申报工作通告如下："
+        }
+      ]
+    },
+    "特此公告": {
+      "doc_type": "公告",
+      "document_count": 12,
+      "occurrences_in_sentences": 12,
+      "doc_ids": [
+        "DOC0042",
+        "DOC0072",
+        "DOC0078",
+        "DOC0274",
+        "DOC0542",
+        "DOC0587",
+        "DOC0601",
+        "DOC0602",
+        "DOC0611",
+        "DOC0615",
+        "DOC0617",
+        "DOC0619"
+      ],
+      "examples": [
+        {
+          "doc_id": "DOC0042",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202605/t20260525_4665512.html",
+          "sentence": "特此公告。"
+        },
+        {
+          "doc_id": "DOC0072",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202606/t20260605_4688108.html",
+          "sentence": "特此公告。"
+        },
+        {
+          "doc_id": "DOC0078",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202603/t20260316_4557939.html",
+          "sentence": "特此公告。"
+        },
+        {
+          "doc_id": "DOC0274",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202608/t20260803_4806265.html",
+          "sentence": "特此公告。"
+        }
+      ]
+    },
+    "函的结语": {
+      "doc_type": "函",
+      "document_count": 1,
+      "occurrences_in_sentences": 1,
+      "doc_ids": [
+        "DOC0062"
+      ],
+      "examples": [
+        {
+          "doc_id": "DOC0062",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202603/t20260309_4552329.html",
+          "sentence": "特此致函。"
+        }
+      ]
+    },
+    "公告引出事项": {
+      "doc_type": "公告",
+      "document_count": 4,
+      "occurrences_in_sentences": 4,
+      "doc_ids": [
+        "DOC0078",
+        "DOC0095",
+        "DOC0264",
+        "DOC0587"
+      ],
+      "examples": [
+        {
+          "doc_id": "DOC0078",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202603/t20260316_4557939.html",
+          "sentence": "根据《北京市人民政府关于由北京城市副中心管理委员会行使一批市级行政权力及调整部分行政权力实施主体的决定》（京政发〔2026〕3号），由北京城市副中心管理委员会（以下简称副中心管委会）行使一批市级行政权力及调整部分行政权力实施主体事项，现将有关事项公告如下："
+        },
+        {
+          "doc_id": "DOC0095",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202604/t20260407_4575254.html",
+          "sentence": "2026年上半年中小学教师资格面试考试将于2026年5月16日至17日举行，现将我市中小学教师资格面试考试有关事项公告如下："
+        },
+        {
+          "doc_id": "DOC0264",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202607/t20260723_4780572.html",
+          "sentence": "为深入贯彻落实国家发展改革委、财政部《关于2026年实施大规模设备更新和消费品以旧换新政策的通知》(发改环资〔2025〕1745号)、商务部等7部门《关于提质增效实施2026年消费品以旧换新政策的通知》(商消费函〔2025〕697号)要求，进一步提升我市消费品以旧换新政策实施质效，经向商务部报备确认，增加10类补贴产品，现将有关事项公告如下："
+        },
+        {
+          "doc_id": "DOC0587",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261211_4983438.html",
+          "sentence": "根据《中华人民共和国人民检察院组织法》，最高人民检察院《人民检察院办案活动接受人民监督员监督的规定》，最高人民检察院、司法部《人民监督员选任管理办法》等规定，现将第四届北京市人民监督员（以下简称人民监督员）选任有关事项公告如下："
+        }
+      ]
+    },
+    "决定类别与事项": {
+      "doc_type": "决定",
+      "document_count": 2,
+      "occurrences_in_sentences": 4,
+      "doc_ids": [
+        "DOC0509",
+        "DOC0620"
+      ],
+      "examples": [
+        {
+          "doc_id": "DOC0509",
+          "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202611/t20261120_4954781.html",
+          "sentence": "四、将《北京市建设工程施工现场管理办法》第二十七条修改为：“在噪声敏感建筑物集中区域内禁止夜间进行产生噪声的施工作业。"
+        },
+        {
+          "doc_id": "DOC0620",
+          "url": "http://www.npc.gov.cn/npc/c2/c30834/202611/t20261106_458549.html",
+          "sentence": "五、对《中华人民共和国基本医疗卫生与健康促进法》作出修改"
+        }
+      ]
+    },
+    "决议审议语": {
+      "doc_type": "决议",
+      "document_count": 8,
+      "occurrences_in_sentences": 15,
+      "doc_ids": [
+        "DOC0603",
+        "DOC0604",
+        "DOC0605",
+        "DOC0606",
+        "DOC0607",
+        "DOC0609",
+        "DOC0610",
+        "DOC0616"
+      ],
+      "examples": [
+        {
+          "doc_id": "DOC0603",
+          "url": "http://www.npc.gov.cn/npc/c2/c30834/202603/t20260313_453190.html",
+          "sentence": "会议号召，全国各族人民更加紧密地团结在以习近平同志为核心的党中央周围，深刻领悟“两个确立”的决定性意义，增强“四个意识”、坚定“四个自信”、做到“两个维护”，坚定必胜信心，保持昂扬斗志，同心同德、真抓实干，为以中国式现代化全面推进强国建设、民族复兴伟业不懈奋斗！"
+        },
+        {
+          "doc_id": "DOC0604",
+          "url": "http://www.npc.gov.cn/npc/c2/c30834/202603/t20260313_453191.html",
+          "sentence": "会议决定，批准《关于2025年国民经济和社会发展计划执行情况与2026年国民经济和社会发展计划草案的报告》，批准2026年国民经济和社会发展计划。"
+        },
+        {
+          "doc_id": "DOC0605",
+          "url": "http://www.npc.gov.cn/npc/c2/c30834/202603/t20260313_453192.html",
+          "sentence": "会议决定，批准《关于2025年中央和地方预算执行情况与2026年中央和地方预算草案的报告》，批准2026年中央预算。"
+        },
+        {
+          "doc_id": "DOC0606",
+          "url": "http://www.npc.gov.cn/npc/c2/c30834/202603/t20260313_453194.html",
+          "sentence": "会议充分肯定最高人民检察院过去一年的工作，同意报告提出的2026年工作安排，决定批准这个报告。"
+        }
+      ]
+    },
+    "请示请求语": {
+      "doc_type": "请示",
+      "document_count": 1,
+      "occurrences_in_sentences": 1,
+      "doc_ids": [
+        "DOC0621"
+      ],
+      "examples": [
+        {
+          "doc_id": "DOC0621",
+          "url": "http://www.jinxiang.gov.cn/art/2026/1/4/art_18319_2781625.html",
+          "sentence": "妥否，请批示。"
+        }
+      ]
+    },
+    "纪要会议引出": {
+      "doc_type": "纪要",
+      "document_count": 6,
+      "occurrences_in_sentences": 32,
+      "doc_ids": [
+        "DOC0629",
+        "DOC0630",
+        "DOC0631",
+        "DOC0632",
+        "DOC0633",
+        "DOC0634"
+      ],
+      "examples": [
+        {
+          "doc_id": "DOC0629",
+          "url": "http://www.xinyuan.gov.cn/xinyuan/c113920/202606/0dc427ba88c14cf1a7bcff83c53afca4.shtml",
+          "sentence": "会议传达学习了《中央经济工作会议精神》，对《关于新源县融拓资产运营有限责任公司与纵联农业(北京)公司合作建设伊犁州新源县国家骨干冷链物流基地项目的请示》等8个议题进行了研究。"
+        },
+        {
+          "doc_id": "DOC0630",
+          "url": "https://www.deqing.gov.cn/zfxxgk/dfbmptlj/bmxxgk/xfb/hyjc/zfcwhy/art/2026/art_916c4ffddee346cfbc2eb312f1d3208f.html",
+          "sentence": "会议强调，要坚守长期主义、强化绩效意识，把科技创新工作摆在突出位置，科学布局、精准发力，更加突出企业创新主体地位，更好激活企业科研人才的积极性、主动性，更快推进新型研发机构产业化、市场化转型，扎实推动科技创新与产业创新深度融合。"
+        },
+        {
+          "doc_id": "DOC0631",
+          "url": "https://www.kdl.gov.cn/zfxxgk/fdzdgknr/jcxxgk/zdhyxx/cwhy/202605/t20260522_911629.html",
+          "sentence": "会议还研究了其他事项。"
+        },
+        {
+          "doc_id": "DOC0632",
+          "url": "https://www.pucheng.gov.cn/zfxxgk/fdzdgknr/hyjy/2093255434081042434.html",
+          "sentence": "会议还研究了其他事项。"
+        }
+      ]
+    },
+    "纪要出席列席": {
+      "doc_type": "纪要",
+      "document_count": 1,
+      "occurrences_in_sentences": 4,
+      "doc_ids": [
+        "DOC0630"
+      ],
+      "examples": [
+        {
+          "doc_id": "DOC0630",
+          "url": "https://www.deqing.gov.cn/zfxxgk/dfbmptlj/bmxxgk/xfb/hyjc/zfcwhy/art/2026/art_916c4ffddee346cfbc2eb312f1d3208f.html",
+          "sentence": "分送：高新区管委会，县委各部门，县人大常委会、县政协办公室，"
+        }
+      ]
+    },
+    "纪要现纪要如下": {
+      "doc_type": "纪要",
+      "document_count": 1,
+      "occurrences_in_sentences": 1,
+      "doc_ids": [
+        "DOC0631"
+      ],
+      "examples": [
+        {
+          "doc_id": "DOC0631",
+          "url": "https://www.kdl.gov.cn/zfxxgk/fdzdgknr/jcxxgk/zdhyxx/cwhy/202605/t20260522_911629.html",
+          "sentence": "2026年5月15日上午，区政府党组书记、区长于占江主持召开区人民政府2026年第7次常务会议，现纪要如下。"
+        }
+      ]
+    },
+    "通报事实引语": {
+      "doc_type": "通报",
+      "document_count": 2,
+      "occurrences_in_sentences": 4,
+      "doc_ids": [
+        "DOC0635",
+        "DOC0636"
+      ],
+      "examples": [
+        {
+          "doc_id": "DOC0635",
+          "url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202609/t20260907_1165269.html",
+          "sentence": "根据《建设项目环境影响报告书（表）编制监督管理办法》第二十条第二款规定，对列入“黑名单”的信用管理对象编制的生态环境影响报告书（表），各级生态环境部门依法不予受理。"
+        },
+        {
+          "doc_id": "DOC0636",
+          "url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202601/t20260115_1140795.html",
+          "sentence": "根据《建设项目环境影响报告书（表）编制监督管理办法》第二十条第二款规定，对列入“黑名单”的信用管理对象编制的环境影响报告书（表），各级生态环境部门依法不予受理。"
+        }
+      ]
+    },
+    "通报情况语": {
+      "doc_type": "通报",
+      "document_count": 1,
+      "occurrences_in_sentences": 1,
+      "doc_ids": [
+        "DOC0638"
+      ],
+      "examples": [
+        {
+          "doc_id": "DOC0638",
+          "url": "http://www.hunan.gov.cn/xxgk/tzgg/swszf/202601/t20260116_33894720.html",
+          "sentence": "为激励先进、宣传典型，进一步激发各方工作热情，决定对长沙市芙蓉区人民政府办公室等320个在实施“七大攻坚”中实绩突出、为全省经济发展作出了重要贡献的单位予以通报表扬。"
+        }
+      ]
+    },
+    "议案提请语": {
+      "doc_type": "议案",
+      "document_count": 3,
+      "occurrences_in_sentences": 6,
+      "doc_ids": [
+        "DOC0639",
+        "DOC0640",
+        "DOC0641"
+      ],
+      "examples": [
+        {
+          "doc_id": "DOC0639",
+          "url": "https://www.bijie.gov.cn/bm/bjsczj/zwgk/czxx/bmyjs/202611/t20261106_91079807.html",
+          "sentence": "以上议案，请予审议。"
+        },
+        {
+          "doc_id": "DOC0640",
+          "url": "https://www.shishi.gov.cn/zwgk/zfxxgkzl/zfxxgkml/qtzfxx/202610/t20261030_3339769.htm",
+          "sentence": "根据预算法有关规定，现向市人大常委会提交《2026年预算调整方案草案》，请予审议。"
+        },
+        {
+          "doc_id": "DOC0641",
+          "url": "http://www.qzlj.gov.cn/zwgk/zfxxgkzl/zfxxgkml/202612/t20261211_3351119.htm",
+          "sentence": "根据《中华人民共和国预算法》规定，现提出《2026年洛江区财政预算调整方案（草案）》（见附件），对财政收支进行调整，请予审议。"
+        }
+      ]
+    },
+    "公报会议举行": {
+      "doc_type": "公报",
+      "document_count": 1,
+      "occurrences_in_sentences": 1,
+      "doc_ids": [
+        "DOC0642"
+      ],
+      "examples": [
+        {
+          "doc_id": "DOC0642",
+          "url": "https://www.gov.cn/yaowen/liebiao/202610/content_7084479.htm",
+          "sentence": "中国共产党第二十届中央委员会第五次全体会议，于2026年10月26日至29日在北京举行。"
+        }
+      ]
+    },
+    "公报全体会议": {
+      "doc_type": "公报",
+      "document_count": 1,
+      "occurrences_in_sentences": 9,
+      "doc_ids": [
+        "DOC0642"
+      ],
+      "examples": [
+        {
+          "doc_id": "DOC0642",
+          "url": "https://www.gov.cn/yaowen/liebiao/202610/content_7084479.htm",
+          "sentence": "全会号召，全党更加紧密地团结在以习近平同志为核心的党中央周围，全面贯彻习近平新时代中国特色社会主义思想，励精图治、奋发图强，持之以恒推进全面从严治党，不断开创新时代管党治党、兴党强党新局面，团结带领全国各族人民为全面建成社会主义现代化强国、以中国式现代化全面推进中华民族伟大复兴而不懈奋斗。"
+        }
+      ]
+    },
+    "命令令文语": {
+      "doc_type": "命令（令）",
+      "document_count": 25,
+      "occurrences_in_sentences": 25,
+      "doc_ids": [
+        "DOC0643",
+        "DOC0644",
+        "DOC0645",
+        "DOC0646",
+        "DOC0647",
+        "DOC0648",
+        "DOC0649",
+        "DOC0650",
+        "DOC0651",
+        "DOC0652",
+        "DOC0653",
+        "DOC0654",
+        "DOC0655",
+        "DOC0656",
+        "DOC0657",
+        "DOC0658",
+        "DOC0659",
+        "DOC0660",
+        "DOC0661",
+        "DOC0662",
+        "DOC0663",
+        "DOC0664",
+        "DOC0665",
+        "DOC0666",
+        "DOC0667"
+      ],
+      "examples": [
+        {
+          "doc_id": "DOC0643",
+          "url": "https://www.gov.cn/gongbao/2026/issue_12686/202604/content_7066322.html",
+          "sentence": "《国务院关于产业链供应链安全的规定》已经2026年3月13日国务院第81次常务会议通过，现予公布，自公布之日起施行。"
+        },
+        {
+          "doc_id": "DOC0644",
+          "url": "https://www.gov.cn/gongbao/2026/issue_12546/202602/content_7057461.html",
+          "sentence": "《中华人民共和国药品管理法实施条例》已经2025年12月31日国务院第76次常务会议修订通过，现予公布，自2026年5月15日起施行。"
+        },
+        {
+          "doc_id": "DOC0645",
+          "url": "https://www.gov.cn/gongbao/2026/issue_12566/202602/content_7057937.html",
+          "sentence": "《国务院关于修改和废止部分行政法规的决定》已经2026年1月16日国务院第78次常务会议通过，现予公布，自2026年3月20日起施行。"
+        },
+        {
+          "doc_id": "DOC0646",
+          "url": "https://www.gov.cn/gongbao/2026/issue_12566/202602/content_7057936.html",
+          "sentence": "《中华人民共和国自然保护区条例》已经2026年1月9日国务院第77次常务会议修订通过，现予公布，自2026年3月15日起施行。"
+        }
+      ]
+    },
+    "命令施行语": {
+      "doc_type": "命令（令）",
+      "document_count": 25,
+      "occurrences_in_sentences": 31,
+      "doc_ids": [
+        "DOC0643",
+        "DOC0644",
+        "DOC0645",
+        "DOC0646",
+        "DOC0647",
+        "DOC0648",
+        "DOC0649",
+        "DOC0650",
+        "DOC0651",
+        "DOC0652",
+        "DOC0653",
+        "DOC0654",
+        "DOC0655",
+        "DOC0656",
+        "DOC0657",
+        "DOC0658",
+        "DOC0659",
+        "DOC0660",
+        "DOC0661",
+        "DOC0662",
+        "DOC0663",
+        "DOC0664",
+        "DOC0665",
+        "DOC0666",
+        "DOC0667"
+      ],
+      "examples": [
+        {
+          "doc_id": "DOC0643",
+          "url": "https://www.gov.cn/gongbao/2026/issue_12686/202604/content_7066322.html",
+          "sentence": "《国务院关于产业链供应链安全的规定》已经2026年3月13日国务院第81次常务会议通过，现予公布，自公布之日起施行。"
+        },
+        {
+          "doc_id": "DOC0644",
+          "url": "https://www.gov.cn/gongbao/2026/issue_12546/202602/content_7057461.html",
+          "sentence": "《中华人民共和国药品管理法实施条例》已经2025年12月31日国务院第76次常务会议修订通过，现予公布，自2026年5月15日起施行。"
+        },
+        {
+          "doc_id": "DOC0645",
+          "url": "https://www.gov.cn/gongbao/2026/issue_12566/202602/content_7057937.html",
+          "sentence": "本决定自2026年3月20日起施行。"
+        },
+        {
+          "doc_id": "DOC0646",
+          "url": "https://www.gov.cn/gongbao/2026/issue_12566/202602/content_7057936.html",
+          "sentence": "《中华人民共和国自然保护区条例》已经2026年1月9日国务院第77次常务会议修订通过，现予公布，自2026年3月15日起施行。"
+        }
+      ]
+    }
+  },
+  "terms": {
+    "遵照执行": {
+      "document_count": 77,
+      "occurrences_total": 77,
+      "document_count_by_type": {
+        "通知": 75,
+        "通告": 2
+      },
+      "example": {
+        "doc_id": "DOC0277",
+        "doc_type": "通知",
+        "text": "为贯彻落实《国务院办公厅关于进一步规范行政裁量权基准制定和管理工作的意见》（国办发〔2022〕27号）等文件要求，持续规范北京市财政系统行政处罚权力的行使，全面适应经济社会发展变化及行政监管工作实际，推进严格规范公正文明执法，提高依法行政和依法履职能力水平，根据有关法律法规规章规定并结合本市财政执法工作实际，市财政局制定了北京市财政系统行政处罚裁量基准（政府采购类、注册会计师类、资产评估类、会计类、财政其他类和不予处罚事项清单），现予印发，请遵照执行。"
+      }
+    },
+    "进一步": {
+      "document_count": 258,
+      "occurrences_total": 515,
+      "document_count_by_type": {
+        "通知": 222,
+        "意见": 10,
+        "通告": 6,
+        "报告": 3,
+        "决定": 3,
+        "纪要": 3,
+        "命令（令）": 3,
+        "公告": 2,
+        "批复": 1,
+        "决议": 1,
+        "请示": 1,
+        "通报": 1,
+        "议案": 1,
+        "公报": 1
+      },
+      "example": {
+        "doc_id": "DOC0609",
+        "doc_type": "决议",
+        "text": "会议要求，全国人大常委会要在以习近平同志为核心的党中央坚强领导下，以习近平新时代中国特色社会主义思想为指导，深入贯彻党的二十大和二十届历次全会精神，认真落实四中全会部署，深刻领悟“两个确立”的决定性意义，增强“四个意识”、坚定“四个自信”、做到“两个维护”，坚持党的领导、人民当家作主、依法治国有机统一，践行全过程人民民主，坚持好、完善好、运行好人民代表大会制度，聚焦建设更加完善的中国特色社会主义法治体系、建设更高水平的社会主义法治国家，认真行使宪法法律赋予的立法权、监督权、决定权、任免权，全面贯彻宪法规定、宪法原则、宪法精神，着力提高立法质量，进一步增强监督实效，支持和保障代表依法履职，积极开展人大对外交往，全面加强自身建设，稳中求进推动人大工作高质量发展，为实现“十五五”良好开局、不断开创中国式现代化建设新局面作出积极贡献。"
+      }
+    },
+    "提升": {
+      "document_count": 275,
+      "occurrences_total": 1803,
+      "document_count_by_type": {
+        "通知": 231,
+        "命令（令）": 15,
+        "意见": 4,
+        "决定": 4,
+        "纪要": 4,
+        "报告": 3,
+        "通告": 3,
+        "通报": 3,
+        "决议": 2,
+        "议案": 2,
+        "批复": 1,
+        "函": 1,
+        "公告": 1,
+        "请示": 1
+      },
+      "example": {
+        "doc_id": "DOC0610",
+        "doc_type": "决议",
+        "text": "会议要求，“十五五”时期要高举中国特色社会主义伟大旗帜，全面贯彻习近平新时代中国特色社会主义思想，深入贯彻党的二十大和二十届历次全会精神，认真落实四中全会部署，围绕全面建成社会主义现代化强国、实现第二个百年奋斗目标，以中国式现代化全面推进中华民族伟大复兴，统筹推进“五位一体”总体布局，协调推进“四个全面”战略布局，统筹国内国际两个大局，完整准确全面贯彻新发展理念，加快构建新发展格局，坚持稳中求进工作总基调，坚持以经济建设为中心，以推动高质量发展为主题，以改革创新为根本动力，以满足人民日益增长的美好生活需要为根本目的，以全面从严治党为根本保障，推动经济实现质的有效提升和量的合理增长，推动人的全面发展、全体人民共同富裕迈出坚实步伐，确保基本实现社会主义现代化取得决定性进展。"
+      }
+    },
+    "保障": {
+      "document_count": 309,
+      "occurrences_total": 1600,
+      "document_count_by_type": {
+        "通知": 239,
+        "命令（令）": 18,
+        "通告": 17,
+        "意见": 12,
+        "决议": 5,
+        "纪要": 4,
+        "报告": 3,
+        "决定": 3,
+        "请示": 3,
+        "议案": 2,
+        "批复": 1,
+        "公告": 1,
+        "公报": 1
+      },
+      "example": {
+        "doc_id": "DOC0014",
+        "doc_type": "报告",
+        "text": "2025年，在以习近平同志为核心的党中央坚强领导下，在中共北京市委直接领导下，在市人大及其常委会监督支持下，全市上下坚持以习近平新时代中国特色社会主义思想为指导，深入贯彻党的二十大和二十届历次全会精神，深入贯彻习近平总书记对北京重要讲话精神，全面落实市委工作要求，认真执行市十六届人大三次会议审查批准的2025年国民经济和社会发展计划，落实市人大财政经济委员会审查意见，坚持稳中求进、以进促稳，守正创新、先立后破，系统集成、协同配合，圆满完成中国人民抗日战争暨世界反法西斯战争胜利80周年纪念活动服务保障，彰显大国首都形象；经济实现跨越式增长，全市地区生产总值增长5.4%、高于全国0.4个百分点，经济总量突破5万亿元，一般公共预算收入增长4.8%；生态环境建设取得新突破，细颗粒物年均浓度27微克/立方米、首次实现“破30”；民生保障更加有力，城镇调查失业率4.1%，居民人均可支配收入实际增长4.4%，社会大局和谐稳定，“十四五”实现圆满收官。"
+      }
+    },
+    "贯彻落实": {
+      "document_count": 234,
+      "occurrences_total": 297,
+      "document_count_by_type": {
+        "通知": 210,
+        "通告": 6,
+        "意见": 4,
+        "命令（令）": 4,
+        "决定": 3,
+        "公告": 2,
+        "批复": 1,
+        "报告": 1,
+        "纪要": 1,
+        "通报": 1,
+        "公报": 1
+      },
+      "example": {
+        "doc_id": "DOC0630",
+        "doc_type": "纪要",
+        "text": "会议听取了姚文忠关于《德清县“土地等项目、空间等产业、电力等发展、基础配套等企业”三年行动方案（2026—2028年）》有关情况的汇报；听取了黄菊芬关于工业“标准地”项目竣工和达产攻坚的情况汇报；听取了黄菊芬、姚文忠关于《德清县制造型产业园管理办法》的情况汇报；听取了陈强关于德清县公共投资建设项目内审办法的情况汇报；听取了泉江东关于2026年全县防汛备汛准备工作的情况汇报；听取了汤献国关于《德清县政务应用系统集约运维改革工作方案》的情况汇报；听取了谈国明关于《德清县2026年地下管线年度建设计划》的情况汇报；听取了应聿央关于《聚力“创新陪跑”打造企业创新一流生态行动计划（2026—2028年）》的情况汇报；听取了沈王英关于德清县2026年第二期消费券发放有关情况的汇报；听取了陈珏关于德清县贯彻落实大运河生态环境保护专项督察整改方案的情况汇报。"
+      }
+    },
+    "认真贯彻": {
+      "document_count": 100,
+      "occurrences_total": 100,
+      "document_count_by_type": {
+        "通知": 92,
+        "报告": 2,
+        "意见": 2,
+        "通告": 2,
+        "请示": 1,
+        "通报": 1
+      },
+      "example": {
+        "doc_id": "DOC0621",
+        "doc_type": "请示",
+        "text": "坚持以习近平新时代中国特色社会主义思想为指导，全面贯彻党的二十大和二十届历次全会精神，认真贯彻习近平总书记关于安全生产重要论述和指示批示精神，以安全生产治本攻坚三年行动为主线，以强化企业主体责任落实为重心，以防范和减少生产安全事故发生为目标，不断加大安全生产执法力度，严查安全生产违法行为，全力维护我县安全生产形势持续稳定和高质量发展大局，做到“四个100%”和“一个零”，即对纳入计划的生产经营单位监督检查覆盖率达到100%，对发现的安全生产违法行为查处率达到100%，对发现的事故隐患督促整改率达到100%，对直接实施安全生产行政处罚的案件结案率达到100%，安全生产执法案件行政复议、行政诉讼纠错率为零。"
+      }
+    },
+    "统筹": {
+      "document_count": 190,
+      "occurrences_total": 552,
+      "document_count_by_type": {
+        "通知": 154,
+        "命令（令）": 12,
+        "意见": 11,
+        "报告": 3,
+        "决议": 2,
+        "纪要": 2,
+        "议案": 2,
+        "批复": 1,
+        "通告": 1,
+        "请示": 1,
+        "公报": 1
+      },
+      "example": {
+        "doc_id": "DOC0610",
+        "doc_type": "决议",
+        "text": "会议要求，“十五五”时期要高举中国特色社会主义伟大旗帜，全面贯彻习近平新时代中国特色社会主义思想，深入贯彻党的二十大和二十届历次全会精神，认真落实四中全会部署，围绕全面建成社会主义现代化强国、实现第二个百年奋斗目标，以中国式现代化全面推进中华民族伟大复兴，统筹推进“五位一体”总体布局，协调推进“四个全面”战略布局，统筹国内国际两个大局，完整准确全面贯彻新发展理念，加快构建新发展格局，坚持稳中求进工作总基调，坚持以经济建设为中心，以推动高质量发展为主题，以改革创新为根本动力，以满足人民日益增长的美好生活需要为根本目的，以全面从严治党为根本保障，推动经济实现质的有效提升和量的合理增长，推动人的全面发展、全体人民共同富裕迈出坚实步伐，确保基本实现社会主义现代化取得决定性进展。"
+      }
+    },
+    "持续": {
+      "document_count": 199,
+      "occurrences_total": 823,
+      "document_count_by_type": {
+        "通知": 176,
+        "命令（令）": 5,
+        "意见": 3,
+        "报告": 3,
+        "纪要": 3,
+        "决定": 2,
+        "请示": 2,
+        "通告": 1,
+        "决议": 1,
+        "通报": 1,
+        "议案": 1,
+        "公报": 1
+      },
+      "example": {
+        "doc_id": "DOC0642",
+        "doc_type": "公报",
+        "text": "全会指出，持之以恒推进全面从严治党，必须坚持马克思列宁主义、毛泽东思想、邓小平理论、“三个代表”重要思想、科学发展观，全面贯彻习近平新时代中国特色社会主义思想，深入学习贯彻习近平党建思想，围绕实现党的使命任务，落实新时代党的建设总要求，以党章为根本，坚持党的先锋队性质，坚持党的全面领导和党中央集中统一领导，着眼于提高党的长期执政能力、保持党的先进性和纯洁性、保持党同人民群众的血肉联系，坚持严的基调不动摇，健全全面从严治党体系，以党的政治建设为统领，全面推进党的各方面建设，充分激发全党积极性主动性创造性，不断实现党的自我净化、自我完善、自我革新、自我提高，持续增强党的政治领导力、思想引领力、群众组织力、社会号召力，确保党始终成为走在时代前列、人民衷心拥护、经得起各种风浪考验、朝气蓬勃的马克思主义执政党，始终成为中国特色社会主义事业的坚强领导核心。"
+      }
+    },
+    "加强": {
+      "document_count": 320,
+      "occurrences_total": 1811,
+      "document_count_by_type": {
+        "通知": 252,
+        "命令（令）": 23,
+        "意见": 12,
+        "通告": 12,
+        "决定": 5,
+        "纪要": 4,
+        "报告": 3,
+        "决议": 3,
+        "请示": 2,
+        "批复": 1,
+        "函": 1,
+        "议案": 1,
+        "公报": 1
+      },
+      "example": {
+        "doc_id": "DOC0609",
+        "doc_type": "决议",
+        "text": "会议要求，全国人大常委会要在以习近平同志为核心的党中央坚强领导下，以习近平新时代中国特色社会主义思想为指导，深入贯彻党的二十大和二十届历次全会精神，认真落实四中全会部署，深刻领悟“两个确立”的决定性意义，增强“四个意识”、坚定“四个自信”、做到“两个维护”，坚持党的领导、人民当家作主、依法治国有机统一，践行全过程人民民主，坚持好、完善好、运行好人民代表大会制度，聚焦建设更加完善的中国特色社会主义法治体系、建设更高水平的社会主义法治国家，认真行使宪法法律赋予的立法权、监督权、决定权、任免权，全面贯彻宪法规定、宪法原则、宪法精神，着力提高立法质量，进一步增强监督实效，支持和保障代表依法履职，积极开展人大对外交往，全面加强自身建设，稳中求进推动人大工作高质量发展，为实现“十五五”良好开局、不断开创中国式现代化建设新局面作出积极贡献。"
+      }
+    },
+    "规范": {
+      "document_count": 312,
+      "occurrences_total": 1168,
+      "document_count_by_type": {
+        "通知": 256,
+        "命令（令）": 18,
+        "意见": 12,
+        "通告": 9,
+        "公告": 4,
+        "报告": 3,
+        "请示": 3,
+        "纪要": 3,
+        "决定": 2,
+        "议案": 1,
+        "公报": 1
+      },
+      "example": {
+        "doc_id": "DOC0136",
+        "doc_type": "意见",
+        "text": "根据《中华人民共和国义务教育法》《北京市实施<中华人民共和国义务教育法>办法》等法律法规，落实《教育强国建设规划纲要（2024-2035年）》《教育部办公厅关于开展中小学阳光招生专项行动（2026年）的通知》和《北京市关于进一步深化教育教学改革全面提高义务教育质量的意见》，坚持政府统筹、免试就近、有序规范的原则，进一步完善入学机制、严肃工作纪律、促进教育公平，不断提高教育公共服务质量，依法保障经开区适龄儿童少年平等接受义务教育权利，依据《北京市教育委员会关于2026年义务教育阶段入学工作的意见》(京教基二〔2026〕7号),结合经开区实际，制定《北京经济技术开发区关于2026年义务教育阶段入学工作的意见》(以下简称《意见》)。"
+      }
+    },
+    "落实": {
+      "document_count": 399,
+      "occurrences_total": 1172,
+      "document_count_by_type": {
+        "通知": 335,
+        "意见": 12,
+        "通告": 12,
+        "命令（令）": 10,
+        "决定": 5,
+        "决议": 5,
+        "请示": 4,
+        "纪要": 4,
+        "报告": 3,
+        "公告": 3,
+        "通报": 2,
+        "议案": 2,
+        "批复": 1,
+        "公报": 1
+      },
+      "example": {
+        "doc_id": "DOC0014",
+        "doc_type": "报告",
+        "text": "2025年，在以习近平同志为核心的党中央坚强领导下，在中共北京市委直接领导下，在市人大及其常委会监督支持下，全市上下坚持以习近平新时代中国特色社会主义思想为指导，深入贯彻党的二十大和二十届历次全会精神，深入贯彻习近平总书记对北京重要讲话精神，全面落实市委工作要求，认真执行市十六届人大三次会议审查批准的2025年国民经济和社会发展计划，落实市人大财政经济委员会审查意见，坚持稳中求进、以进促稳，守正创新、先立后破，系统集成、协同配合，圆满完成中国人民抗日战争暨世界反法西斯战争胜利80周年纪念活动服务保障，彰显大国首都形象；经济实现跨越式增长，全市地区生产总值增长5.4%、高于全国0.4个百分点，经济总量突破5万亿元，一般公共预算收入增长4.8%；生态环境建设取得新突破，细颗粒物年均浓度27微克/立方米、首次实现“破30”；民生保障更加有力，城镇调查失业率4.1%，居民人均可支配收入实际增长4.4%，社会大局和谐稳定，“十四五”实现圆满收官。"
+      }
+    },
+    "推动": {
+      "document_count": 306,
+      "occurrences_total": 2012,
+      "document_count_by_type": {
+        "通知": 260,
+        "命令（令）": 12,
+        "意见": 6,
+        "公告": 5,
+        "纪要": 5,
+        "决定": 4,
+        "报告": 3,
+        "决议": 3,
+        "通报": 3,
+        "请示": 2,
+        "批复": 1,
+        "通告": 1,
+        "公报": 1
+      },
+      "example": {
+        "doc_id": "DOC0609",
+        "doc_type": "决议",
+        "text": "会议要求，全国人大常委会要在以习近平同志为核心的党中央坚强领导下，以习近平新时代中国特色社会主义思想为指导，深入贯彻党的二十大和二十届历次全会精神，认真落实四中全会部署，深刻领悟“两个确立”的决定性意义，增强“四个意识”、坚定“四个自信”、做到“两个维护”，坚持党的领导、人民当家作主、依法治国有机统一，践行全过程人民民主，坚持好、完善好、运行好人民代表大会制度，聚焦建设更加完善的中国特色社会主义法治体系、建设更高水平的社会主义法治国家，认真行使宪法法律赋予的立法权、监督权、决定权、任免权，全面贯彻宪法规定、宪法原则、宪法精神，着力提高立法质量，进一步增强监督实效，支持和保障代表依法履职，积极开展人大对外交往，全面加强自身建设，稳中求进推动人大工作高质量发展，为实现“十五五”良好开局、不断开创中国式现代化建设新局面作出积极贡献。"
+      }
+    },
+    "优化": {
+      "document_count": 192,
+      "occurrences_total": 847,
+      "document_count_by_type": {
+        "通知": 166,
+        "意见": 4,
+        "纪要": 4,
+        "命令（令）": 4,
+        "报告": 3,
+        "通告": 3,
+        "决定": 2,
+        "通报": 2,
+        "批复": 1,
+        "决议": 1,
+        "请示": 1,
+        "公报": 1
+      },
+      "example": {
+        "doc_id": "DOC0198",
+        "doc_type": "决定",
+        "text": "根据《北京市科学技术奖励办法》，经市科学技术奖评审委员会评审、市科学技术奖励委员会审定，市委、市政府批准，授予王中林、王拥军北京市突出贡献中关村奖，授予韦东奕、刘朝辉等30人北京市杰出青年中关村奖，授予弗兰克·贝伦特等9人北京市国际合作中关村奖，授予“基于纳米激光器的光频相控阵原理与技术”等15项科技成果北京市自然科学奖一等奖，授予“聚合物基固态电解质分子结构设计与界面优化”等44项科技成果北京市自然科学奖二等奖，授予“基于敏感材料与特种封装的多场融合感知芯片技术及应用”等6项科技成果北京市技术发明奖一等奖，授予“空间站舱外试验技术与应用”等20项科技成果北京市技术发明奖二等奖，授予“12英寸先进集成电路制程立式炉设备研发及产业化”等29项科技成果北京市科学技术进步奖一等奖，授予“Ⅳ期非小细胞肺癌靶向治疗体系的建立和应用”等80项科技成果北京市科学技术进步奖二等奖。"
+      }
+    },
+    "强化": {
+      "document_count": 207,
+      "occurrences_total": 911,
+      "document_count_by_type": {
+        "通知": 177,
+        "意见": 8,
+        "命令（令）": 5,
+        "报告": 3,
+        "纪要": 3,
+        "通告": 2,
+        "通报": 2,
+        "议案": 2,
+        "批复": 1,
+        "决定": 1,
+        "决议": 1,
+        "请示": 1,
+        "公报": 1
+      },
+      "example": {
+        "doc_id": "DOC0438",
+        "doc_type": "通知",
+        "text": "坚持以习近平新时代中国特色社会主义思想为指导，深入贯彻党的二十大和二十届历次全会精神，认真落实二十届四中全会部署，全面贯彻习近平文化思想和习近平总书记关于文化遗产保护传承重要论述以及对北京重要讲话精神，强化首都意识，坚持首善标准，贯彻文物工作方针和文物工作要求；坚持“文物属于人民、服务人民”，倡导全民参与，丰富公共文化产品供给；坚持“保护第一，应保尽保”、“老城不能再拆”，正确处理文物保护与经济社会发展关系；坚持守正创新、科技赋能，深化体制机制改革，深挖价值内涵，推动创造性转化和创新性发展、文博行业数智化赋能和信息化转型；构建全域全要素历史文化遗产保护传承体系，为建设中国特色社会主义先进文化之都、率先基本实现社会主义现代化提供坚实的文化支撑和精神动力。"
+      }
+    },
+    "支持": {
+      "document_count": 309,
+      "occurrences_total": 2998,
+      "document_count_by_type": {
+        "通知": 268,
+        "命令（令）": 16,
+        "公告": 8,
+        "意见": 5,
+        "报告": 3,
+        "通告": 3,
+        "批复": 1,
+        "决议": 1,
+        "决定": 1,
+        "请示": 1,
+        "议案": 1,
+        "公报": 1
+      },
+      "example": {
+        "doc_id": "DOC0014",
+        "doc_type": "报告",
+        "text": "2025年，在以习近平同志为核心的党中央坚强领导下，在中共北京市委直接领导下，在市人大及其常委会监督支持下，全市上下坚持以习近平新时代中国特色社会主义思想为指导，深入贯彻党的二十大和二十届历次全会精神，深入贯彻习近平总书记对北京重要讲话精神，全面落实市委工作要求，认真执行市十六届人大三次会议审查批准的2025年国民经济和社会发展计划，落实市人大财政经济委员会审查意见，坚持稳中求进、以进促稳，守正创新、先立后破，系统集成、协同配合，圆满完成中国人民抗日战争暨世界反法西斯战争胜利80周年纪念活动服务保障，彰显大国首都形象；经济实现跨越式增长，全市地区生产总值增长5.4%、高于全国0.4个百分点，经济总量突破5万亿元，一般公共预算收入增长4.8%；生态环境建设取得新突破，细颗粒物年均浓度27微克/立方米、首次实现“破30”；民生保障更加有力，城镇调查失业率4.1%，居民人均可支配收入实际增长4.4%，社会大局和谐稳定，“十四五”实现圆满收官。"
+      }
+    },
+    "鼓励": {
+      "document_count": 217,
+      "occurrences_total": 918,
+      "document_count_by_type": {
+        "通知": 196,
+        "命令（令）": 11,
+        "意见": 3,
+        "报告": 2,
+        "公告": 2,
+        "决定": 1,
+        "函": 1,
+        "通告": 1
+      },
+      "example": {
+        "doc_id": "DOC0295",
+        "doc_type": "通知",
+        "text": "为落实国家关于完善现代商贸流通体系的工作要求，补齐流通基础设施短板，增强生活必需品供给保障能力，促进农产品批发市场提质升级，鼓励农产品零售市场多业态融合发展，持续提升满足市民多样化需求的供给水平，根据《北京市促进农产品市场高质量发展支持办法》（京商市建字〔2026〕7号），拟对符合条件的企业给予一定资金支持，现将有关事项通知如下："
+      }
+    },
+    "引导": {
+      "document_count": 171,
+      "occurrences_total": 467,
+      "document_count_by_type": {
+        "通知": 147,
+        "命令（令）": 7,
+        "意见": 6,
+        "报告": 3,
+        "通告": 2,
+        "通报": 2,
+        "决定": 1,
+        "公告": 1,
+        "议案": 1,
+        "公报": 1
+      },
+      "example": {
+        "doc_id": "DOC0246",
+        "doc_type": "通知",
+        "text": "帐篷露营地经营主体或场地提供方应在帐篷露营地配备安保、保洁人员并在人流高峰期间加强巡查；应根据帐篷露营地空间容量和环境容量科学核定瞬间最大承载量，合理规划帐篷布局；配齐环卫设施，落实生活垃圾分类管理责任人制度；具备处理条件的帐篷露营地，生活污水须经集中收集处理达标后方可排放；不具备处理条件的帐篷露营地，应当配套建设生活污水收集设施，统一清运处理；规范游客行为，加强噪声污染防治宣传引导；保护露营地周边动植物资源，减少对周边生态系统的影响；场地提供方应实行场地轮换制度，合理规划开放和绿化养管周期，避免植被退化。"
+      }
+    },
+    "围绕": {
+      "document_count": 160,
+      "occurrences_total": 355,
+      "document_count_by_type": {
+        "通知": 145,
+        "意见": 3,
+        "报告": 3,
+        "批复": 1,
+        "决定": 1,
+        "公告": 1,
+        "决议": 1,
+        "纪要": 1,
+        "通报": 1,
+        "议案": 1,
+        "公报": 1,
+        "命令（令）": 1
+      },
+      "example": {
+        "doc_id": "DOC0642",
+        "doc_type": "公报",
+        "text": "全会指出，持之以恒推进全面从严治党，必须坚持马克思列宁主义、毛泽东思想、邓小平理论、“三个代表”重要思想、科学发展观，全面贯彻习近平新时代中国特色社会主义思想，深入学习贯彻习近平党建思想，围绕实现党的使命任务，落实新时代党的建设总要求，以党章为根本，坚持党的先锋队性质，坚持党的全面领导和党中央集中统一领导，着眼于提高党的长期执政能力、保持党的先进性和纯洁性、保持党同人民群众的血肉联系，坚持严的基调不动摇，健全全面从严治党体系，以党的政治建设为统领，全面推进党的各方面建设，充分激发全党积极性主动性创造性，不断实现党的自我净化、自我完善、自我革新、自我提高，持续增强党的政治领导力、思想引领力、群众组织力、社会号召力，确保党始终成为走在时代前列、人民衷心拥护、经得起各种风浪考验、朝气蓬勃的马克思主义执政党，始终成为中国特色社会主义事业的坚强领导核心。"
+      }
+    },
+    "深化": {
+      "document_count": 143,
+      "occurrences_total": 607,
+      "document_count_by_type": {
+        "通知": 117,
+        "意见": 9,
+        "报告": 3,
+        "纪要": 3,
+        "决定": 2,
+        "决议": 2,
+        "命令（令）": 2,
+        "批复": 1,
+        "通告": 1,
+        "通报": 1,
+        "议案": 1,
+        "公报": 1
+      },
+      "example": {
+        "doc_id": "DOC0438",
+        "doc_type": "通知",
+        "text": "坚持以习近平新时代中国特色社会主义思想为指导，深入贯彻党的二十大和二十届历次全会精神，认真落实二十届四中全会部署，全面贯彻习近平文化思想和习近平总书记关于文化遗产保护传承重要论述以及对北京重要讲话精神，强化首都意识，坚持首善标准，贯彻文物工作方针和文物工作要求；坚持“文物属于人民、服务人民”，倡导全民参与，丰富公共文化产品供给；坚持“保护第一，应保尽保”、“老城不能再拆”，正确处理文物保护与经济社会发展关系；坚持守正创新、科技赋能，深化体制机制改革，深挖价值内涵，推动创造性转化和创新性发展、文博行业数智化赋能和信息化转型；构建全域全要素历史文化遗产保护传承体系，为建设中国特色社会主义先进文化之都、率先基本实现社会主义现代化提供坚实的文化支撑和精神动力。"
+      }
+    },
+    "完善": {
+      "document_count": 219,
+      "occurrences_total": 918,
+      "document_count_by_type": {
+        "通知": 177,
+        "意见": 12,
+        "命令（令）": 12,
+        "报告": 3,
+        "决定": 3,
+        "纪要": 3,
+        "请示": 2,
+        "批复": 1,
+        "函": 1,
+        "公告": 1,
+        "通告": 1,
+        "决议": 1,
+        "议案": 1,
+        "公报": 1
+      },
+      "example": {
+        "doc_id": "DOC0642",
+        "doc_type": "公报",
+        "text": "全会指出，持之以恒推进全面从严治党，必须坚持马克思列宁主义、毛泽东思想、邓小平理论、“三个代表”重要思想、科学发展观，全面贯彻习近平新时代中国特色社会主义思想，深入学习贯彻习近平党建思想，围绕实现党的使命任务，落实新时代党的建设总要求，以党章为根本，坚持党的先锋队性质，坚持党的全面领导和党中央集中统一领导，着眼于提高党的长期执政能力、保持党的先进性和纯洁性、保持党同人民群众的血肉联系，坚持严的基调不动摇，健全全面从严治党体系，以党的政治建设为统领，全面推进党的各方面建设，充分激发全党积极性主动性创造性，不断实现党的自我净化、自我完善、自我革新、自我提高，持续增强党的政治领导力、思想引领力、群众组织力、社会号召力，确保党始终成为走在时代前列、人民衷心拥护、经得起各种风浪考验、朝气蓬勃的马克思主义执政党，始终成为中国特色社会主义事业的坚强领导核心。"
+      }
+    },
+    "健全": {
+      "document_count": 187,
+      "occurrences_total": 632,
+      "document_count_by_type": {
+        "通知": 155,
+        "命令（令）": 17,
+        "意见": 5,
+        "报告": 3,
+        "决定": 2,
+        "纪要": 2,
+        "批复": 1,
+        "公告": 1,
+        "公报": 1
+      },
+      "example": {
+        "doc_id": "DOC0642",
+        "doc_type": "公报",
+        "text": "全会指出，持之以恒推进全面从严治党，必须坚持马克思列宁主义、毛泽东思想、邓小平理论、“三个代表”重要思想、科学发展观，全面贯彻习近平新时代中国特色社会主义思想，深入学习贯彻习近平党建思想，围绕实现党的使命任务，落实新时代党的建设总要求，以党章为根本，坚持党的先锋队性质，坚持党的全面领导和党中央集中统一领导，着眼于提高党的长期执政能力、保持党的先进性和纯洁性、保持党同人民群众的血肉联系，坚持严的基调不动摇，健全全面从严治党体系，以党的政治建设为统领，全面推进党的各方面建设，充分激发全党积极性主动性创造性，不断实现党的自我净化、自我完善、自我革新、自我提高，持续增强党的政治领导力、思想引领力、群众组织力、社会号召力，确保党始终成为走在时代前列、人民衷心拥护、经得起各种风浪考验、朝气蓬勃的马克思主义执政党，始终成为中国特色社会主义事业的坚强领导核心。"
+      }
+    },
+    "开展": {
+      "document_count": 447,
+      "occurrences_total": 2373,
+      "document_count_by_type": {
+        "通知": 379,
+        "命令（令）": 20,
+        "意见": 11,
+        "通告": 11,
+        "公告": 8,
+        "请示": 4,
+        "报告": 3,
+        "决定": 3,
+        "纪要": 3,
+        "议案": 2,
+        "决议": 1,
+        "通报": 1,
+        "公报": 1
+      },
+      "example": {
+        "doc_id": "DOC0609",
+        "doc_type": "决议",
+        "text": "会议要求，全国人大常委会要在以习近平同志为核心的党中央坚强领导下，以习近平新时代中国特色社会主义思想为指导，深入贯彻党的二十大和二十届历次全会精神，认真落实四中全会部署，深刻领悟“两个确立”的决定性意义，增强“四个意识”、坚定“四个自信”、做到“两个维护”，坚持党的领导、人民当家作主、依法治国有机统一，践行全过程人民民主，坚持好、完善好、运行好人民代表大会制度，聚焦建设更加完善的中国特色社会主义法治体系、建设更高水平的社会主义法治国家，认真行使宪法法律赋予的立法权、监督权、决定权、任免权，全面贯彻宪法规定、宪法原则、宪法精神，着力提高立法质量，进一步增强监督实效，支持和保障代表依法履职，积极开展人大对外交往，全面加强自身建设，稳中求进推动人大工作高质量发展，为实现“十五五”良好开局、不断开创中国式现代化建设新局面作出积极贡献。"
+      }
+    },
+    "加快": {
+      "document_count": 185,
+      "occurrences_total": 674,
+      "document_count_by_type": {
+        "通知": 162,
+        "命令（令）": 4,
+        "报告": 3,
+        "通告": 3,
+        "纪要": 3,
+        "意见": 2,
+        "决定": 2,
+        "决议": 2,
+        "批复": 1,
+        "请示": 1,
+        "通报": 1,
+        "公报": 1
+      },
+      "example": {
+        "doc_id": "DOC0610",
+        "doc_type": "决议",
+        "text": "会议要求，“十五五”时期要高举中国特色社会主义伟大旗帜，全面贯彻习近平新时代中国特色社会主义思想，深入贯彻党的二十大和二十届历次全会精神，认真落实四中全会部署，围绕全面建成社会主义现代化强国、实现第二个百年奋斗目标，以中国式现代化全面推进中华民族伟大复兴，统筹推进“五位一体”总体布局，协调推进“四个全面”战略布局，统筹国内国际两个大局，完整准确全面贯彻新发展理念，加快构建新发展格局，坚持稳中求进工作总基调，坚持以经济建设为中心，以推动高质量发展为主题，以改革创新为根本动力，以满足人民日益增长的美好生活需要为根本目的，以全面从严治党为根本保障，推动经济实现质的有效提升和量的合理增长，推动人的全面发展、全体人民共同富裕迈出坚实步伐，确保基本实现社会主义现代化取得决定性进展。"
+      }
+    },
+    "促进": {
+      "document_count": 256,
+      "occurrences_total": 997,
+      "document_count_by_type": {
+        "通知": 211,
+        "命令（令）": 16,
+        "意见": 10,
+        "通告": 4,
+        "公告": 4,
+        "报告": 3,
+        "决定": 2,
+        "决议": 2,
+        "批复": 1,
+        "函": 1,
+        "请示": 1,
+        "纪要": 1
+      },
+      "example": {
+        "doc_id": "DOC0136",
+        "doc_type": "意见",
+        "text": "根据《中华人民共和国义务教育法》《北京市实施<中华人民共和国义务教育法>办法》等法律法规，落实《教育强国建设规划纲要（2024-2035年）》《教育部办公厅关于开展中小学阳光招生专项行动（2026年）的通知》和《北京市关于进一步深化教育教学改革全面提高义务教育质量的意见》，坚持政府统筹、免试就近、有序规范的原则，进一步完善入学机制、严肃工作纪律、促进教育公平，不断提高教育公共服务质量，依法保障经开区适龄儿童少年平等接受义务教育权利，依据《北京市教育委员会关于2026年义务教育阶段入学工作的意见》(京教基二〔2026〕7号),结合经开区实际，制定《北京经济技术开发区关于2026年义务教育阶段入学工作的意见》(以下简称《意见》)。"
+      }
+    },
+    "切实": {
+      "document_count": 127,
+      "occurrences_total": 190,
+      "document_count_by_type": {
+        "通知": 95,
+        "通告": 8,
+        "意见": 8,
+        "纪要": 4,
+        "报告": 3,
+        "决定": 2,
+        "通报": 2,
+        "命令（令）": 2,
+        "公告": 1,
+        "请示": 1,
+        "议案": 1
+      },
+      "example": {
+        "doc_id": "DOC0142",
+        "doc_type": "通知",
+        "text": "为进一步加强北京市地方病防治工作，持续巩固提升地方病防治成果，精准防控、持续消除碘缺乏危害，切实保障人民群众身体健康，根据国家疾控局等16部门印发的《全国地方病控制和消除实施方案（2026-2030年）》（国疾控卫免发〔2026〕8号）和国家疾控局等14部门印发的《全国碘缺乏病科学精准防控行动方案（2026-2030年）》（国疾控卫免发〔2026〕9号）的总体要求，结合当前北京市地方病防治实际，特制定本方案。"
+      }
+    },
+    "确保": {
+      "document_count": 192,
+      "occurrences_total": 388,
+      "document_count_by_type": {
+        "通知": 155,
+        "意见": 9,
+        "通告": 8,
+        "命令（令）": 6,
+        "纪要": 4,
+        "报告": 3,
+        "决定": 2,
+        "公告": 1,
+        "决议": 1,
+        "请示": 1,
+        "议案": 1,
+        "公报": 1
+      },
+      "example": {
+        "doc_id": "DOC0642",
+        "doc_type": "公报",
+        "text": "全会指出，持之以恒推进全面从严治党，必须坚持马克思列宁主义、毛泽东思想、邓小平理论、“三个代表”重要思想、科学发展观，全面贯彻习近平新时代中国特色社会主义思想，深入学习贯彻习近平党建思想，围绕实现党的使命任务，落实新时代党的建设总要求，以党章为根本，坚持党的先锋队性质，坚持党的全面领导和党中央集中统一领导，着眼于提高党的长期执政能力、保持党的先进性和纯洁性、保持党同人民群众的血肉联系，坚持严的基调不动摇，健全全面从严治党体系，以党的政治建设为统领，全面推进党的各方面建设，充分激发全党积极性主动性创造性，不断实现党的自我净化、自我完善、自我革新、自我提高，持续增强党的政治领导力、思想引领力、群众组织力、社会号召力，确保党始终成为走在时代前列、人民衷心拥护、经得起各种风浪考验、朝气蓬勃的马克思主义执政党，始终成为中国特色社会主义事业的坚强领导核心。"
+      }
+    },
+    "坚持": {
+      "document_count": 160,
+      "occurrences_total": 517,
+      "document_count_by_type": {
+        "通知": 106,
+        "命令（令）": 18,
+        "意见": 11,
+        "决定": 5,
+        "决议": 5,
+        "纪要": 4,
+        "报告": 3,
+        "公告": 3,
+        "通报": 2,
+        "批复": 1,
+        "请示": 1,
+        "公报": 1
+      },
+      "example": {
+        "doc_id": "DOC0014",
+        "doc_type": "报告",
+        "text": "2025年，在以习近平同志为核心的党中央坚强领导下，在中共北京市委直接领导下，在市人大及其常委会监督支持下，全市上下坚持以习近平新时代中国特色社会主义思想为指导，深入贯彻党的二十大和二十届历次全会精神，深入贯彻习近平总书记对北京重要讲话精神，全面落实市委工作要求，认真执行市十六届人大三次会议审查批准的2025年国民经济和社会发展计划，落实市人大财政经济委员会审查意见，坚持稳中求进、以进促稳，守正创新、先立后破，系统集成、协同配合，圆满完成中国人民抗日战争暨世界反法西斯战争胜利80周年纪念活动服务保障，彰显大国首都形象；经济实现跨越式增长，全市地区生产总值增长5.4%、高于全国0.4个百分点，经济总量突破5万亿元，一般公共预算收入增长4.8%；生态环境建设取得新突破，细颗粒物年均浓度27微克/立方米、首次实现“破30”；民生保障更加有力，城镇调查失业率4.1%，居民人均可支配收入实际增长4.4%，社会大局和谐稳定，“十四五”实现圆满收官。"
+      }
+    },
+    "严格": {
+      "document_count": 241,
+      "occurrences_total": 489,
+      "document_count_by_type": {
+        "通知": 204,
+        "意见": 11,
+        "命令（令）": 11,
+        "报告": 3,
+        "决议": 2,
+        "请示": 2,
+        "纪要": 2,
+        "通报": 2,
+        "通告": 1,
+        "决定": 1,
+        "公告": 1,
+        "公报": 1
+      },
+      "example": {
+        "doc_id": "DOC0606",
+        "doc_type": "决议",
+        "text": "会议要求，最高人民检察院要以习近平新时代中国特色社会主义思想为指导，深入学习贯彻习近平法治思想，深入贯彻党的二十大和二十届历次全会精神，认真落实四中全会部署，深刻领悟“两个确立”的决定性意义，增强“四个意识”、坚定“四个自信”、做到“两个维护”，坚持党对检察工作的绝对领导，践行全过程人民民主，更加注重法治与改革、发展、稳定相协同，更加注重保障和促进社会公平正义，严格公正司法，高质效办好每一个案件，深化司法体制改革，锻造新时代检察铁军，强化检察监督，加强公益诉讼，履行好国家法律监督机关职责，以高质量司法助力经济社会高质量发展，为实现“十五五”良好开局、不断开创中国式现代化建设新局面提供有力司法保障。"
+      }
+    },
+    "依法": {
+      "document_count": 246,
+      "occurrences_total": 1107,
+      "document_count_by_type": {
+        "通知": 182,
+        "命令（令）": 24,
+        "公告": 10,
+        "意见": 9,
+        "通告": 8,
+        "报告": 3,
+        "决定": 3,
+        "请示": 2,
+        "通报": 2,
+        "决议": 1,
+        "纪要": 1,
+        "公报": 1
+      },
+      "example": {
+        "doc_id": "DOC0609",
+        "doc_type": "决议",
+        "text": "会议要求，全国人大常委会要在以习近平同志为核心的党中央坚强领导下，以习近平新时代中国特色社会主义思想为指导，深入贯彻党的二十大和二十届历次全会精神，认真落实四中全会部署，深刻领悟“两个确立”的决定性意义，增强“四个意识”、坚定“四个自信”、做到“两个维护”，坚持党的领导、人民当家作主、依法治国有机统一，践行全过程人民民主，坚持好、完善好、运行好人民代表大会制度，聚焦建设更加完善的中国特色社会主义法治体系、建设更高水平的社会主义法治国家，认真行使宪法法律赋予的立法权、监督权、决定权、任免权，全面贯彻宪法规定、宪法原则、宪法精神，着力提高立法质量，进一步增强监督实效，支持和保障代表依法履职，积极开展人大对外交往，全面加强自身建设，稳中求进推动人大工作高质量发展，为实现“十五五”良好开局、不断开创中国式现代化建设新局面作出积极贡献。"
+      }
+    },
+    "结合实际": {
+      "document_count": 110,
+      "occurrences_total": 138,
+      "document_count_by_type": {
+        "通知": 103,
+        "意见": 3,
+        "命令（令）": 2,
+        "通告": 1,
+        "函": 1
+      },
+      "example": {
+        "doc_id": "DOC0142",
+        "doc_type": "通知",
+        "text": "为深入贯彻党中央、国务院决策部署，落实《“健康中国2030”规划纲要》提出的“到2030年，保持控制和消除重点地方病，地方病不再成为危害人民健康的重点问题”目标，根据《全国地方病控制和消除实施方案（2026—2030年）》（国疾控卫免发〔2026〕8号）和《全国碘缺乏病科学精准防控行动方案（2026—2030年）》（国疾控卫免发〔2026〕9号）总体要求，推进实现控制和消除重点地方病危害，精准防控、持续消除碘缺乏危害，结合当前北京市地方病防治实际情况，市疾控局等12部门组织制定了《北京市地方病控制消除和碘缺乏病科学精准防控实施方案（2026—2030年）》，现印发给你们，请结合实际认真贯彻执行。"
+      }
+    },
+    "有序": {
+      "document_count": 101,
+      "occurrences_total": 166,
+      "document_count_by_type": {
+        "通知": 77,
+        "意见": 11,
+        "命令（令）": 5,
+        "报告": 2,
+        "请示": 2,
+        "决定": 1,
+        "通告": 1,
+        "纪要": 1,
+        "通报": 1
+      },
+      "example": {
+        "doc_id": "DOC0136",
+        "doc_type": "意见",
+        "text": "根据《中华人民共和国义务教育法》《北京市实施<中华人民共和国义务教育法>办法》等法律法规，落实《教育强国建设规划纲要（2024-2035年）》《教育部办公厅关于开展中小学阳光招生专项行动（2026年）的通知》和《北京市关于进一步深化教育教学改革全面提高义务教育质量的意见》，坚持政府统筹、免试就近、有序规范的原则，进一步完善入学机制、严肃工作纪律、促进教育公平，不断提高教育公共服务质量，依法保障经开区适龄儿童少年平等接受义务教育权利，依据《北京市教育委员会关于2026年义务教育阶段入学工作的意见》(京教基二〔2026〕7号),结合经开区实际，制定《北京经济技术开发区关于2026年义务教育阶段入学工作的意见》(以下简称《意见》)。"
+      }
+    },
+    "依规": {
+      "document_count": 79,
+      "occurrences_total": 126,
+      "document_count_by_type": {
+        "通知": 67,
+        "通告": 5,
+        "意见": 4,
+        "纪要": 1,
+        "公报": 1,
+        "命令（令）": 1
+      },
+      "example": {
+        "doc_id": "DOC0047",
+        "doc_type": "通知",
+        "text": "第四条【责任体系】 北京市广电局安全生产工作领导小组（以下简称“局安全生产工作领导小组”）统筹加强对我市广电行业安全生产和消防工作的领导，持续健全工作协调机制，支持、督促各责任单位依法依规履行安全生产监督管理职责，严格落实国家广播电视总局办公厅《广播电视行业安全生产重大事故隐患特征清单》要求，推动形成各司其职、各负其责、相互配合、齐抓共管的工作格局。"
+      }
+    },
+    "压实": {
+      "document_count": 45,
+      "occurrences_total": 60,
+      "document_count_by_type": {
+        "通知": 38,
+        "报告": 2,
+        "意见": 2,
+        "纪要": 2,
+        "公报": 1
+      },
+      "example": {
+        "doc_id": "DOC0117",
+        "doc_type": "通知",
+        "text": "为深入贯彻党的二十大关于加快建设教育强国的战略部署，落实《教育强国建设规划纲要（2024—2035年）》相关要求，持续推动北京高等学校继续教育高质量发展，全面压实高校继续教育办学主体责任，不断提升继续教育人才培养质量与服务经济社会发展能力，经研究，北京市教育委员会决定以问题为导向，组织开展2026年度高等学校继续教育办学风险专项检查工作。"
+      }
+    },
+    "狠抓": {
+      "document_count": 6,
+      "occurrences_total": 7,
+      "document_count_by_type": {
+        "通知": 5,
+        "报告": 1
+      },
+      "example": {
+        "doc_id": "DOC0007",
+        "doc_type": "通知",
+        "text": "各区、各部门和各单位要按照生态环境保护“党政同责、一岗双责”要求，切实担负起生态文明建设和生态环境保护政治责任，细化措施、狠抓落实，确保圆满完成本行动计划确定的目标任务，并同步做好第三轮中央生态环境保护督察反馈问题整改工作。"
+      }
+    },
+    "贯彻执行": {
+      "document_count": 41,
+      "occurrences_total": 42,
+      "document_count_by_type": {
+        "通知": 36,
+        "意见": 2,
+        "命令（令）": 2,
+        "公报": 1
+      },
+      "example": {
+        "doc_id": "DOC0142",
+        "doc_type": "通知",
+        "text": "为深入贯彻党中央、国务院决策部署，落实《“健康中国2030”规划纲要》提出的“到2030年，保持控制和消除重点地方病，地方病不再成为危害人民健康的重点问题”目标，根据《全国地方病控制和消除实施方案（2026—2030年）》（国疾控卫免发〔2026〕8号）和《全国碘缺乏病科学精准防控行动方案（2026—2030年）》（国疾控卫免发〔2026〕9号）总体要求，推进实现控制和消除重点地方病危害，精准防控、持续消除碘缺乏危害，结合当前北京市地方病防治实际情况，市疾控局等12部门组织制定了《北京市地方病控制消除和碘缺乏病科学精准防控实施方案（2026—2030年）》，现印发给你们，请结合实际认真贯彻执行。"
+      }
+    }
+  },
+  "role_signals": {
+    "依据": {
+      "documents": 490,
+      "by_type": {
+        "通知": 383,
+        "命令（令）": 24,
+        "通告": 22,
+        "公告": 21,
+        "意见": 11,
+        "决定": 8,
+        "请示": 8,
+        "通报": 4,
+        "报告": 3,
+        "议案": 3,
+        "纪要": 2,
+        "函": 1
+      }
+    },
+    "目的": {
+      "documents": 413,
+      "by_type": {
+        "通知": 364,
+        "通告": 22,
+        "意见": 7,
+        "决定": 6,
+        "命令（令）": 5,
+        "公告": 3,
+        "请示": 3,
+        "报告": 1,
+        "函": 1,
+        "通报": 1
+      }
+    },
+    "引出主题": {
+      "documents": 353,
+      "by_type": {
+        "通知": 297,
+        "命令（令）": 25,
+        "通告": 21,
+        "公告": 7,
+        "决定": 2,
+        "批复": 1
+      }
+    },
+    "义务要求": {
+      "documents": 292,
+      "by_type": {
+        "通知": 217,
+        "命令（令）": 25,
+        "通告": 12,
+        "公告": 11,
+        "意见": 10,
+        "决定": 5,
+        "纪要": 3,
+        "通报": 3,
+        "报告": 2,
+        "函": 1,
+        "决议": 1,
+        "请示": 1,
+        "公报": 1
+      }
+    },
+    "执行请求": {
+      "documents": 582,
+      "by_type": {
+        "通知": 488,
+        "命令（令）": 23,
+        "通告": 13,
+        "意见": 12,
+        "公告": 12,
+        "决定": 7,
+        "纪要": 6,
+        "决议": 5,
+        "请示": 4,
+        "报告": 3,
+        "通报": 3,
+        "议案": 3,
+        "批复": 1,
+        "函": 1,
+        "公报": 1
+      }
+    },
+    "措施做法": {
+      "documents": 607,
+      "by_type": {
+        "通知": 493,
+        "通告": 28,
+        "命令（令）": 25,
+        "意见": 12,
+        "公告": 12,
+        "决定": 9,
+        "请示": 6,
+        "决议": 5,
+        "纪要": 5,
+        "通报": 4,
+        "报告": 3,
+        "议案": 2,
+        "批复": 1,
+        "函": 1,
+        "公报": 1
+      }
+    },
+    "会议议定": {
+      "documents": 35,
+      "by_type": {
+        "通知": 11,
+        "决议": 8,
+        "决定": 7,
+        "纪要": 5,
+        "报告": 2,
+        "议案": 1,
+        "命令（令）": 1
+      }
+    },
+    "决定同意": {
+      "documents": 296,
+      "by_type": {
+        "通知": 197,
+        "命令（令）": 24,
+        "通告": 16,
+        "决定": 13,
+        "公告": 13,
+        "意见": 8,
+        "决议": 8,
+        "请示": 4,
+        "纪要": 4,
+        "报告": 3,
+        "通报": 2,
+        "议案": 2,
+        "批复": 1,
+        "公报": 1
+      }
+    },
+    "结语套语": {
+      "documents": 201,
+      "by_type": {
+        "通知": 166,
+        "通告": 21,
+        "公告": 12,
+        "函": 1,
+        "请示": 1
+      }
+    },
+    "附件说明": {
+      "documents": 168,
+      "by_type": {
+        "通知": 140,
+        "命令（令）": 5,
+        "通告": 4,
+        "决定": 4,
+        "公告": 3,
+        "意见": 3,
+        "请示": 3,
+        "议案": 3,
+        "通报": 2,
+        "函": 1
+      }
+    },
+    "联系方式": {
+      "documents": 201,
+      "by_type": {
+        "通知": 184,
+        "公告": 11,
+        "通告": 3,
+        "函": 1,
+        "意见": 1,
+        "命令（令）": 1
+      }
+    },
+    "公开发布": {
+      "documents": 142,
+      "by_type": {
+        "通知": 130,
+        "意见": 3,
+        "通报": 3,
+        "通告": 2,
+        "议案": 2,
+        "决定": 1,
+        "命令（令）": 1
+      }
+    },
+    "日期落款": {
+      "documents": 619,
+      "by_type": {
+        "通知": 521,
+        "通告": 28,
+        "命令（令）": 25,
+        "公告": 17,
+        "意见": 9,
+        "请示": 8,
+        "通报": 4,
+        "决定": 3,
+        "议案": 2,
+        "批复": 1,
+        "函": 1
+      }
+    },
+    "发文文号": {
+      "documents": 431,
+      "by_type": {
+        "通知": 394,
+        "通告": 22,
+        "意见": 6,
+        "公告": 5,
+        "决定": 2,
+        "函": 1,
+        "通报": 1
+      }
+    },
+    "主送": {
+      "documents": 579,
+      "by_type": {
+        "通知": 518,
+        "命令（令）": 23,
+        "请示": 8,
+        "意见": 7,
+        "决定": 6,
+        "通报": 4,
+        "报告": 3,
+        "议案": 3,
+        "公告": 2,
+        "通告": 2,
+        "批复": 1,
+        "函": 1,
+        "纪要": 1
+      }
+    }
+  },
+  "text_length_by_type": {
+    "公告": {
+      "documents": 22,
+      "text_chars_total": 22719,
+      "median": 711.5,
+      "p90": 1133,
+      "min": 142,
+      "max": 6947,
+      "documents_with_closing_phrase": 12
+    },
+    "公报": {
+      "documents": 1,
+      "text_chars_total": 4913,
+      "median": 4913,
+      "p90": 4913,
+      "min": 4913,
+      "max": 4913,
+      "documents_with_closing_phrase": 0
+    },
+    "决定": {
+      "documents": 13,
+      "text_chars_total": 16870,
+      "median": 669,
+      "p90": 2671,
+      "min": 84,
+      "max": 3150,
+      "documents_with_closing_phrase": 0
+    },
+    "决议": {
+      "documents": 8,
+      "text_chars_total": 3593,
+      "median": 465.0,
+      "p90": 648,
+      "min": 194,
+      "max": 733,
+      "documents_with_closing_phrase": 0
+    },
+    "函": {
+      "documents": 1,
+      "text_chars_total": 837,
+      "median": 837,
+      "p90": 837,
+      "min": 837,
+      "max": 837,
+      "documents_with_closing_phrase": 1
+    },
+    "命令（令）": {
+      "documents": 25,
+      "text_chars_total": 151875,
+      "median": 5293,
+      "p90": 9616,
+      "min": 1470,
+      "max": 14743,
+      "documents_with_closing_phrase": 0
+    },
+    "意见": {
+      "documents": 12,
+      "text_chars_total": 37696,
+      "median": 3143.5,
+      "p90": 3820,
+      "min": 1501,
+      "max": 5330,
+      "documents_with_closing_phrase": 0
+    },
+    "批复": {
+      "documents": 1,
+      "text_chars_total": 1996,
+      "median": 1996,
+      "p90": 1996,
+      "min": 1996,
+      "max": 1996,
+      "documents_with_closing_phrase": 0
+    },
+    "报告": {
+      "documents": 3,
+      "text_chars_total": 58656,
+      "median": 19580,
+      "p90": 19580,
+      "min": 16369,
+      "max": 22707,
+      "documents_with_closing_phrase": 0
+    },
+    "纪要": {
+      "documents": 6,
+      "text_chars_total": 7372,
+      "median": 867.0,
+      "p90": 2188,
+      "min": 226,
+      "max": 2615,
+      "documents_with_closing_phrase": 0
+    },
+    "议案": {
+      "documents": 3,
+      "text_chars_total": 10180,
+      "median": 2586,
+      "p90": 2586,
+      "min": 1639,
+      "max": 5955,
+      "documents_with_closing_phrase": 0
+    },
+    "请示": {
+      "documents": 8,
+      "text_chars_total": 9460,
+      "median": 412.0,
+      "p90": 2272,
+      "min": 224,
+      "max": 5147,
+      "documents_with_closing_phrase": 1
+    },
+    "通告": {
+      "documents": 29,
+      "text_chars_total": 31819,
+      "median": 664,
+      "p90": 1728,
+      "min": 123,
+      "max": 5728,
+      "documents_with_closing_phrase": 21
+    },
+    "通报": {
+      "documents": 4,
+      "text_chars_total": 2511,
+      "median": 625.0,
+      "p90": 694,
+      "min": 463,
+      "max": 798,
+      "documents_with_closing_phrase": 0
+    },
+    "通知": {
+      "documents": 531,
+      "text_chars_total": 1494438,
+      "median": 1645,
+      "p90": 4781,
+      "min": 113,
+      "max": 118591,
+      "documents_with_closing_phrase": 166
+    }
+  },
+  "documents_annotated": 667,
+  "documents_with_units": 667,
+  "units_total": 21622
+}

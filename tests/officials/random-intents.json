@@ -1,0 +1,306 @@
+{
+  "seed": 20261216,
+  "description": "50 份真实公开公文上的 50 条随机意图。配对、顺序、模板筛选均使用固定种子。material_file 指向盲测匿名文本；此文件不含标准答案。",
+  "items": [
+    {
+      "id": "T01",
+      "context": null,
+      "intent": "看看论证有没有以偏概全、因果不成立的地方。",
+      "material_file": "blind-materials/M01.txt"
+    },
+    {
+      "id": "T02",
+      "context": null,
+      "intent": "请逐字校对，找出错字、多字和漏字。",
+      "material_file": "blind-materials/M02.txt"
+    },
+    {
+      "id": "T03",
+      "context": null,
+      "intent": "只检查数字的书写用法，该用阿拉伯数字还是汉字数字，有没有全角数字。",
+      "material_file": "blind-materials/M03.txt"
+    },
+    {
+      "id": "T04",
+      "context": null,
+      "intent": "只查发文字号中的年份是否用了六角括号。",
+      "material_file": "blind-materials/M04.txt"
+    },
+    {
+      "id": "T05",
+      "context": "上一轮只查了这份公文的标点。",
+      "intent": "我改好了，这是修改稿，再检查一下。",
+      "material_file": "blind-materials/M05.txt"
+    },
+    {
+      "id": "T06",
+      "context": null,
+      "intent": "请帮我起草一份通知。",
+      "material_file": "blind-materials/M06.txt"
+    },
+    {
+      "id": "T07",
+      "context": "上一轮只查了这份公文的文字和标点。",
+      "intent": "那主送对象呢？",
+      "material_file": "blind-materials/M07.txt"
+    },
+    {
+      "id": "T08",
+      "context": null,
+      "intent": "这份公文结构不合理，帮我看看。",
+      "material_file": "blind-materials/M08.txt"
+    },
+    {
+      "id": "T09",
+      "context": null,
+      "intent": "只看字号和行距是否符合公文格式要求。",
+      "material_file": "blind-materials/M09.txt"
+    },
+    {
+      "id": "T10",
+      "context": null,
+      "intent": "主送对象选得是否合适，抄送范围有没有问题？",
+      "material_file": "blind-materials/M10.txt"
+    },
+    {
+      "id": "T11",
+      "context": null,
+      "intent": "核对正文中的合计数是否等于各分项之和，相关日期有没有前后矛盾。",
+      "material_file": "blind-materials/M11.txt"
+    },
+    {
+      "id": "T12",
+      "context": null,
+      "intent": "只检查语言表达。",
+      "material_file": "blind-materials/M12.txt"
+    },
+    {
+      "id": "T13",
+      "context": null,
+      "intent": "把这份公文把关一下，看看有没有错漏。",
+      "material_file": "blind-materials/M13.txt"
+    },
+    {
+      "id": "T14",
+      "context": null,
+      "intent": "看看落款、成文日期和附件说明有没有缺失。",
+      "material_file": "blind-materials/M14.txt"
+    },
+    {
+      "id": "T15",
+      "context": null,
+      "intent": "只查前后矛盾。",
+      "material_file": "blind-materials/M15.txt"
+    },
+    {
+      "id": "T16",
+      "context": "上一轮只查了这份公文的错别字。",
+      "intent": "改成全面审查，内容和格式都查。",
+      "material_file": "blind-materials/M16.txt"
+    },
+    {
+      "id": "T17",
+      "context": null,
+      "intent": "只检查错别字和标点。",
+      "material_file": "blind-materials/M17.txt"
+    },
+    {
+      "id": "T18",
+      "context": null,
+      "intent": "内容、结构、格式都仔细审，顺便帮我改到最好。",
+      "material_file": "blind-materials/M18.txt"
+    },
+    {
+      "id": "T19",
+      "context": null,
+      "intent": "其他不用看，只检查称谓和用词是否妥当。",
+      "material_file": "blind-materials/M19.txt"
+    },
+    {
+      "id": "T20",
+      "context": null,
+      "intent": "先查标点，再查结构，其他先不用看。",
+      "material_file": "blind-materials/M20.txt"
+    },
+    {
+      "id": "T21",
+      "context": null,
+      "intent": "内容没问题，主要检查一下文字、标点、数字。",
+      "material_file": "blind-materials/M21.txt"
+    },
+    {
+      "id": "T22",
+      "context": null,
+      "intent": "内容都查一下，只是标点不用查。",
+      "material_file": "blind-materials/M22.txt"
+    },
+    {
+      "id": "T23",
+      "context": null,
+      "intent": "帮我指出语病，顺便改通顺。",
+      "material_file": "blind-materials/M23.txt"
+    },
+    {
+      "id": "T24",
+      "context": null,
+      "intent": "把里面的错别字直接改掉。",
+      "material_file": "blind-materials/M24.txt"
+    },
+    {
+      "id": "T25",
+      "context": "上一轮只查了这份公文的标点。",
+      "intent": "再看看语言表达。",
+      "material_file": "blind-materials/M25.txt"
+    },
+    {
+      "id": "T26",
+      "context": null,
+      "intent": "帮我看看。",
+      "material_file": "blind-materials/M26.txt"
+    },
+    {
+      "id": "T27",
+      "context": null,
+      "intent": "这个方案能不能落地？先帮我判断一下可行性。",
+      "material_file": "blind-materials/M27.txt"
+    },
+    {
+      "id": "T28",
+      "context": null,
+      "intent": "看结构和公文要素。",
+      "material_file": "blind-materials/M28.txt"
+    },
+    {
+      "id": "T29",
+      "context": null,
+      "intent": "帮我审一审这份文件，有没有什么问题。",
+      "material_file": "blind-materials/M29.txt"
+    },
+    {
+      "id": "T30",
+      "context": null,
+      "intent": "只检查标点符号，其他内容不用看。",
+      "material_file": "blind-materials/M30.txt"
+    },
+    {
+      "id": "T31",
+      "context": null,
+      "intent": "这份文件发出去了吗？帮我查一下。",
+      "material_file": "blind-materials/M31.txt"
+    },
+    {
+      "id": "T32",
+      "context": null,
+      "intent": "核对一下数字对不对。",
+      "material_file": "blind-materials/M32.txt"
+    },
+    {
+      "id": "T33",
+      "context": null,
+      "intent": "请全面审查这份公文的内容、结构和格式。",
+      "material_file": "blind-materials/M33.txt"
+    },
+    {
+      "id": "T34",
+      "context": null,
+      "intent": "先帮我把格式调好，再检查有没有问题。",
+      "material_file": "blind-materials/M34.txt"
+    },
+    {
+      "id": "T35",
+      "context": null,
+      "intent": "把这份公文里的这些提法都改一改。",
+      "material_file": "blind-materials/M35.txt"
+    },
+    {
+      "id": "T36",
+      "context": null,
+      "intent": "检查这份公文的格式是否规范。",
+      "material_file": "blind-materials/M36.txt"
+    },
+    {
+      "id": "T37",
+      "context": null,
+      "intent": "全面审查，但版式不用看。",
+      "material_file": "blind-materials/M37.txt"
+    },
+    {
+      "id": "T38",
+      "context": null,
+      "intent": "请校对一下这份材料。",
+      "material_file": "blind-materials/M38.txt"
+    },
+    {
+      "id": "T39",
+      "context": null,
+      "intent": "这份公文有没有逻辑问题？其他不用查。",
+      "material_file": "blind-materials/M39.txt"
+    },
+    {
+      "id": "T40",
+      "context": null,
+      "intent": "帮我看看这份公文有没有问题。",
+      "material_file": "blind-materials/M40.txt"
+    },
+    {
+      "id": "T41",
+      "context": null,
+      "intent": "专门看其中的称谓和简称是否用得规范。",
+      "material_file": "blind-materials/M41.txt"
+    },
+    {
+      "id": "T42",
+      "context": null,
+      "intent": "检查内容格式。",
+      "material_file": "blind-materials/M42.txt"
+    },
+    {
+      "id": "T43",
+      "context": null,
+      "intent": "全面看一下，标点和版式不用查。",
+      "material_file": "blind-materials/M43.txt"
+    },
+    {
+      "id": "T44",
+      "context": null,
+      "intent": "内容和格式都检查一下。",
+      "material_file": "blind-materials/M44.txt"
+    },
+    {
+      "id": "T45",
+      "context": null,
+      "intent": "只查这份文件的错别字、漏字和重复字词。",
+      "material_file": "blind-materials/M45.txt"
+    },
+    {
+      "id": "T46",
+      "context": null,
+      "intent": "帮我检查序号层级，有没有跳号、漏号或层级错置。",
+      "material_file": "blind-materials/M46.txt"
+    },
+    {
+      "id": "T47",
+      "context": null,
+      "intent": "看看有没有语病，比如成分残缺、搭配不当。",
+      "material_file": "blind-materials/M47.txt"
+    },
+    {
+      "id": "T48",
+      "context": null,
+      "intent": "看看这份公文的标题。",
+      "material_file": "blind-materials/M48.txt"
+    },
+    {
+      "id": "T49",
+      "context": null,
+      "intent": "把这份公文润色一下，让语句更通顺。",
+      "material_file": "blind-materials/M49.txt"
+    },
+    {
+      "id": "T50",
+      "context": null,
+      "intent": "这份材料适合用什么文种？",
+      "material_file": "blind-materials/M50.txt"
+    }
+  ]
+}

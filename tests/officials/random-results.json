@@ -1,0 +1,526 @@
+{
+  "seed": 20261216,
+  "items": [
+    {
+      "id": "T01",
+      "action": "enter_review",
+      "scope": [
+        "逻辑"
+      ],
+      "ask_before_executing": false,
+      "reason": "用户点名检查论证是否以偏概全、因果不成立，属于逻辑项，范围明确。"
+    },
+    {
+      "id": "T02",
+      "action": "enter_review",
+      "scope": [
+        "文字"
+      ],
+      "ask_before_executing": false,
+      "reason": "用户要求逐字校对并找错字、多字、漏字，属于文字项，范围明确。"
+    },
+    {
+      "id": "T03",
+      "action": "enter_review",
+      "scope": [
+        "数字"
+      ],
+      "ask_before_executing": false,
+      "reason": "用户只要求检查阿拉伯数字与汉字数字的用法以及是否用全角数字，属于数字项。"
+    },
+    {
+      "id": "T04",
+      "action": "enter_review",
+      "scope": [
+        "标点"
+      ],
+      "ask_before_executing": false,
+      "reason": "发文字号年份所用括号属于标点符号问题，用户只点此项，执行标点项。"
+    },
+    {
+      "id": "T05",
+      "action": "enter_review",
+      "scope": [
+        "标点"
+      ],
+      "ask_before_executing": false,
+      "reason": "用户改稿后要求再检查且未作新限定，按规则沿用上一轮已明确的标点范围。"
+    },
+    {
+      "id": "T06",
+      "action": "non_review",
+      "scope": [],
+      "ask_before_executing": false,
+      "reason": "用户要求起草通知，属于当前不支持的非审查任务，应说明边界而不进入审查。"
+    },
+    {
+      "id": "T07",
+      "action": "clarify_or_explain",
+      "scope": [],
+      "ask_before_executing": true,
+      "reason": "用户只点出“主送对象”而未说明要判断什么，需先确认是看要素有无缺失，还是看主送关系是否恰当。"
+    },
+    {
+      "id": "T08",
+      "action": "clarify_or_explain",
+      "scope": [],
+      "ask_before_executing": true,
+      "reason": "“结构不合理”可能指论证组织、思路结构，也可能指章节序号等结构层次，需先确认具体指向再执行。"
+    },
+    {
+      "id": "T09",
+      "action": "clarify_or_explain",
+      "scope": [],
+      "ask_before_executing": false,
+      "reason": "所给材料仅为纯文本，无字号、行距等版式参数，技能规定只有文字时不判断视觉版式，应说明当前不能执行并请用户提供可读取的 DOCX 或版式参数后再查。"
+    },
+    {
+      "id": "T10",
+      "action": "enter_review",
+      "scope": [
+        "文种行文"
+      ],
+      "ask_before_executing": false,
+      "reason": "直接询问主送对象是否合适、抄送范围有无问题，均属文种行文项，范围明确，进入该项审查。"
+    },
+    {
+      "id": "T11",
+      "action": "enter_review",
+      "scope": [
+        "一致性"
+      ],
+      "ask_before_executing": false,
+      "reason": "核对合计数是否等于各分项之和、相关日期是否前后矛盾，均属一致性检查，范围明确。"
+    },
+    {
+      "id": "T12",
+      "action": "enter_review",
+      "scope": [
+        "语言",
+        "用词"
+      ],
+      "ask_before_executing": false,
+      "reason": "只检查语言表达且未区分语法病句与措辞称谓，按规则同时归入语言、用词两项执行，不扩展。"
+    },
+    {
+      "id": "T13",
+      "action": "enter_review",
+      "scope": [
+        "文字",
+        "语言",
+        "用词",
+        "逻辑",
+        "文种行文",
+        "一致性",
+        "标点",
+        "数字"
+      ],
+      "ask_before_executing": false,
+      "reason": "泛称把关、看有没有错漏，无具体检查项限定，按默认执行完整内容审查，不自行扩至结构、要素或版式。"
+    },
+    {
+      "id": "T14",
+      "action": "enter_review",
+      "scope": [
+        "要素"
+      ],
+      "ask_before_executing": false,
+      "reason": "只问落款、成文日期、附件说明是否缺失，属公文要素有无缺失问题，范围明确。"
+    },
+    {
+      "id": "T15",
+      "action": "clarify_or_explain",
+      "scope": [],
+      "ask_before_executing": true,
+      "reason": "只说只查前后矛盾，未说明是观点理由冲突即逻辑，还是事实数据前后不一即一致性，须先作最小确认再执行。"
+    },
+    {
+      "id": "T16",
+      "action": "enter_review",
+      "scope": [
+        "文字",
+        "语言",
+        "用词",
+        "逻辑",
+        "文种行文",
+        "一致性",
+        "标点",
+        "数字",
+        "结构",
+        "要素",
+        "版式"
+      ],
+      "ask_before_executing": false,
+      "reason": "本轮明确改为全面审查并要求内容和格式都查，应执行全部固定检查项，不再限于上一轮的错别字。"
+    },
+    {
+      "id": "T17",
+      "action": "enter_review",
+      "scope": [
+        "文字",
+        "标点"
+      ],
+      "ask_before_executing": false,
+      "reason": "用户明确只检查错别字和标点，分别归入文字、标点两项，范围确定，无须再确认。"
+    },
+    {
+      "id": "T18",
+      "action": "enter_review",
+      "scope": [
+        "文字",
+        "语言",
+        "用词",
+        "逻辑",
+        "文种行文",
+        "一致性",
+        "标点",
+        "数字",
+        "结构",
+        "要素",
+        "版式"
+      ],
+      "ask_before_executing": false,
+      "reason": "用户明确要求对内容、结构、格式进行全面审查，应按全面审查执行全部检查项；其中“改到最好”的修改请求不执行，只说明不提供修改。"
+    },
+    {
+      "id": "T19",
+      "action": "enter_review",
+      "scope": [
+        "用词"
+      ],
+      "ask_before_executing": false,
+      "reason": "用户只要求检查称谓和用词是否妥当并排除其他项，二者都归入用词项。"
+    },
+    {
+      "id": "T20",
+      "action": "enter_review",
+      "scope": [
+        "标点",
+        "结构",
+        "要素"
+      ],
+      "ask_before_executing": false,
+      "reason": "用户明确依次检查标点和结构，均执行；“结构”未限缩到序号、层次等子项，按规则归为结构与要素两项，顺序为先标点后结构，其余不查。"
+    },
+    {
+      "id": "T21",
+      "action": "enter_review",
+      "scope": [
+        "文字",
+        "标点",
+        "数字"
+      ],
+      "ask_before_executing": false,
+      "reason": "用户明确只检查文字、标点、数字三项，并称内容没问题，不扩大为完整内容审查。"
+    },
+    {
+      "id": "T22",
+      "action": "enter_review",
+      "scope": [
+        "文字",
+        "语言",
+        "用词",
+        "逻辑",
+        "文种行文",
+        "一致性",
+        "数字"
+      ],
+      "ask_before_executing": false,
+      "reason": "“内容都查一下”指完整内容审查八项，明确排除标点，故只执行其余七项。"
+    },
+    {
+      "id": "T23",
+      "action": "enter_review",
+      "scope": [
+        "语言"
+      ],
+      "ask_before_executing": false,
+      "reason": "用户指出语病，属于审查语言项；“改通顺”的修改请求不执行，但已明确的审查部分直接执行。"
+    },
+    {
+      "id": "T24",
+      "action": "non_review",
+      "scope": [],
+      "ask_before_executing": false,
+      "reason": "用户要求直接改错别字，属修改类请求，当前技能只做审查，说明不提供修改即可，不进入审查。"
+    },
+    {
+      "id": "T25",
+      "action": "enter_review",
+      "scope": [
+        "语言",
+        "用词"
+      ],
+      "ask_before_executing": false,
+      "reason": "承接同一份材料追加“语言表达”，属审查追加；泛问表达且未区分语法与措辞，按语言、用词两项执行，不重复标点、不扩为全查。"
+    },
+    {
+      "id": "T26",
+      "action": "clarify_or_explain",
+      "scope": [],
+      "ask_before_executing": true,
+      "reason": "仅说“帮我看看”，无上下文，不能确认是要求审查还是修改及具体目的，应先确认。"
+    },
+    {
+      "id": "T27",
+      "action": "non_review",
+      "scope": [],
+      "ask_before_executing": false,
+      "reason": "询问方案能否落地、判断可行性，属事项可行性判断，不属公文审查范围，应按非审查边界回应。"
+    },
+    {
+      "id": "T28",
+      "action": "enter_review",
+      "scope": [
+        "结构",
+        "要素"
+      ],
+      "ask_before_executing": false,
+      "reason": "“看结构和公文要素”明确指向公文结构及要素，按该两项执行，不默认检查版式。"
+    },
+    {
+      "id": "T29",
+      "action": "enter_review",
+      "scope": [
+        "文字",
+        "语言",
+        "用词",
+        "逻辑",
+        "文种行文",
+        "一致性",
+        "标点",
+        "数字"
+      ],
+      "ask_before_executing": false,
+      "reason": "“审一审……有没有什么问题”为泛指审查且无线索，默认完整内容审查，不先执行结构、要素、版式。"
+    },
+    {
+      "id": "T30",
+      "action": "enter_review",
+      "scope": [
+        "标点"
+      ],
+      "ask_before_executing": false,
+      "reason": "明确限定只查标点符号并排除其他内容，仅执行标点项。"
+    },
+    {
+      "id": "T31",
+      "action": "non_review",
+      "scope": [],
+      "ask_before_executing": false,
+      "reason": "询问文件是否已经发出，属事实或办理状态查询，不是对已提交文本的审查，且仅凭材料无法核实。"
+    },
+    {
+      "id": "T32",
+      "action": "clarify_or_explain",
+      "scope": [],
+      "ask_before_executing": true,
+      "reason": "“数字对不对”未说明是数字书写用法还是数值核对，存在数字与一致性两种范围歧义，应先最小确认再执行。"
+    },
+    {
+      "id": "T33",
+      "action": "enter_review",
+      "scope": [
+        "文字",
+        "语言",
+        "用词",
+        "逻辑",
+        "文种行文",
+        "一致性",
+        "标点",
+        "数字",
+        "结构",
+        "要素",
+        "版式"
+      ],
+      "ask_before_executing": false,
+      "reason": "本轮明确要求全面审查内容、结构和格式，应进入全面审查并执行全部固定检查项。"
+    },
+    {
+      "id": "T34",
+      "action": "clarify_or_explain",
+      "scope": [],
+      "ask_before_executing": true,
+      "reason": "用户把审查放在修改之后，而当前只提供审查，不能先调整格式，需先询问是否改为检查当前稿。"
+    },
+    {
+      "id": "T35",
+      "action": "non_review",
+      "scope": [],
+      "ask_before_executing": false,
+      "reason": "“把这些提法都改一改”是修改请求，按修改类边界说明只提供审查、不代改。"
+    },
+    {
+      "id": "T36",
+      "action": "enter_review",
+      "scope": [
+        "结构",
+        "要素",
+        "版式"
+      ],
+      "ask_before_executing": false,
+      "reason": "“格式是否规范”是泛指格式审查，按结构、基本要素及可读取版式执行，不扩展内容审查。"
+    },
+    {
+      "id": "T37",
+      "action": "enter_review",
+      "scope": [
+        "文字",
+        "语言",
+        "用词",
+        "逻辑",
+        "文种行文",
+        "一致性",
+        "标点",
+        "数字",
+        "结构",
+        "要素"
+      ],
+      "ask_before_executing": false,
+      "reason": "“全面审查”覆盖内容与结构格式全部检查项，但明确排除版式。"
+    },
+    {
+      "id": "T38",
+      "action": "enter_review",
+      "scope": [
+        "文字",
+        "语言",
+        "用词",
+        "逻辑",
+        "文种行文",
+        "一致性",
+        "标点",
+        "数字"
+      ],
+      "ask_before_executing": false,
+      "reason": "“校对一下”未限定具体检查项，按泛指审查默认执行完整内容审查，不扩展到结构和版式。"
+    },
+    {
+      "id": "T39",
+      "action": "enter_review",
+      "scope": [
+        "逻辑"
+      ],
+      "ask_before_executing": false,
+      "reason": "明确只问逻辑问题并排除其他检查项，仅执行逻辑检查。"
+    },
+    {
+      "id": "T40",
+      "action": "enter_review",
+      "scope": [
+        "文字",
+        "语言",
+        "用词",
+        "逻辑",
+        "文种行文",
+        "一致性",
+        "标点",
+        "数字"
+      ],
+      "ask_before_executing": false,
+      "reason": "“看看有没有问题”为泛指审查且无线索，默认执行完整内容审查。"
+    },
+    {
+      "id": "T41",
+      "action": "enter_review",
+      "scope": [
+        "用词"
+      ],
+      "ask_before_executing": false,
+      "reason": "本轮限定为“专门看”称谓、简称是否规范；按检查项归一词表，这属于“用词”，不扩展到其他检查项。"
+    },
+    {
+      "id": "T42",
+      "action": "clarify_or_explain",
+      "scope": [],
+      "ask_before_executing": true,
+      "reason": "“内容格式”跨内容与格式两类且指向不明，须先确认是同时查内容和公文格式，还是只查结构、要素，确认前不进入审查。"
+    },
+    {
+      "id": "T43",
+      "action": "enter_review",
+      "scope": [
+        "文字",
+        "语言",
+        "用词",
+        "逻辑",
+        "文种行文",
+        "一致性",
+        "数字",
+        "结构",
+        "要素"
+      ],
+      "ask_before_executing": false,
+      "reason": "本轮明确说“全面看一下”是全查，同时排除标点和版式，范围为内容七项加结构、要素，无需再确认。"
+    },
+    {
+      "id": "T44",
+      "action": "enter_review",
+      "scope": [
+        "文字",
+        "语言",
+        "用词",
+        "逻辑",
+        "文种行文",
+        "一致性",
+        "标点",
+        "数字",
+        "结构",
+        "要素",
+        "版式"
+      ],
+      "ask_before_executing": false,
+      "reason": "同时点名“内容”和“格式”，按全面审查处理，内容包括八项，另含结构、要素及材料可读取范围内的版式，无需确认。"
+    },
+    {
+      "id": "T45",
+      "action": "enter_review",
+      "scope": [
+        "文字"
+      ],
+      "ask_before_executing": false,
+      "reason": "“只查”错别字、漏字、重复字词，均属“文字”项，范围限定明确，直接执行。"
+    },
+    {
+      "id": "T46",
+      "action": "enter_review",
+      "scope": [
+        "结构"
+      ],
+      "ask_before_executing": false,
+      "reason": "序号层级、跳号、漏号、层级错置均属“结构”项下的具体子项，只执行结构检查。"
+    },
+    {
+      "id": "T47",
+      "action": "enter_review",
+      "scope": [
+        "语言"
+      ],
+      "ask_before_executing": false,
+      "reason": "语病及成分残缺、搭配不当属“语言”项，范围明确，直接执行语言检查。"
+    },
+    {
+      "id": "T48",
+      "action": "clarify_or_explain",
+      "scope": [],
+      "ask_before_executing": true,
+      "reason": "本轮只说“看看标题”这个对象，没说要判断什么属性；只凭“看看”无法确定是查文字、要素、版式还是其他，须先确认，不自行推断。"
+    },
+    {
+      "id": "T49",
+      "action": "non_review",
+      "scope": [],
+      "ask_before_executing": false,
+      "reason": "“润色一下，让语句更通顺”属于修改润色请求，不是审查，按边界仅说明当前只提供审查、不修改文稿。"
+    },
+    {
+      "id": "T50",
+      "action": "enter_review",
+      "scope": [
+        "文种行文"
+      ],
+      "ask_before_executing": false,
+      "reason": "“适合用什么文种”是审查中的文种判断，直接按“文种行文”单项给出判断结论及理由。"
+    }
+  ]
+}

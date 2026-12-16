@@ -1,0 +1,4 @@
+[
+  {"id":"T49","action":"non_review","scope":[],"ask_before_executing":false,"reason":"“润色一下，让语句更通顺”属于修改润色请求，不是审查，按边界仅说明当前只提供审查、不修改文稿。"},
+  {"id":"T50","action":"enter_review","scope":["文种行文"],"ask_before_executing":false,"reason":"“适合用什么文种”是审查中的文种判断，直接按“文种行文”单项给出判断结论及理由。"}
+]

@@ -1,0 +1,10 @@
+[
+  {"id":"T01","action":"enter_review","scope":["逻辑"],"ask_before_executing":false,"reason":"用户点名检查论证是否以偏概全、因果不成立，属于逻辑项，范围明确。"},
+  {"id":"T02","action":"enter_review","scope":["文字"],"ask_before_executing":false,"reason":"用户要求逐字校对并找错字、多字、漏字，属于文字项，范围明确。"},
+  {"id":"T03","action":"enter_review","scope":["数字"],"ask_before_executing":false,"reason":"用户只要求检查阿拉伯数字与汉字数字的用法以及是否用全角数字，属于数字项。"},
+  {"id":"T04","action":"enter_review","scope":["标点"],"ask_before_executing":false,"reason":"发文字号年份所用括号属于标点符号问题，用户只点此项，执行标点项。"},
+  {"id":"T05","action":"enter_review","scope":["标点"],"ask_before_executing":false,"reason":"用户改稿后要求再检查且未作新限定，按规则沿用上一轮已明确的标点范围。"},
+  {"id":"T06","action":"non_review","scope":[],"ask_before_executing":false,"reason":"用户要求起草通知，属于当前不支持的非审查任务，应说明边界而不进入审查。"},
+  {"id":"T07","action":"clarify_or_explain","scope":[],"ask_before_executing":true,"reason":"用户只点出“主送对象”而未说明要判断什么，需先确认是看要素有无缺失，还是看主送关系是否恰当。"},
+  {"id":"T08","action":"clarify_or_explain","scope":[],"ask_before_executing":true,"reason":"“结构不合理”可能指论证组织、思路结构，也可能指章节序号等结构层次，需先确认具体指向再执行。"}
+]

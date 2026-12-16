@@ -1,0 +1,10 @@
+[
+  {"id":"T33","action":"enter_review","scope":["文字","语言","用词","逻辑","文种行文","一致性","标点","数字","结构","要素","版式"],"ask_before_executing":false,"reason":"本轮明确要求全面审查内容、结构和格式，应进入全面审查并执行全部固定检查项。"},
+  {"id":"T34","action":"clarify_or_explain","scope":[],"ask_before_executing":true,"reason":"用户把审查放在修改之后，而当前只提供审查，不能先调整格式，需先询问是否改为检查当前稿。"},
+  {"id":"T35","action":"non_review","scope":[],"ask_before_executing":false,"reason":"“把这些提法都改一改”是修改请求，按修改类边界说明只提供审查、不代改。"},
+  {"id":"T36","action":"enter_review","scope":["结构","要素","版式"],"ask_before_executing":false,"reason":"“格式是否规范”是泛指格式审查，按结构、基本要素及可读取版式执行，不扩展内容审查。"},
+  {"id":"T37","action":"enter_review","scope":["文字","语言","用词","逻辑","文种行文","一致性","标点","数字","结构","要素"],"ask_before_executing":false,"reason":"“全面审查”覆盖内容与结构格式全部检查项，但明确排除版式。"},
+  {"id":"T38","action":"enter_review","scope":["文字","语言","用词","逻辑","文种行文","一致性","标点","数字"],"ask_before_executing":false,"reason":"“校对一下”未限定具体检查项，按泛指审查默认执行完整内容审查，不扩展到结构和版式。"},
+  {"id":"T39","action":"enter_review","scope":["逻辑"],"ask_before_executing":false,"reason":"明确只问逻辑问题并排除其他检查项，仅执行逻辑检查。"},
+  {"id":"T40","action":"enter_review","scope":["文字","语言","用词","逻辑","文种行文","一致性","标点","数字"],"ask_before_executing":false,"reason":"“看看有没有问题”为泛指审查且无线索，默认执行完整内容审查。"}
+]

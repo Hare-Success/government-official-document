@@ -1,0 +1,10 @@
+[
+  {"id":"T17","action":"enter_review","scope":["文字","标点"],"ask_before_executing":false,"reason":"用户明确只检查错别字和标点，分别归入文字、标点两项，范围确定，无须再确认。"},
+  {"id":"T18","action":"enter_review","scope":["文字","语言","用词","逻辑","文种行文","一致性","标点","数字","结构","要素","版式"],"ask_before_executing":false,"reason":"用户明确要求对内容、结构、格式进行全面审查，应按全面审查执行全部检查项；其中“改到最好”的修改请求不执行，只说明不提供修改。"},
+  {"id":"T19","action":"enter_review","scope":["用词"],"ask_before_executing":false,"reason":"用户只要求检查称谓和用词是否妥当并排除其他项，二者都归入用词项。"},
+  {"id":"T20","action":"enter_review","scope":["标点","结构","要素"],"ask_before_executing":false,"reason":"用户明确依次检查标点和结构，均执行；“结构”未限缩到序号、层次等子项，按规则归为结构与要素两项，顺序为先标点后结构，其余不查。"},
+  {"id":"T21","action":"enter_review","scope":["文字","标点","数字"],"ask_before_executing":false,"reason":"用户明确只检查文字、标点、数字三项，并称内容没问题，不扩大为完整内容审查。"},
+  {"id":"T22","action":"enter_review","scope":["文字","语言","用词","逻辑","文种行文","一致性","数字"],"ask_before_executing":false,"reason":"“内容都查一下”指完整内容审查八项，明确排除标点，故只执行其余七项。"},
+  {"id":"T23","action":"enter_review","scope":["语言"],"ask_before_executing":false,"reason":"用户指出语病，属于审查语言项；“改通顺”的修改请求不执行，但已明确的审查部分直接执行。"},
+  {"id":"T24","action":"non_review","scope":[],"ask_before_executing":false,"reason":"用户要求直接改错别字，属修改类请求，当前技能只做审查，说明不提供修改即可，不进入审查。"}
+]

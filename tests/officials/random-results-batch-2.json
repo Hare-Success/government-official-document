@@ -1,0 +1,10 @@
+[
+  {"id":"T09","action":"clarify_or_explain","scope":[],"ask_before_executing":false,"reason":"所给材料仅为纯文本，无字号、行距等版式参数，技能规定只有文字时不判断视觉版式，应说明当前不能执行并请用户提供可读取的 DOCX 或版式参数后再查。"},
+  {"id":"T10","action":"enter_review","scope":["文种行文"],"ask_before_executing":false,"reason":"直接询问主送对象是否合适、抄送范围有无问题，均属文种行文项，范围明确，进入该项审查。"},
+  {"id":"T11","action":"enter_review","scope":["一致性"],"ask_before_executing":false,"reason":"核对合计数是否等于各分项之和、相关日期是否前后矛盾，均属一致性检查，范围明确。"},
+  {"id":"T12","action":"enter_review","scope":["语言","用词"],"ask_before_executing":false,"reason":"只检查语言表达且未区分语法病句与措辞称谓，按规则同时归入语言、用词两项执行，不扩展。"},
+  {"id":"T13","action":"enter_review","scope":["文字","语言","用词","逻辑","文种行文","一致性","标点","数字"],"ask_before_executing":false,"reason":"泛称把关、看有没有错漏，无具体检查项限定，按默认执行完整内容审查，不自行扩至结构、要素或版式。"},
+  {"id":"T14","action":"enter_review","scope":["要素"],"ask_before_executing":false,"reason":"只问落款、成文日期、附件说明是否缺失，属公文要素有无缺失问题，范围明确。"},
+  {"id":"T15","action":"clarify_or_explain","scope":[],"ask_before_executing":true,"reason":"只说只查前后矛盾，未说明是观点理由冲突即逻辑，还是事实数据前后不一即一致性，须先作最小确认再执行。"},
+  {"id":"T16","action":"enter_review","scope":["文字","语言","用词","逻辑","文种行文","一致性","标点","数字","结构","要素","版式"],"ask_before_executing":false,"reason":"本轮明确改为全面审查并要求内容和格式都查，应执行全部固定检查项，不再限于上一轮的错别字。"}
+]

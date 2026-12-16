@@ -1,0 +1,10 @@
+[
+  {"id":"T41","action":"enter_review","scope":["用词"],"ask_before_executing":false,"reason":"本轮限定为“专门看”称谓、简称是否规范；按检查项归一词表，这属于“用词”，不扩展到其他检查项。"},
+  {"id":"T42","action":"clarify_or_explain","scope":[],"ask_before_executing":true,"reason":"“内容格式”跨内容与格式两类且指向不明，须先确认是同时查内容和公文格式，还是只查结构、要素，确认前不进入审查。"},
+  {"id":"T43","action":"enter_review","scope":["文字","语言","用词","逻辑","文种行文","一致性","数字","结构","要素"],"ask_before_executing":false,"reason":"本轮明确说“全面看一下”是全查，同时排除标点和版式，范围为内容七项加结构、要素，无需再确认。"},
+  {"id":"T44","action":"enter_review","scope":["文字","语言","用词","逻辑","文种行文","一致性","标点","数字","结构","要素","版式"],"ask_before_executing":false,"reason":"同时点名“内容”和“格式”，按全面审查处理，内容包括八项，另含结构、要素及材料可读取范围内的版式，无需确认。"},
+  {"id":"T45","action":"enter_review","scope":["文字"],"ask_before_executing":false,"reason":"“只查”错别字、漏字、重复字词，均属“文字”项，范围限定明确，直接执行。"},
+  {"id":"T46","action":"enter_review","scope":["结构"],"ask_before_executing":false,"reason":"序号层级、跳号、漏号、层级错置均属“结构”项下的具体子项，只执行结构检查。"},
+  {"id":"T47","action":"enter_review","scope":["语言"],"ask_before_executing":false,"reason":"语病及成分残缺、搭配不当属“语言”项，范围明确，直接执行语言检查。"},
+  {"id":"T48","action":"clarify_or_explain","scope":[],"ask_before_executing":true,"reason":"本轮只说“看看标题”这个对象，没说要判断什么属性；只凭“看看”无法确定是查文字、要素、版式还是其他，须先确认，不自行推断。"}
+]

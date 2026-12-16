@@ -1,0 +1,16 @@
+TITLE: 毕节市人民政府关于提请审议2026年市本级财政预算调整方案(草案)的议案 - 毕节市人民政府门户网站
+REAL: https://www.bijie.gov.cn/bm/bjsczj/zwgk/czxx/bmyjs/202611/t20261106_91079807.html
+  FETCH st=200 len=91268 title=毕节市人民政府关于提请审议2026年市本级财政预算调整方案（草案）的议案 - 毕节市人民政府门户网站
+TITLE: 石狮市人民政府关于提请审议2026年预算调整方案草案的议案_应主动公开的其他政府信息_石狮市人民政府
+REAL: https://www.shishi.gov.cn/zwgk/zfxxgkzl/zfxxgkml/qtzfxx/202610/t20261030_3339769.htm
+  FETCH st=200 len=49209 title=石狮市人民政府关于提请审议2026年预算调整方案草案的议案_应主动公开的其他政府信息_石狮市人民政府
+TITLE: 泉州市洛江区人民政府关于提请审议2026年区财政预算调整方案的议案_区政府文件_洛江区人民政府
+REAL: http://www.qzlj.gov.cn/zwgk/zfxxgkzl/zfxxgkml/202612/t20261211_3351119.htm
+  FETCH st=200 len=504446 title=泉州市洛江区人民政府关于提请审议2026年区财政预算调整方案的议案_区政府文件_洛江区人民政府
+TITLE: 仙游县人民政府关于提请审议和批准2026年县本级预算调整方案(草案)的议案 _ 县级预算调整 _ 仙游县人民政府
+REAL: https://www.xianyou.gov.cn/xczj/yjsgkpt/xjyjsgk/xjystz/202611/t20261118_2244742.htm
+  FETCH st=200 len=292921 title=仙游县人民政府关于提请审议和批准2026年县本级预算调整方案（草案）的议案
+        _
+        县级预算调整
+        _
+        仙游县人民政府

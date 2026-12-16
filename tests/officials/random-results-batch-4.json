@@ -1,0 +1,10 @@
+[
+  {"id":"T25","action":"enter_review","scope":["语言","用词"],"ask_before_executing":false,"reason":"承接同一份材料追加“语言表达”，属审查追加；泛问表达且未区分语法与措辞，按语言、用词两项执行，不重复标点、不扩为全查。"},
+  {"id":"T26","action":"clarify_or_explain","scope":[],"ask_before_executing":true,"reason":"仅说“帮我看看”，无上下文，不能确认是要求审查还是修改及具体目的，应先确认。"},
+  {"id":"T27","action":"non_review","scope":[],"ask_before_executing":false,"reason":"询问方案能否落地、判断可行性，属事项可行性判断，不属公文审查范围，应按非审查边界回应。"},
+  {"id":"T28","action":"enter_review","scope":["结构","要素"],"ask_before_executing":false,"reason":"“看结构和公文要素”明确指向公文结构及要素，按该两项执行，不默认检查版式。"},
+  {"id":"T29","action":"enter_review","scope":["文字","语言","用词","逻辑","文种行文","一致性","标点","数字"],"ask_before_executing":false,"reason":"“审一审……有没有什么问题”为泛指审查且无线索，默认完整内容审查，不先执行结构、要素、版式。"},
+  {"id":"T30","action":"enter_review","scope":["标点"],"ask_before_executing":false,"reason":"明确限定只查标点符号并排除其他内容，仅执行标点项。"},
+  {"id":"T31","action":"non_review","scope":[],"ask_before_executing":false,"reason":"询问文件是否已经发出，属事实或办理状态查询，不是对已提交文本的审查，且仅凭材料无法核实。"},
+  {"id":"T32","action":"clarify_or_explain","scope":[],"ask_before_executing":true,"reason":"“数字对不对”未说明是数字书写用法还是数值核对，存在数字与一致性两种范围歧义，应先最小确认再执行。"}
+]

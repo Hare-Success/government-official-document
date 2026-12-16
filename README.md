@@ -10,6 +10,7 @@
 - **结构与格式审查**：检查标题、结构层次、公文要素、附件、署名日期，以及实际可读取的 Word 页面、字体、段落、页码和版记。
 - **统一审查输出**：按固定结构输出审查范围、问题表、阻断性标记和汇总，区分明确错误、优化建议、待用户确认，样例见 `references/review-output-examples.md`。
 - **数据辅助核对**：读取 Excel／CSV，形成可追溯的核对依据，不虚构数据或结论。
+- **审查意图归一**：把用户的口语说法、单项或复合诉求归到既有检查项，区分单查、排除、追加、全面审查和需要确认的歧义，见 `references/intent-routing.md`。
 
 ## 支持的文种
 
@@ -23,6 +24,7 @@ government-official-document/
 ├── references/
 │   ├── common-standard.md                # 通用公文要求
 │   ├── document-types.md                 # 15 类文种索引
+│   ├── intent-routing.md                 # 审查意图识别、检查项词例与范围限定
 │   ├── review-workflow.md                # 审查范围、判定、阻断性标记、输出和交叉提示
 │   ├── review-content.md                 # 内容类检查清单
 │   ├── review-structure-format.md        # 结构、要素与版式检查清单
@@ -32,19 +34,75 @@ government-official-document/
 │   ├── punctuation-standard.md           # 标点符号检查规则
 │   ├── numeral-standard.md               # 数字用法检查规则
 │   └── types/                            # 各文种专属规则
+└── tests/
+    ├── intent-routing-cases.md           # 意图路由回归用例与核对方法
+    └── intent-routing-test-report.md     # 盲测经过、结果与范围限制
 ```
 
-## 安装
+## 安装与使用
 
-将项目文件复制到当前使用的平台的 Skills 目录，并确保目录名与 `SKILL.md` 中的名称一致：
+这个项目是一组规则文档，不是要启动的程序。可以**下载后直接交给 AI 阅读**，也可以**安装为平台的 Skill**。前者适合试用或临时使用，后者适合在同一个平台反复使用。
+
+### 方式一：下载后直接交给 AI（无需安装）
+
+1. 在 [GitHub 项目页](https://github.com/Hare-Success/government-official-document) 选择 **Code → Download ZIP**，或执行 `git clone https://github.com/Hare-Success/government-official-document.git`，解压到 AI 能读取的位置。
+2. 把要审查的公文和这个项目文件夹一起交给 AI。如果使用的产品不支持选择文件夹，就上传 `SKILL.md` 及 `references/` 中的文件；只提供入口文件而不提供被引用的规则文件，会影响需要这些规则的检查。只做公文审查不需要 `tests/`。
+3. 明确告诉 AI 按这套规则工作，例如：
+
+   ```text
+   先阅读这个文件夹里的 SKILL.md，按其中规则和它引用的文件审查我附上的通知。只查错别字和标点，其他不查。
+   ```
+
+直接交给 AI 时，项目只是本轮对话里的参考资料，并未登记到平台的技能列表。只有当所用产品能让模型访问这些文件，并且你明确要求它阅读、按规则执行时，它才会按项目规则审查。**每次新会话通常都要重新提供项目或路径**，也不能依靠 `description` 被平台自动召回。建议提供完整文件夹，而不是只粘贴 `SKILL.md` 的正文。
+
+### 方式二：安装为平台 Skill
+
+把项目放到平台会扫描的 Skills 目录，使目录内的 `SKILL.md` 可以直接找到。仍建议保持项目目录名为 `government-official-document`，与入口中的 `name` 一致：
 
 ```text
-<skills-root>/government-official-document/
+government-official-document/
 ├── SKILL.md
-└── references/
+├── references/
+├── tests/             # 可选：人工回归用例，不一定加载
+└── README.md
 ```
 
-安装后重新开启会话或重新加载 Skill。实际安装位置以当前环境的 Skills 配置为准。
+以 **DeepSeek Harness（DSH）** 为例，可以装在用户级，也可以只对某个项目生效：
+
+| 生效范围 | 可用的目录（任选其一） |
+| --- | --- |
+| 用户级：该用户的其他项目也可发现 | `~/.agents/skills/government-official-document/` 或 `~/.dsh/skills/government-official-document/` |
+| 项目级：仅在该项目根目录工作时发现 | `<项目根目录>/.agents/skills/government-official-document/` 或 `<项目根目录>/.dsh/skills/government-official-document/` |
+
+Windows 中 `~` 对应用户目录（如 `%USERPROFILE%`）。例如在 PowerShell 中直接克隆：
+
+```powershell
+git clone https://github.com/Hare-Success/government-official-document.git "$HOME\.agents\skills\government-official-document"
+```
+
+也可以用 Download ZIP，解压后把包含 `SKILL.md` 的那一层文件夹放到上述目录。注意不要多套一层文件夹，否则平台可能找不到入口文件。安装后新开一个会话，直接用自然语言提出审查要求即可；同一会话中如果技能列表没有更新，可重新加载或新开会话。**其他 AI 平台**的 Skills 目录不同，按其官方说明放入对应目录即可，不要把 DSH 的路径直接当成所有平台的通用路径。
+
+### 方式三：让能操作文件的 AI 协助安装
+
+把 GitHub 地址或解压后的项目路径交给一个能写文件、执行命令的 AI，例如：
+
+```text
+请把 https://github.com/Hare-Success/government-official-document 安装为当前 AI 使用的 Skill。
+先确认当前平台的技能目录和发现规则，再把完整项目放到正确位置，确认入口文件能够被发现；
+安装后告诉我如何在新会话中调用。不要只把规则内容保存在本次对话里。
+```
+
+这种方式最终仍是方式二的安装，只是由 AI 去定位目录和复制文件。它要求 AI 有相应的文件系统权限，并能查证所在平台的安装规则；只有网页聊天能力、不能写入本地或远端技能目录的 AI，无法完成“安装”，最多只能在当前会话按方式一读取项目。
+
+### 怎么选
+
+| 方式 | 适合场景 | 新会话是否还要重新提供项目 | 是否登记为平台可发现的技能 |
+| --- | --- | --- | --- |
+| 下载后直接交给 AI | 试用、偶尔使用或换用不同 AI | 通常需要 | 否；在本轮明确要求它按 `SKILL.md` 工作 |
+| 手动安装到 Skills 目录 | 在固定平台长期使用 | 不需要，只要该技能仍在已安装列表中 | 是；是否被调用仍由模型结合描述和用户请求判断 |
+| 让 AI 协助安装 | 不熟悉平台目录，但所用 AI 能读写文件 | 不需要 | 取决于最终是否安装到正确位置 |
+
+回归用例用于验证路由，不属于公文审查的必需文件。放在普通工作目录里不等于正式安装；只有放到平台会发现的技能目录，才可能在后续会话中按 `SKILL.md` 的触发描述自动调用。
 
 ## 使用示例
 
@@ -60,7 +118,19 @@ government-official-document/
 
 宽泛的内容审查默认执行完整内容类检查，点名单项时只查该项。单独完成一类审查后可提示是否继续另一类，但不自动扩展；用户明确限定只查某项或已经完成第二类检查时，不循环提示。用户列出多个检查项时，逐项全部检查；审查范围不明确或“检查内容格式”等表述存在歧义时，先确认再执行。
 
+审查前先按 `references/intent-routing.md` 归一用户的实际诉求；词例和范围限定以该文件为准，审查规则和输出格式不变。`tests/intent-routing-cases.md` 是人工回归核对材料，不随审查任务加载。
+
 起草公文、修改文稿、批注、修订、按模板写作或套用内置模板的请求，当前阶段不由本 Skill 承担。
+
+## 真实公文随机意图测试
+
+`tests/officials/` 另存一轮真实公文测试：50 份来自官方公开网页的纯文本，覆盖 15 个法定文种；用固定种子抽取并匿名配对 50 条随机意图，交由独立代理盲测路由。当前记录为 **49/50 按动作、先确认及检查项集合一致**；唯一偏差是对只有纯文本的公文提出字号、行距检查，代理说明材料限制而未执行。详见 [测试报告](tests/officials/random-intent-test-report.md)、[来源表](tests/officials/sources.csv)、[随机意图](tests/officials/random-intents.json)。该测试不验证文书内容审查准确性、视觉版式、自动触发或 DOCX 能力；网页正文也不是原版式签发件。
+
+## 公开公文语料（离线分析）
+
+项目另附 [2026 年公开公文语料库](corpus/README.md)：**667 篇**真实官方公开文本，覆盖 **15 种文种**（主集 600 篇 + 稀缺文种与国务院令等补充 67 篇，已去重并保留来源、原始页面、正文和日期依据）。该目录是实证分析资料，**不随审查任务默认加载，也不是标准答案或新的判定规则**。
+
+已生成逐篇标注、句式与词语统计，以及 [15 张文种语言用法卡](corpus/analysis/usage-cards.md)。这些内容只能用于用户要求比较公文常见措辞、语体或表达建议时的按需参考；不得以语料出现频次判定对错，也不得用少数样本冒充通用规范。本轮仅完成采集与离线提炼，尚未将用法卡接入审查执行流程。
 
 ## 审查流程
 
@@ -75,14 +145,17 @@ flowchart TD
     A["用户请求：审查 / 文种判断 / 修改 / 批注或修订"] --> B{"属于本 Skill 范围？"}
     B -->|"否：起草 / 套模板 / 非公文"| B1["说明当前阶段不支持，或按审查边界处理"]
     B -->|"是"| C["加载 SKILL.md<br/>工作原则 + 加载规则"]
-    C --> D["只做审查<br/>列问题、建议、理由"]
+    C --> C0["按 intent-routing.md<br/>归一审查动作、对象、检查项和限定"]
+    C0 --> E0{"能否确认要审查、<br/>以及审查对象？"}
+    E0 -->|"不能：例如只发材料说“帮我看看”"| E5
+    E0 -->|"能"| D["仅执行审查<br/>不修改、不起草"]
     D --> E
     E{"范围路由：按顺序判断，先命中先采用"}
     E -->|"① 限定具体检查项"| E1["只执行点名的检查项<br/>不扩展为完整内容审查<br/>只问文种 / 行文关系的，只执行文种行文项"]
     E -->|"② 明确点名类别"| E3["按点名类别执行<br/>内容类 / 结构要素类 / 版式类"]
     E -->|"③ 明确说全面审查"| E4["内容审查 + 结构与格式审查<br/>先内容，后结构与格式"]
     E -->|"④ 范围存在明显歧义"| E5["只提最小确认问题<br/>确认后再执行"]
-    E -->|"以上均未命中"| E6["默认：内容审查"]
+    E -->|"以上均未命中且确认是审查"| E6["默认：内容审查"]
     E1 --> F["进入对应一级分类"]
     E3 --> F
     E4 --> F
@@ -124,11 +197,11 @@ flowchart TD
 
 ```mermaid
 flowchart TD
-    A["已确定审查范围"] --> B{"SKILL.md 加载规则"}
+    A["意图归一并确定审查范围"] --> B{"SKILL.md 加载规则"}
     B -->|"内容审查"| L2["review-workflow.md<br/>review-content.md<br/>review-output-examples.md<br/>按检查项：标点 / 数字 / 行文规则<br/>宽泛内容审查另读通用要求、文种索引、文种规则<br/>只问文种或行文关系时加读文种索引、行文规则、对应文种规则"]
     B -->|"结构与格式审查"| L3["review-workflow.md<br/>review-structure-format.md<br/>review-output-examples.md<br/>结构与要素另读通用要求、文种索引、文种规则<br/>涉及 DOCX 版式另读 format-standard.md"]
     B -->|"全面审查"| L4["上述两类规则全部读取"]
-    B -->|"读取 DOCX 并审查"| L5["format-standard.md<br/>标点、数字标准<br/>审查时另读 review-workflow.md<br/>和 review-output-examples.md"]
+    B -->|"读取 DOCX 并审查"| L5["按已确定范围加载<br/>涉及 DOCX 版式另读 format-standard.md<br/>不因文件格式预读无关检查项规则"]
     B -->|"Excel / CSV 核对"| L6["按主任务规则读取和统计<br/>不生成新工作簿"]
     L2 --> M["按已加载规则执行"]
     L3 --> M

@@ -1,0 +1,51 @@
+﻿id,genre,title,url,text_file,characters,sha256
+JY-01,决议,东营市垦利区第十五届人民代表大会第五次会议关于政府工作报告的决议,http://www.kenlirenda.gov.cn/jueyijueding/2108.html,documents/JY-01.txt,249,38c65c209ca62280aca0fa17ea92b53448a30b0295929f85885c973b64d70cd1
+JY-02,决议,省十四届人大三次会议关于省人大常委会工作报告的决议,https://www.ln.gov.cn/web/qmzx/2025nlnlh/lhbg/2025011912455069627/index.shtml,documents/JY-02.txt,531,3498b99765937c813532fbdbc6fbbd028015dc4b17165e26e99e0a5910bf0e21
+JD-03,决定,北京市人民政府关于由北京城市副中心管理委员会行使一批市级行政权力及调整部分行政权力实施主体的决定,https://www.beijing.gov.cn/zhengce/zhengcefagui/202602/t20260213_4514219.html,documents/JD-03.txt,596,a704de07640e6bd689a1c925266b08317031f47932809311aed584afd2ab7a9f
+JD-04,决定,中共北京市委 北京市人民政府关于表彰第十八届北京市哲学社会科学优秀成果奖获奖成果的决定,https://www.beijing.gov.cn/zhengce/zhengcefagui/202602/t20260225_4538784.html,documents/JD-04.txt,453,43e9f6c0c2dafcb4c86b8f90c97fb6fac7f66adfd2d50c515030ca9c8e28767f
+JD-05,决定,北京市人民政府关于表彰第十四届“首都见义勇为权益保护先进单位及好市民”的决定,https://www.beijing.gov.cn/zhengce/zhengcefagui/202512/t20251231_4384794.html,documents/JD-05.txt,667,a310bd62ca40af5d39c71a1c46263ed8b2e2301e63b11b2efbcf90951d318782
+ML-06,命令,中华人民共和国国务院令（第804号）,https://www.gov.cn/gongbao/2025/issue_12006/202504/content_7021465.html,documents/ML-06.txt,3961,8b4fbd61f99882a7bd156e1d0970a0d38c3a7931e1b90873e0c3b58d78c5ab66
+ML-07,命令,中华人民共和国国务院令（第820号）,https://www.gov.cn/gongbao/2025/issue_12406/202511/content_7048927.html,documents/ML-07.txt,6365,c51dc35429efee55ff2bfde69b81a506a4d7deda6ebe1bb2b4ad617e650c9b00
+ML-08,命令,中华人民共和国主席令（第六十八号）,http://www.moe.gov.cn/jyb_xwfb/s6052/moe_838/202512/t20251230_1425207.html,documents/ML-08.txt,240,d3dd1b1ffe03b86638945b677c92db1f5feff2795efe4dcda2c39aa217383f68
+ML-09,命令,中华人民共和国国务院令（第850号）,https://www.gov.cn/zhengce/content/202611/content_7085591.htm,documents/ML-09.txt,3385,f2a22be021a1abce0a5af5069553a1ee3b1e4a6be24cc9a60f9e8c8d163076af
+GB-10,公报,中国共产党第二十届中央委员会第五次全体会议公报,https://www.gov.cn/yaowen/liebiao/202610/content_7084479.htm,documents/GB-10.txt,5344,9edf6d755f5d76add4d0838984a1351f3b91c6a2018eaf5d9bf2a2773e271a2d
+GG-11,公告,北京市药品监督管理局关于发布《北京市中药配方颗粒标准（第八批）》的公告,https://www.beijing.gov.cn/zhengce/zhengcefagui/202606/t20260605_4688108.html,documents/GG-11.txt,255,c17ebe8e9fca4947a0ddd5a1bb09686d1b76e8ddedfd3823ee746ce2b0ba6ef7
+GG-12,公告,北京城市副中心管理委员会关于行使一批市级行政权力及调整部分行政权力实施主体的公告,https://www.beijing.gov.cn/zhengce/zhengcefagui/202603/t20260316_4557939.html,documents/GG-12.txt,653,fb97bc0e5caa9c000ac9755c1ce5380b520a4f6bdb530d9ba3c07c3a52ef9cad
+GG-13,公告,北京市商务局关于暂停2025年北京市汽车报废更新补贴政策的公告,https://www.beijing.gov.cn/zhengce/zhengcefagui/202511/t20251112_4278252.html,documents/GG-13.txt,355,f7bb2159d298a0dac9b4ba7f63468af5c7b625234b26b57e249d398d5ff20f1c
+TG-14,通告,北京市人民政府关于北京城市副中心南水北调配套供水工程占地范围禁止新增建设项目和迁入人口的通告,https://www.beijing.gov.cn/zhengce/zhengcefagui/202604/t20260427_4617914.html,documents/TG-14.txt,777,660729556aff493d9d8e2f129409aea63b61f2aea2225e329e0dcd34c25e6fad
+TG-15,通告,北京市人民政府关于实施工作日高峰时段区域限行交通管理措施的通告,https://www.beijing.gov.cn/zhengce/zhengcefagui/202603/t20260323_4564097.html,documents/TG-15.txt,1034,10ba7864031347deb08db237f55808d1dbeebdee190546a44e6f802f49f3d024
+TG-16,通告,工业和信息化部关于2026年第一季度电信服务质量的通告,https://www.miit.gov.cn/jgsj/xgj/wjfb/art/2026/art_983eaf483b80451c8b49d6b34e1ebe08.html,documents/TG-16.txt,2453,c8ce3c53c0167a47de824e3cfefc7d65c94d192981e00421c5a5c6492002fa6e
+YJ-17,意见,中共北京市委 北京市人民政府关于促进高质量充分就业的实施意见,https://www.beijing.gov.cn/zhengce/zhengcefagui/202512/t20251219_4350435.html,documents/YJ-17.txt,5149,9203a3fed61e07e67f6471518d150f2bb4c6e7e0ae7bd66e41e288f39a12cb1f
+YJ-18,意见,中共中央办公厅 国务院办公厅关于全面推进江河保护治理的意见,https://www.beijing.gov.cn/zhengce/zhengcefagui/202506/t20250627_4128208.html,documents/YJ-18.txt,4793,a13162bca116f70086106278bbc352e010d0ac723b62f4c4107f8d62eca93890
+YJ-19,意见,中共北京市委办公厅 北京市人民政府办公厅关于加快北京市公共数据资源开发利用的实施意见,https://www.beijing.gov.cn/zhengce/zhengcefagui/202508/t20250812_4171531.html,documents/YJ-19.txt,4469,b67f0355098b269c1cbcbe0e83de5e81a03762bb48b523ebdf8822e3311adba5
+TZ-20,通知,国务院办公厅关于2026年部分节假日安排的通知,https://www.gov.cn/zhengce/content/202511/content_7047090.htm,documents/TZ-20.txt,543,e036cc3d8e13b822bd921667cee16a87d304f80cb12266d9842744b30d195c5e
+TZ-21,通知,中共中央办公厅 国务院办公厅印发《关于做好2026年元旦春节期间有关工作的通知》,https://www.beijing.gov.cn/zhengce/zhengcefagui/202512/t20251223_4357873.html,documents/TZ-21.txt,2513,bda2cd609209d1e360e568f1d98b28f6a88e7a6bfbdaee12878077e87f4edc6d
+TZ-22,通知,北京市经济和信息化局关于开展北京5G工厂梯度培育行动的通知,https://www.beijing.gov.cn/zhengce/zhengcefagui/202604/t20260428_4620127.html,documents/TZ-22.txt,1286,21047a2ffa8377bb2a235cfe530c6151f9e7385ab634db10d6c85e144ab68473
+TZ-23,通知,北京市经济和信息化局关于开展2026年度专精特新“小巨人”企业申报和复核工作的通知,https://www.beijing.gov.cn/zhengce/zhengcefagui/202604/t20260427_4616409.html,documents/TZ-23.txt,2442,d29ca86677abe01c45d144498d22f6727ad3cb40d20e3b061d993c41729e4d73
+TZ-24,通知,北京市农业农村局关于印发《北京市农村集体经济合同管理办法》的通知,https://www.beijing.gov.cn/zhengce/zhengcefagui/202604/t20260427_4616375.html,documents/TZ-24.txt,4320,dc2442f50ae1b3d61722bef25430141a7b5132b4a5c1e25480b46ab9baa13fe2
+TB-25,通报,关于2026年上半年环评信用管理对象列入“黑名单”情况的通报,https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202609/t20260907_1165269.html,documents/TB-25.txt,671,303b6d338862e6bb1ab8eb96df60924f54b236b08aa114c0cd97cc2b6eeb7769
+TB-26,通报,关于2025年下半年环评信用管理对象列入“黑名单”情况的通报,https://www.mee.gov.cn/xxgk2018/xxgk/xxgk06/202601/t20260115_1140795.html,documents/TB-26.txt,776,95c842e79bb68bef2371efa663fa18f41dbb5f4b916d99a9d80ccae16c74cce3
+TB-27,通报,关于2026年上半年浦东新区“国家中医药传承创新发展试验区”建设项目验收结果的通报,https://www.pudong.gov.cn/zwgk/zwgk_zfxxgkml_atc_tb/2026/263/360424.html,documents/TB-27.txt,280,f8864d46cb5af377c1a63b144332620185c6e84c268c265681ba4f7af07dee0d
+TB-28,通报,关于2022年度浦东新区卫生系统学科建设项目特色专病及示范全科团队验收结果的通报,https://www.pudong.gov.cn/zwgk/zwgk_zfxxgkml_atc_tb/2026/61/352346.html,documents/TB-28.txt,314,07c321f16f11b3c889197bb5a66959504462a68df3b426b95a78d53ef740ae6e
+BG-29,报告,关于北京市2025年预算执行情况和2026年预算草案的报告,https://www.beijing.gov.cn/zhengce/zhengcefagui/202602/t20260206_4495110.html,documents/BG-29.txt,19676,59f5772fa6b74ac78e66fe3a9ceb13e647bca79201c9abe16c6f59ac1691eb35
+BG-30,报告,关于北京市2025年国民经济和社会发展计划执行情况与2026年国民经济和社会发展计划的报告,https://www.beijing.gov.cn/zhengce/zhengcefagui/202602/t20260206_4495103.html,documents/BG-30.txt,22797,2639a2be00d753e7defbff6068c61c5177f775ee0f376511ce2b653aa708f48f
+QS-31,请示,关于取消北蔡镇2024年中小河道疏浚工程的请示,https://www.pudong.gov.cn/zwgk/zwgk_zfxxgkml_atc_qs/2026/350/363512.html,documents/QS-31.txt,817,e6da2e01e2b7fac9d2a232bbcc35298fc349f95eb837b4a96a3c1111ae124ad1
+QS-32,请示,关于花木街道住宅小区雨污混接整治新建工程项目的请示,https://www.pudong.gov.cn/zwgk/zwgk_zfxxgkml_atc_qs/2026/348/363495.html,documents/QS-32.txt,459,1357c7b36712eb75edaaea6f8782989517044de1e5bc1ed752acea62999d2762
+QS-33,请示,关于要求拨款支持环境整治资金的请示,http://www.puning.gov.cn/zfxxgkmlfg/jyspnsdpnc/gzdt/content/post_913520.html,documents/QS-33.txt,424,8120819fbf6ee9075ee38838bd003c5be6acf7f91e4782f34a53dedb5aec893a
+QS-34,请示,关于浦东新区北蔡镇御桥社区Z000901编制单元控制性详细规划15（b）街坊实施深化图则更新的请示,https://www.pudong.gov.cn/zwgk/zwgk_zfxxgkml_atc_qs/2026/343/363401.html,documents/QS-34.txt,415,b624e431ac72c6d74a47d4c8f41b1f8aec824eb7ca3685106916f05bac115188
+PF-35,批复,国务院关于《国家重要江河（太湖）流域防洪规划》的批复,https://www.gov.cn/zhengce/content/202612/content_7089018.htm,documents/PF-35.txt,1241,144ac86b62673e2c3ffe22fd53f96a25cb247cda40ae734706ea7a635b9d8e22
+PF-36,批复,国务院关于《长三角国土空间规划（2023—2035年）》的批复,https://www.gov.cn/gongbao/2025/issue_12466/202512/content_7051959.html,documents/PF-36.txt,1981,bbcb24a33a44897b2279c42cc6dc3bbfb9b3ec69b3abf915fb3e6499a450f159
+PF-37,批复,国务院关于同意萧山临江高新技术产业开发区更名为杭州钱塘高新技术产业开发区的批复,https://www.gov.cn/gongbao/2025/issue_12466/202512/content_7051958.html,documents/PF-37.txt,168,14e66fa8a60ac81bbbe627ec8f3ebef91f30814c2b90370f6205129813d43961
+YA-38,议案,县人民政府关于2024年财政预算调整的议案,http://www.hbzg.gov.cn/content-2800-95987-1.html,documents/YA-38.txt,4003,2e9c4f9663ec05f3fdd86cff9b25fdf18981b2abfea313417da71dcb4d968469
+YA-39,议案,市人民政府关于提请审议我市与老挝凯山·丰威汉市建立友好城市关系的议案,https://www.guiyang.gov.cn/zwgk/zfxxgks/fdzdgknr/lzyj/gfxwj/szfgfxwj/zfh/202509/t20250920_88636192.html,documents/YA-39.txt,2472,32a58b7fe265f3b8b2439ac97821dc02b6d88ea1fac1a335256cab6b5b204d8c
+H-40,函,北京市文物局关于积极参加世界互联网大会文化遗产数字化案例征集的函,https://www.beijing.gov.cn/zhengce/zhengcefagui/202603/t20260309_4552329.html,documents/H-40.txt,852,cba277c017cc6f993877cf800b7c926d5a6faad4d2f244e08ca797539aeee8a2
+H-41,函,关于申请周家渡街道社区文化中心和社区事务受理中心改建工程项目竣工财务决算及财政尾款拨付的函,https://www.pudong.gov.cn/zwgk/zwgk_zfxxgkml_atc_h/2026/337/363345.html,documents/H-41.txt,973,7fffb4af168fa78768721a072574974cd95d12e5347133af06b87dc0ac5266ed
+H-42,函,惠南镇红光村“城中村”改造项目A5-2地块征收安置房项目节能整改验收结果告知函,https://www.pudong.gov.cn/zwgk/zwgk_zfxxgkml_atc_h/2026/336/363298.html,documents/H-42.txt,125,c489ed790f3217512a7c3801aa2386d748c8183fba9a18f89d3f18c6b0fbe207
+H-43,函,关于商请“玉兰路218号房租”项目拟采用单一来源方式采购的函,https://www.pudong.gov.cn/zwgk/zwgk_zfxxgkml_atc_h/2026/331/363246.html,documents/H-43.txt,1824,f5b24841f6d92f87f8e88c019bf19e66cda53d6f3bf75503b8737057ce7fba28
+H-44,函,关于申请办理花木街道“精品城区”建设专项包（2023年第一批）竣工财务决算及拨付项目结算资金的函,https://www.pudong.gov.cn/zwgk/zwgk_zfxxgkml_atc_h/2026/323/362972.html,documents/H-44.txt,771,c2d69b1e65dbf79be5f66575c0a22a8bc5c077f1aa3739038f2de135edd09bac
+H-45,函,关于赴云南省怒江州兰坪县学习考察的函,https://www.pudong.gov.cn/zwgk/zwgk_zfxxgkml_atc_h/2026/292/362139.html,documents/H-45.txt,134,be9f24a683adfeda36e7621b54d555a120598714a7e175f45c98890e303eead8
+JY-46,会议纪要,市政府第四十七次常务会议纪要（2025年度）,http://www.taixing.gov.cn/dwzw/szfcwhy/art/2025/art_100c53b44a7346f29090208afc5a25af.html,documents/JY-46.txt,456,f2b38fcccdf6d79ae6d3dc307964484984701ad9e3792c1f0575a07712052220
+JY-47,会议纪要,2025年第17次政府常务会议纪要,https://www.pucheng.gov.cn/zfxxgk/fdzdgknr/hyjy/1970030094393147393.html,documents/JY-47.txt,553,f7cce274c206af482ca0727b9b81c649cbb6e11667fa1e17db4114cda740a921
+JY-48,会议纪要,鄯善县人民政府2024年第9次常务会议纪要,http://www.xjss.gov.cn/ssx/c118478/202408/acd1841ea2684ed1bc4753baa42cdf23.shtml,documents/JY-48.txt,1359,e53aec0e5a59f7ce2d67a310a8a33cf082062a5e8b18726d0662d8b78aca3930
+JY-49,会议纪要,会议纪要〔2024〕15号,http://www.hekou.gov.cn/art/2025/1/7/art_229867_10380769.html,documents/JY-49.txt,2374,cc8e78cb15c62ca487aee61d05f7a3a44cef8ef964c02396dca2ea5ac56e7739
+JY-50,会议纪要,市人民政府七届第84次常务会议纪要〔2025〕第9号,https://www.gzqz.gov.cn/zwgk/zfxxgkzl/fdzdgknr/qtfdxx/jcgk/202505/t20250528_87935024.html,documents/JY-50.txt,3448,63e6fc42326e5f1de2341504e963986b63f38c5947273b5c59479d88853c06d2
