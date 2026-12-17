@@ -27,7 +27,7 @@ description: >-
 
 | 用户意图 | 必须继续读取 | 执行方式 |
 | --- | --- | --- |
-| 内容审查：审查内容、错别字、语病、用词、逻辑、前后矛盾、文种行文、标点或数字 | `references/review-workflow.md`、`references/review-content.md`、`references/review-output-examples.md`；按检查项加载 `references/conduct-rules.md`、`references/punctuation-standard.md`、`references/numeral-standard.md`；宽泛内容审查或涉及文种与行文、文种用语时，另读通用要求、文种索引及对应文种规则 | 宽泛内容审查默认执行完整内容类检查；点名单项时只查该项，不扩展到结构、要素或版式；只问文种或行文关系时，仅执行内容审查中的文种行文项，输出判断结论及理由 |
+| 内容审查：审查内容、错别字、语病、用词、逻辑、前后矛盾、文种行文、标点或数字 | `references/review-workflow.md`、`references/review-content.md`、`references/review-output-examples.md`；按检查项加载 `references/conduct-rules.md`、`references/punctuation-standard.md`、`references/numeral-standard.md`；宽泛内容审查或涉及文种与行文、文种用语时，另读通用要求、文种索引及对应文种规则；范围含“用词”且就语体、称谓、文种用语或搭配拟出优化建议或防误判时，按需读 `references/usage/lexical-reference.md`；范围含“语言”且复核句内表达时，按需读 `references/usage/syntax-reference.md`。两卡只是用词、语言表达的写法参照，不是规范或完整词表；不得据此判“明确错误” | 宽泛内容审查默认执行完整内容类检查；点名单项时只查该项，不扩展到结构、要素或版式；只问文种或行文关系时，仅执行内容审查中的文种行文项，输出判断结论及理由 |
 | 结构与格式审查：检查结构、要素、页面、版式、排版或字体 | `references/review-workflow.md`、`references/review-structure-format.md`、`references/review-output-examples.md`；结构与要素审查另读通用要求、文种索引及对应文种规则；涉及 DOCX 版式时另读 `references/format-standard.md` | 结构和要素可在文字稿上检查；视觉版式只按实际读取和渲染能力判断，不默认扩展内容审查；“检查内容格式”等歧义表述先按路由顺序确认 |
 | 全面审查：同时检查内容、结构要素和格式 | 上述两类审查文件、`references/review-output-examples.md`、通用要求、文种索引、相应规范及对应文种规则 | 先输出内容审查，再输出结构与格式审查，不重复报告同一问题 |
 | 读取 DOCX 并审查 | 已确定的主任务规则；涉及 DOCX 版式时读 `references/format-standard.md`；标点、数字只在点中对应检查项时另读标准文件；审查时另读 `references/review-workflow.md`、`references/review-output-examples.md` | 先按意图归一确定范围；按“Word 与 Excel 能力衔接”选择当前可用的文档读取能力，不因文件是 DOCX 就加载无关检查项的规则或扩大检查范围 |

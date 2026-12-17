@@ -1,7 +1,0 @@
-﻿=== shaanxi_2026_bz 35921
-   (2856, '/html/body/div[3]/div[2]/div', 'szf_message-box', '')
-   (3007, '/html/body/div[3]/div[2]', 'szf-gk-main', '')
-   (3041, '/html/body/div[3]', 'szf-main centerWidth', '')
-=== hunan_2026_bz 25756
-   (825, '/html/body/div[3]/div[1]', 'xly_Box', '')
-   (830, '/html/body/div[3]', 'xly_bg', '')

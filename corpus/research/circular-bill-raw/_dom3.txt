@@ -1,7 +1,0 @@
-=== 2
-  (3016, '/html/body/div/div[3]/div/div[2]/div[3]/div[2]/div/div[1]/div/div[4]/div[1]/div[2]/div/div/div/div/div[1]', 'Section0', '')
-  (6154, '/html/body/div/div[3]/div/div[2]/div[3]/div[2]/div/div[1]/div/div[4]/div[1]', 'tabs_content tabs_bd', '')
-  (6154, '/html/body/div/div[3]/div/div[2]/div[3]/div[2]/div/div[1]/div/div[4]/div[1]/div[2]', 'word_con', '')
-  (6154, '/html/body/div/div[3]/div/div[2]/div[3]/div[2]/div/div[1]/div/div[4]/div[1]/div[2]/div', 'article_area', '')
-  (6154, '/html/body/div/div[3]/div/div[2]/div[3]/div[2]/div/div[1]/div/div[4]/div[1]/div[2]/div/div', 'article_content article_content_01 font_family_cn', '')
-=== 3

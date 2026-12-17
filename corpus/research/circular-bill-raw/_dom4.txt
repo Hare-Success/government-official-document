@@ -1,9 +1,0 @@
-=== 3
-  (13238, '/html/body/div[1]/div[2]/div/div[2]/div[3]/div[2]/div/div', 'TRS_Editor', '')
-  (13782, '/html/body/div[1]/div[2]/div/div[2]/div[3]', 'xl_con1', 'detailCont')
-  (13782, '/html/body/div[1]/div[2]/div/div[2]/div[3]/div[2]', 'aiyd_con', '')
-  (13782, '/html/body/div[1]/div[2]/div/div[2]/div[3]/div[2]/div', 'TRS_Editor', '')
-  (13893, '/html/body/div[1]/div[2]/div/div[2]', 'myzj_con con_div aiyd_allcon', '')
-  (13940, '/html/body/div[1]/div[2]', 'container mar_t-90', '')
-  (13940, '/html/body/div[1]/div[2]/div', 'gl_con', '')
-  (15990, '/html/body/div[1]', 'wrap', '')
