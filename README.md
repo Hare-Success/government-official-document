@@ -1,3 +1,17 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/brand/logo-dark.svg">
+    <img src="assets/brand/logo-light.svg" width="390" alt="政务公文审查">
+  </picture>
+  <br>
+  <a href="https://github.com/Hare-Success/government-official-document">
+    <img src="https://img.shields.io/github/stars/Hare-Success/government-official-document?label=%E6%94%B6%E8%97%8F%E6%98%9F%E6%A0%87&color=1B3149" alt="GitHub 星标">
+  </a>
+  <a href="https://github.com/Hare-Success/government-official-document/commits/master">
+    <img src="https://img.shields.io/github/last-commit/Hare-Success/government-official-document?label=%E6%9C%80%E8%BF%91%E6%9B%B4%E6%96%B0&color=B92B31" alt="最近更新">
+  </a>
+</p>
+
 # 政务公文 Skill
 
 面向中文党政机关公文审查、行文规则校验与文种判断的开放 Skill 项目。支持 15 类法定文种，提供内容审查、结构与格式审查及 Excel／CSV 数据辅助核对能力。
