@@ -10,6 +10,12 @@
   <a href="https://github.com/Hare-Success/government-official-document/commits/master">
     <img src="https://img.shields.io/github/last-commit/Hare-Success/government-official-document?label=%E6%9C%80%E8%BF%91%E6%9B%B4%E6%96%B0&color=B92B31" alt="最近更新">
   </a>
+  <a href="#版本与许可">
+    <img src="https://img.shields.io/badge/version-1.0.0-blue" alt="版本：1.0.0">
+  </a>
+  <a href="LICENSE">
+    <img src="https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-orange" alt="许可证：PolyForm Noncommercial 1.0.0（非商业用途）">
+  </a>
 </p>
 
 # 政务公文 Skill
@@ -50,9 +56,7 @@ government-official-document/
 │   ├── numeral-standard.md               # 数字用法检查规则
 │   ├── types/                            # 各文种专属规则
 │   └── usage/                            # 按需加载的用词、语言表达参考卡（非规范）
-└── tests/
-    ├── intent-routing-cases.md           # 意图路由回归用例与核对方法
-    └── intent-routing-test-report.md     # 盲测经过、结果与范围限制
+└── LICENSE                               # PolyForm Noncommercial License 1.0.0 非商业许可全文
 ```
 
 ## 安装与使用
@@ -62,7 +66,7 @@ government-official-document/
 ### 方式一：下载后直接交给 AI（无需安装）
 
 1. 在 [GitHub 项目页](https://github.com/Hare-Success/government-official-document) 选择 **Code → Download ZIP**，或执行 `git clone https://github.com/Hare-Success/government-official-document.git`，解压到 AI 能读取的位置。
-2. 把要审查的公文和这个项目文件夹一起交给 AI。如果使用的产品不支持选择文件夹，就上传 `SKILL.md` 及 `references/` 中的文件；只提供入口文件而不提供被引用的规则文件，会影响需要这些规则的检查。只做公文审查不需要 `tests/`。
+2. 把要审查的公文和这个项目文件夹一起交给 AI。如果使用的产品不支持选择文件夹，就上传 `SKILL.md` 及 `references/` 中的文件；只提供入口文件而不提供被引用的规则文件，会影响需要这些规则的检查。
 3. 明确告诉 AI 按这套规则工作，例如：
 
    ```text
@@ -79,7 +83,6 @@ government-official-document/
 government-official-document/
 ├── SKILL.md
 ├── references/
-├── tests/             # 可选：人工回归用例，不一定加载
 └── README.md
 ```
 
@@ -134,13 +137,9 @@ git clone https://github.com/Hare-Success/government-official-document.git "$HOM
 
 宽泛的内容审查默认执行完整内容类检查，点名单项时只查该项。单独完成一类审查后可提示是否继续另一类，但不自动扩展；用户明确限定只查某项或已经完成第二类检查时，不循环提示。用户列出多个检查项时，逐项全部检查；审查范围不明确或“检查内容格式”等表述存在歧义时，先确认再执行。
 
-审查前先按 `references/intent-routing.md` 归一用户的实际诉求；词例和范围限定以该文件为准，审查规则和输出格式不变。`tests/intent-routing-cases.md` 是人工回归核对材料，不随审查任务加载。
+审查前先按 `references/intent-routing.md` 归一用户的实际诉求；词例和范围限定以该文件为准，审查规则和输出格式不变。
 
 起草公文、修改文稿、批注、修订、按模板写作或套用内置模板的请求，当前阶段不由本 Skill 承担。
-
-## 真实公文随机意图测试
-
-`tests/officials/` 另存一轮真实公文测试：50 份来自官方公开网页的纯文本，覆盖 15 个法定文种；用固定种子抽取并匿名配对 50 条随机意图，交由独立代理盲测路由。当前记录为 **49/50 按动作、先确认及检查项集合一致**；唯一偏差是对只有纯文本的公文提出字号、行距检查，代理说明材料限制而未执行。详见 [测试报告](tests/officials/random-intent-test-report.md)、[来源表](tests/officials/sources.csv)、[随机意图](tests/officials/random-intents.json)。该测试不验证文书内容审查准确性、视觉版式、自动触发或 DOCX 能力；网页正文也不是原版式签发件。
 
 ## 公文用词与语言表达参考
 
@@ -182,6 +181,15 @@ git clone https://github.com/Hare-Success/government-official-document.git "$HOM
 - 未实际渲染页面时，不声称已经完成视觉版式验收。
 - AI 审查不代替发文机关办公室审核、负责人签发、协商会签、定密和印制程序。
 
+## 版本与许可
+
+- 当前版本：**v1.0.0**。顶部版本徽章为静态标注（暂未对应 Git tag）；后续调整版本号时请同步修改 README 顶部徽章中的版本数字。
+- 本项目的规则文档、流程与代码依据 **[PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0)**（非商业许可）授权，正式英文协议全文见 [LICENSE](LICENSE)。
+- **非商业使用（协议允许）**：在非商业目的下使用、复制、修改和再分发本项目。按协议原文，个人研究、实验、测试、个人学习、业余项目等不预期商业应用的用途，以及慈善组织、教育机构、公共研究机构、公共安全和健康组织、环保组织、**政府机关**的使用（**不因经费来源或资金附带义务而影响**），属于协议允许用途。
+- **商业使用（须另行授权）**：以商业目的使用本项目不在本许可授权范围内；如需用于商业项目、商业服务或经营性用途，请事先联系项目版权人（GitHub：`Hare-Success`）另行取得授权。
+- **再分发义务**：向他人提供本项目全部或部分内容时，必须同时提供协议全文或上述协议 URL，以及 `LICENSE` 末尾的 `Required Notice:` 版权行；不得再许可或转让本许可（协议 No Other Rights 条款）。
+- 以上中文说明仅为方便理解的摘要，正式权利义务以 `LICENSE` 英文原文为准。本许可仅覆盖本项目作者的原创内容，不包含《党政机关公文处理工作条例》条文、GB/T 国家标准原文及用户自行上传材料的版权或其他权利。
+
 ## 开放共建
 
-欢迎通过 Issues 反馈公文场景、意图识别、规则冲突和审查输出问题，也欢迎通过 Pull Requests 提交改进。提交内容请勿包含未公开公文、个人敏感信息、内部会议材料或真实签发信息。
+欢迎通过 Issues 反馈公文场景、意图识别、规则冲突和审查输出问题，也欢迎通过 Pull Requests 提交改进。提交内容请勿包含未公开公文、个人敏感信息、内部会议材料或真实签发信息。提交 Pull Request 即表示您确认有权提交该内容，并同意其按本项目的 PolyForm Noncommercial License 1.0.0 条款授权。
